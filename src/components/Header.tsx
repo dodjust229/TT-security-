@@ -4,6 +4,7 @@ import { telephone1, telephone2 } from '@/data/institutionnel';
 
 const liens = [
   { href: '#accueil', label: 'Accueil' },
+  { href: '#vitrine', label: 'Vitrine' },
   { href: '#entreprise', label: 'À propos' },
   { href: '#services', label: 'Services' },
   { href: '#references', label: 'Références' },
@@ -17,7 +18,9 @@ export function LogoMark({ className = '' }: { className?: string }) {
 export function Logo({ varianteFoncee = false }: { varianteFoncee?: boolean }) {
   return (
     <a href="#accueil" className="flex items-center gap-3" aria-label="TT SECURITY, accueil">
-      <LogoMark className="h-10 w-10 shrink-0" />
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white p-1 shadow-sm">
+        <LogoMark className="h-full w-full" />
+      </span>
       <span className="leading-tight">
         <strong className="block font-display text-base font-extrabold tracking-wide text-white">
           <span className="text-vert-400">TT</span> SECURITY

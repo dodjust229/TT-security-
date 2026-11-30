@@ -55,6 +55,33 @@ body {
     animation: none !important;
     opacity: 1 !important;
   }
+  .poster-mark {
+    animation: none;
+  }
+}
+
+.poster-mark {
+  animation: poster-heartbeat 3.2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes poster-heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  12% {
+    transform: scale(1.04);
+  }
+  24% {
+    transform: scale(1);
+  }
+  36% {
+    transform: scale(1.025);
+  }
+  52% {
+    transform: scale(1);
+  }
 }
 
 /* Entrée en scène du contenu héros */

@@ -6,7 +6,7 @@ import { LogoMark } from '@/components/Header';
 export function Hero() {
   return (
     <section id="accueil" className="grain relative flex min-h-screen items-center overflow-hidden bg-nuit-950">
-      {/* Filigrane du monogramme TT en arrière-plan */}
+      {/* Filigrane du symbole officiel dérivé de l’affiche */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 flex items-center justify-center"

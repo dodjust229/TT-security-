@@ -13,7 +13,8 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
   3. Sûreté des biens meubles et immeubles
   4. Garde rapprochée
 - **Coordonnées :** 01 97 60 32 90 · 01 97 28 01 91 · WhatsApp sur le premier numéro (+229).
-- **Logo :** symbole vert encadré dérivé de l'affiche fournie par la direction, utilisé dans l'en-tête et en filigrane.
+- **Logo :** symbole géométrique vert dérivé de l'affiche fournie par la direction, utilisé dans l'en-tête, la vitrine immersive et en filigrane.
+- **Vitrine :** une composition pleine largeur reprend les codes de l'affiche avec un parallax léger au défilement et une pulsation respectueuse de `prefers-reduced-motion`.
 - **Informations lisibles sur l'affiche :** 06 BP 2076 Cotonou (République du Bénin) et
   `ttsecurite2015@gmail.com`, à confirmer avant publication définitive.
 
