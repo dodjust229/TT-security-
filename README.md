@@ -1,44 +1,43 @@
-# Example to Trigger GitHub Actions from a Render Webhook
+# TT SECURITY — Site vitrine
 
-This example triggers a GitHub Action workflow that creates a deploy when a deploy ended webhook is received for a specific service.
-While this specific example GitHub Action triggers another deploy, you may also want to:
-- Run end-to-end tests
-- Clear a CDN cache to serve the latest content
-- Notify a monitoring system about new deployment details
-- Sync data or run other post deployment migrations
+Site institutionnel de TT SECURITY, entreprise de sécurité privée au Bénin.
 
-## Prerequisites
-If you haven't already, [sign up for a Render account](https://dashboard.render.com/register).
-Creating webhooks on Render requires a Professional plan or higher. You can [view and upgrade your plan](https://dashboard.render.com/billing/update-plan) in the Render Dashboard.
+## État du projet
 
-## Deploy to Render
+- Version : V0 de travail, français uniquement.
+- Type : site statique HTML, CSS et JavaScript.
+- Déploiement prévu : Render (Static Site), depuis la branche `main`.
+- Aucun compte, formulaire de collecte, espace administrateur ou service Supabase n'est activé dans cette version.
 
-1. Use the button below to deploy to Render </br>
-<a href="https://render.com/deploy?repo=https://github.com/render-examples/webhook-github-action/tree/main"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render"></a>
-2. Follow the [Render documentation](https://render.com/docs/webhooks) to create a webhook with the URL from your service and `/webhook` path that is triggered upon only the `DeployEnded` event. Save the signing secret as the `RENDER_WEBHOOK_SECRET` environment variable.
-3. Follow the [Render documentation](https://render.com/docs/api#1-create-an-api-key) to create a Render API Key. Save the key as the `RENDER_API_KEY` environment variable.
-4. Follow [the GitHub documentation](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository) to create a GitHub Action secret named `RENDER_API_KEY` in your GitHub repo with the Render API key you created.
-5. Follow [the GitHub documentation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token) to create a GitHub API token with read/write permissions for `Actions`. Save the token as the `GITHUB_API_TOKEN` environment variable.
-6. Create a GitHub workflow with a dispatch trigger as shown in the [example](./.github/workflows/example.yaml). You can check out [Git Hub Actions Documentation](https://docs.github.com/en/actions) for more information.
-7. Set the following environment variables:
-    - `RENDER_WEBHOOK_SECRET` environment variable to the secret from the webhook created in step 2
-    - `RENDER_API_KEY` to the key created in step 3
-    - `GITHUB_API_TOKEN` to the token created in step 4
-    - `GITHUB_OWNER_NAME` to the owner of the GitHub repo the workflow is in (ex. `render-examples`)
-    - `GITHUB_REPO_NAME` to the GitHub repo the workflow is in (ex. `webhook-github-action`)
-    - `GITHUB_WORKFLOW_ID` to the ID or filename of the workflow to trigger (ex. `example.yaml`)
-8. Trigger a service deploy and watch the GitHub workflow get triggered.
+## Structure
 
-## Developing
+- `index.html` : contenu de la page d'accueil.
+- `styles.css` : styles responsive et identité visuelle provisoire.
+- `script.js` : menu mobile et année du pied de page.
+- `robots.txt` et `sitemap.xml` : fichiers SEO à finaliser après attribution du domaine.
 
-Once you've created a project and installed dependencies with `pnpm install`, start a development server:
+## Déploiement Render
 
-```bash
-pnpm run dev
-```
+Créer un service **Static Site** relié à ce dépôt :
 
-## Building
+- Branch : `main`
+- Root Directory : laisser vide
+- Build Command : laisser vide
+- Publish Directory : `.`
 
-```bash
-pnpm run build
-```
+Chaque mise à jour poussée sur `main` pourra déclencher un nouveau déploiement automatique.
+
+## À valider avant publication
+
+1. Remplacer le logo typographique provisoire par le fichier officiel fourni par TT SECURITY.
+2. Ajouter les photographies réelles, autorisées et adaptées au site.
+3. Faire confirmer par la direction les services présentés, les coordonnées, l'adresse, les horaires et les zones d'intervention.
+4. Faire confirmer les textes institutionnels et obtenir l'autorisation écrite pour toute référence client ou réalisation citée.
+5. Ajouter les mentions légales et la politique de confidentialité applicables.
+6. Définir le nom de domaine définitif, puis actualiser le sitemap et les métadonnées SEO.
+
+Les coordonnées téléphoniques affichées sont celles communiquées pour le projet et restent à confirmer par la direction avant mise en ligne publique.
+
+## Périmètre volontairement exclu de cette V0
+
+Pas de formulaire de demande de devis, de dépôt de CV, de connexion administrateur, de stockage de données personnelles ni d'intégration opérationnelle de sécurité. Ces éléments nécessitent des validations métier, juridiques et techniques distinctes.
