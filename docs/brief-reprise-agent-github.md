@@ -26,9 +26,25 @@ Travaille par étapes cohérentes. Si possible, utilise une branche de travail e
 
 Ces documents sont des sources de travail. Les mentions « à confirmer », « sous réserve de validation » ou « ne pas publier » sont impératives.
 
-## 3. Identité et ambition du site
+## 3. Identité visuelle — consigne officielle prioritaire
 
-Créer un site institutionnel de sécurité privée au niveau professionnel, avec une direction artistique cinématique, sobre, premium, crédible et contemporaine.
+La direction artistique ne doit PAS être une identité bleu nuit/champagne générique. Elle doit découler du logo officiel TT SECURITY et de son prospectus institutionnel.
+
+**Avant de concevoir :**
+- repère et ouvre le fichier du logo officiel et le prospectus/affiche présents dans le dépôt ou les pièces jointes accessibles ;
+- observe précisément le symbole, les formes, les proportions, les couleurs, les contrastes, la typographie et la composition ;
+- utilise le logo original tel quel : ne le redessine pas, ne le déforme pas, ne le remplace pas par un monogramme improvisé ;
+- si le prospectus ou le logo n'est pas accessible dans le dépôt, signale précisément le fichier manquant et poursuis avec une interprétation provisoire fondée sur les couleurs déjà communiquées, sans prétendre avoir vu le document.
+
+**Palette de référence communiquée par le client :** vert vif / vert sécurité, bleu nuit et blanc. Tu peux créer des nuances, teintes secondaires, fonds et contrastes élégants dans le même esprit. Il ne s'agit pas de reproduire mécaniquement les couleurs exactes du logo, mais de construire une identité cohérente avec lui. Pas de champagne/doré comme direction dominante.
+
+**Filigrane demandé :** le logo officiel, ou son symbole extrait proprement sans altération, doit devenir un élément graphique central et reconnaissable. Prévoir un grand filigrane translucide en arrière-plan de la page d'accueil et, si la composition s'y prête, dans certains arrière-plans de l'application/site. Le filigrane doit être suffisamment visible pour identifier la marque, mais assez discret pour ne jamais gêner la lecture. Ne pas inventer un autre symbole.
+
+Le résultat doit être immédiatement identifiable comme l'univers visuel de TT SECURITY, pas comme un thème préfabriqué.
+
+## 4. Ambition et ton du site
+
+Créer un site institutionnel de sécurité privée au niveau professionnel, avec une direction artistique cinématique, sobre, crédible et contemporaine.
 
 Le rendu doit évoquer :
 - maîtrise et vigilance ;
@@ -45,9 +61,33 @@ Le rendu doit évoquer :
 - les vidéos lourdes en lecture automatique ;
 - les visuels IA qui donnent l'impression d'être des photographies documentaires de TT SECURITY.
 
-Palette proposée à adapter au logo officiel lorsqu'il sera disponible : bleu nuit / graphite, tons clairs sobres et accent discret. Ne pas inventer ni redessiner le logo officiel. En attendant, utiliser une signature typographique provisoire clairement remplaçable.
+Motion design attendu :
+- transitions fluides et maîtrisées ;
+- apparition progressive des sections ;
+- micro-interactions utiles ;
+- profondeur et mouvement subtils ;
+- navigation mobile soignée.
 
-## 4. Périmètre fonctionnel V1
+Respecter prefers-reduced-motion, ne pas bloquer l'accès au contenu, éviter les animations qui nuisent aux performances ou à la lisibilité. Aucun autoplay sonore.
+
+## 5. Objectif commercial et rédaction — éliminer le doute du prospect
+
+Le visiteur arrive souvent avec une hésitation : il se demande si l'entreprise est sérieuse, compétente, adaptée à son besoin et digne de confiance. Le site doit répondre à ces doutes et faciliter le passage à l'action.
+
+Chaque texte doit être pensé pour faire progresser le visiteur vers une prise de contact, sans pression artificielle ni promesse mensongère.
+
+Pour chaque page et chaque section :
+1. Identifier la question ou le doute probable du visiteur.
+2. Répondre clairement avec les informations vérifiées disponibles.
+3. Expliquer concrètement ce que TT SECURITY peut prendre en charge, dans les limites des services confirmés.
+4. Montrer les éléments de réassurance disponibles : identité claire, responsables identifiés, coordonnées cohérentes, domaines d'intervention, références autorisées et informations pratiques vérifiées.
+5. Terminer par un appel à l'action explicite et naturel : appeler, écrire sur WhatsApp ou demander un échange/devis.
+
+Le ton doit être professionnel, humain, direct, rassurant et affirmé. Éviter les slogans vides, les formulations vagues, le jargon inutile et les répétitions. Ne jamais garantir une sécurité absolue, un résultat certain, une disponibilité permanente ou une intervention immédiate si ces engagements ne sont pas confirmés.
+
+**Ne pas inventer des preuves pour rassurer.** Si une information manque, ne la maquille pas : place-la dans la liste des éléments à confirmer par la direction.
+
+## 6. Périmètre fonctionnel V1
 
 Construire un site public en français, responsive, mobile-first, structuré autour de cinq pages ou sections clairement navigables :
 
@@ -59,12 +99,25 @@ Construire un site public en français, responsive, mobile-first, structuré aut
 
 La navigation, les appels à l'action et le pied de page doivent être cohérents sur toutes les pages.
 
-### Coordonnées communiquées
-- 01 97 60 32 90
-- 01 97 28 01 91
+### Texte intégral de la page « À propos »
+
+Le client demande de reprendre **intégralement et fidèlement le texte « À propos » qu'il a fourni/copier depuis une autre page**. Il ne faut ni le résumer, ni le raccourcir, ni le réécrire librement, ni en supprimer des paragraphes pour des raisons de mise en page.
+
+- Recherche d'abord ce texte intégral dans tous les fichiers, documents, contenus et historiques accessibles dans le dépôt.
+- S'il est présent, conserve exactement son contenu et sa formulation ; tu peux seulement corriger les erreurs typographiques manifestes sans modifier le sens, et toute correction substantielle doit être signalée.
+- Organise le texte en blocs lisibles, titres et paragraphes sans en retirer de passages.
+- Si le texte source intégral n'est pas accessible, ne le reconstitue pas à partir de résumés ou de souvenirs. Signale explicitement qu'il manque et demande au client de le fournir à nouveau. Ne publie pas un texte abrégé à sa place.
+
+### Coordonnées communiquées — à afficher correctement partout
+
+- **01 97 60 32 90**
+- **01 97 28 01 91**
 - WhatsApp : premier numéro, lien international +229.
 
-### Services confirmés
+Les deux numéros doivent être visibles et correctement libellés dans la page Contact, l'en-tête ou menu mobile si pertinent, le pied de page et les appels à l'action. Ne pas afficher un seul numéro en oubliant l'autre. Vérifier les liens cliquables tel: avec l'indicatif international +229 et vérifier que le lien WhatsApp ouvre bien une conversation vers le premier numéro. Ne pas inventer d'adresse e-mail.
+
+## 7. Services confirmés
+
 - Surveillance des matériels privés et publics
 - Gardiennage
 - Sûreté des biens meubles et immeubles
@@ -72,7 +125,7 @@ La navigation, les appels à l'action et le pied de page doivent être cohérent
 
 Ne pas ajouter vidéosurveillance, contrôle d'accès, sécurité incendie, anti-intrusion, géolocalisation ou autres prestations sans confirmation explicite.
 
-## 5. Contenus et précautions de publication
+## 8. Contenus et précautions de publication
 
 - Ne jamais inventer l'année de création, les effectifs, les chiffres, les certifications, les agréments, les contrats, les résultats ou les zones couvertes.
 - Les références clients communiquées dans le document institutionnel ne doivent être publiées qu'après validation de la direction et autorisation de citation. Ne pas afficher leurs logos sans autorisation écrite.
@@ -82,7 +135,7 @@ Ne pas ajouter vidéosurveillance, contrôle d'accès, sécurité incendie, anti
 - L'adresse, les horaires et les zones d'intervention ne sont pas à inventer.
 - Si une donnée est incertaine, omets-la du rendu public et ajoute-la à une liste de validation.
 
-## 6. Visuels, photos et motion design
+## 9. Visuels, photos et motion design
 
 Aucune photographie réelle de l'entreprise, de ses agents ou de ses sites n'est actuellement disponible pour le prototype.
 
@@ -94,18 +147,18 @@ Tu peux créer une expérience visuelle forte avec :
 
 Ne présente jamais une image générique ou générée comme une photographie d'un agent, d'un équipement, d'un client ou d'un site de TT SECURITY.
 
-Motion design attendu :
-- transitions fluides et maîtrisées ;
-- apparition progressive des sections ;
-- micro-interactions utiles ;
-- profondeur et mouvement subtils ;
-- navigation mobile soignée.
-
-Respecter prefers-reduced-motion, ne pas bloquer l'accès au contenu, éviter les animations qui nuisent aux performances ou à la lisibilité. Aucun autoplay sonore.
-
-## 7. Formulaire et données personnelles
+## 10. Formulaire, e-mails et données personnelles
 
 La spécification docs/parcours-demande-de-devis-v1.md prévaut.
+
+Le client a signalé que **l'envoi des messages par e-mail ne fonctionne pas**. Tu dois auditer le parcours de bout en bout : interface, validation, endpoint/API, configuration serveur, destinataire, variables d'environnement, traitement des erreurs et retour visible à l'utilisateur.
+
+- Détermine si l'envoi e-mail est réellement implémenté ou s'il s'agit seulement d'un formulaire visuel.
+- Ne simule jamais un envoi réussi.
+- Ne code aucune adresse destinataire fictive et ne place aucun secret dans le dépôt.
+- Si le service d'envoi exige des identifiants ou une adresse validée qui ne sont pas disponibles, rends le diagnostic explicite, prépare l'intégration proprement et indique exactement les variables et validations manquantes.
+- Affiche un état de succès uniquement après confirmation réelle de l'envoi ; affiche une erreur claire en cas d'échec.
+- Prévois un moyen de contact alternatif fonctionnel par téléphone et WhatsApp.
 
 Tant que l'adresse de réception, le responsable de traitement, l'hébergement, la durée de conservation et les obligations applicables auprès de l'APDP ne sont pas validés :
 - ne pas activer de formulaire qui collecte ou transmet des données personnelles ;
@@ -116,7 +169,7 @@ Tant que l'adresse de réception, le responsable de traitement, l'hébergement, 
 
 Pas de dépôt de CV, pas d'upload de documents, pas de CRM, pas d'espace agent ou client en V1.
 
-## 8. Audit technique préalable — incohérence à résoudre
+## 11. Audit technique préalable — incohérence à résoudre
 
 Une première inspection a révélé :
 - README.md décrit un déploiement Render de type Static Site, avec Publish Directory: . et sans build ;
@@ -129,7 +182,7 @@ Ne déploie pas le webhook comme site public par erreur. Ne supprime pas automat
 
 Aucun secret ni token ne doit être ajouté au dépôt. Ne demande jamais à l'utilisateur de publier un secret dans un fichier versionné.
 
-## 9. Architecture et périmètre futur
+## 12. Architecture et périmètre futur
 
 - Le site public V1 doit rester simple, rapide, sécurisé et facile à maintenir.
 - L'administration est une phase ultérieure (V2), pas une raison pour construire prématurément un backend complexe.
@@ -138,7 +191,7 @@ Aucun secret ni token ne doit être ajouté au dépôt. Ne demande jamais à l'u
 - Ne pas ajouter de dépendance payante ou de service payant sans nécessité démontrée et validation.
 - Render est l'hébergeur envisagé, mais aucune mise en production ne doit être déclarée tant que la configuration réelle et le déploiement n'ont pas été vérifiés.
 
-## 10. Qualité et critères d'acceptation
+## 13. Qualité et critères d'acceptation
 
 Vérifier au minimum :
 - fonctionnement de tous les liens et boutons ;
@@ -152,15 +205,20 @@ Vérifier au minimum :
 - absence de secrets dans le code et l'historique ajouté ;
 - sécurité des entrées et sorties si un traitement existe ;
 - balises SEO de base, titres, descriptions, sitemap et robots cohérents ;
-- pages d'erreur et liens de contact.
+- pages d'erreur et liens de contact ;
+- présence et exactitude des deux numéros dans tous les emplacements prévus ;
+- fonctionnement réel ou diagnostic précis de l'envoi e-mail ;
+- fidélité et intégralité du texte « À propos » source ;
+- cohérence du logo, du filigrane et de la palette avec le prospectus officiel.
 
 Lance les tests réellement disponibles. Si aucun test n'existe, indique-le et crée des vérifications adaptées à la stack réelle. Ne prétends jamais avoir exécuté un test que ton environnement ne permet pas d'exécuter.
 
-## 11. Ordre de mission
+## 14. Ordre de mission
 
 **Phase A — Audit et plan**
 - cartographier le dépôt ;
 - identifier les incohérences et risques ;
+- retrouver le logo, le prospectus et le texte intégral « À propos » ;
 - proposer une architecture V1 ;
 - dresser les validations métier manquantes.
 
@@ -169,6 +227,9 @@ Lance les tests réellement disponibles. Si aucun test n'existe, indique-le et c
 - intégrer les contenus vérifiés ;
 - produire les visuels illustratifs nécessaires ;
 - mettre en place les interactions et le motion design ;
+- intégrer le logo et son filigrane ;
+- corriger les contacts et le parcours e-mail ;
+- rédiger des contenus qui répondent aux doutes et conduisent naturellement à la prise de contact ;
 - conserver une expérience rapide et accessible.
 
 **Phase C — Vérification**
@@ -176,7 +237,8 @@ Lance les tests réellement disponibles. Si aucun test n'existe, indique-le et c
 - contrôle responsive ;
 - audit sécurité de base ;
 - contrôle des liens et contenus ;
-- revue des performances.
+- vérification du formulaire et du parcours e-mail ;
+- revue des performances et de l'identité visuelle.
 
 **Phase D — Livraison**
 - commits clairs ;
@@ -184,7 +246,7 @@ Lance les tests réellement disponibles. Si aucun test n'existe, indique-le et c
 - expliquer comment connecter correctement Render sans exposer de secrets ;
 - fournir un rapport final avec fichiers modifiés, décisions techniques, commandes exécutées, résultats réels, limites et éléments à valider par la direction.
 
-## 12. Première réponse attendue de l'agent
+## 15. Première réponse attendue de l'agent
 
 Commence par un audit concret du dépôt, puis exécute le travail sans attendre une nouvelle consigne pour les décisions réversibles et clairement couvertes par ce brief.
 
