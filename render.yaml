@@ -1,21 +1,12 @@
 services:
-- type: web
-  name: webhook-github-action
-  runtime: node
-  plan: starter
-  envVars:
-  - key: GITHUB_OWNER_NAME
-    sync: false
-  - key: GITHUB_REPO_NAME
-    sync: false
-  - key: GITHUB_WORKFLOW_ID
-    sync: false
-  - key: RENDER_WEBHOOK_SECRET
-    sync: false
-  - key: RENDER_API_KEY
-    sync: false
-  - key: GITHUB_API_TOKEN
-    sync: false
-  region: oregon
-  buildCommand: pnpm install && pnpm run build
-  startCommand: pnpm run start
+  # Site vitrine TT SECURITY — site statique généré par Vite
+  - type: web
+    name: tt-security-site
+    runtime: static
+    plan: starter
+    buildCommand: npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
