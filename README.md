@@ -13,8 +13,9 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
   3. Sûreté des biens meubles et immeubles
   4. Garde rapprochée
 - **Coordonnées :** 01 97 60 32 90 · 01 97 28 01 91 · WhatsApp sur le premier numéro (+229).
-- **Filigrane :** monogramme « TT » en filigrane translucide sur les fonds sombres, en attendant
-  l'intégration du logo officiel (fichier non fourni à ce jour — voir plus bas).
+- **Logo :** symbole vert encadré dérivé de l'affiche fournie par la direction, utilisé dans l'en-tête et en filigrane.
+- **Informations lisibles sur l'affiche :** 06 BP 2076 Cotonou (République du Bénin) et
+  `ttsecurite2015@gmail.com`, à confirmer avant publication définitive.
 
 ## Technologies
 
@@ -45,16 +46,21 @@ doivent pas être déployés comme page publique.
 
 ## À valider avant publication
 
-1. Remplacer le monogramme « TT » provisoire par le **logo officiel** et le **prospectus** fournis
-   par la direction (fichiers actuellement introuvables dans le dépôt).
+1. Faire valider le symbole vectorisé à partir de l'affiche fournie et remplacer cette version
+   par le fichier source officiel si la direction en dispose.
 2. Fournir le **texte intégral « À propos »** que le client souhaite publier tel quel (actuellement
    introuvable dans le dépôt : la page À propos s'appuie sur le contenu institutionnel validé).
 3. Confirmer les titres sportifs de SODJINOU Fulbert avant publication détaillée.
 4. Confirmer l'autorisation de citer les références clients (SOBEBRA, MAEP, NYM, DIFEZI, LNB,
    Port Autonome de Cotonou) — aucun logo tiers n'est utilisé.
-5. Confirmer l'adresse, les horaires et les zones d'intervention.
+5. Confirmer l'adresse, l'e-mail, les horaires et les zones d'intervention. L'affiche montre aussi
+   des numéros différents (`+229 97 08 02 71 / 01 40 54 38 56`) : ils ne remplacent pas les numéros
+   actuellement validés sans confirmation explicite.
 6. Définir le nom de domaine définitif, puis actualiser le sitemap et les métadonnées SEO.
 7. Valider le circuit de conformité (APDP) avant toute activation d'un formulaire de devis.
+8. L'affiche mentionne également « gym tonique » et « sport d'entretien » ; ces activités et les
+   tarifs visibles ne sont pas intégrés au site car elles ne figurent pas parmi les quatre services
+   institutionnels confirmés.
 
 ## Périmètre exclu de cette V1
 

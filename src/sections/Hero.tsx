@@ -1,6 +1,7 @@
 import { Shield, Phone, MessageCircle, ArrowDown } from 'lucide-react';
 import { telephone1, telephone2 } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';
+import { LogoMark } from '@/components/Header';
 
 export function Hero() {
   return (
@@ -10,9 +11,7 @@ export function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 flex items-center justify-center"
       >
-        <span className="select-none font-display text-[42vw] font-extrabold leading-none text-white/[0.035] lg:text-[34vw]">
-          TT
-        </span>
+        <LogoMark className="h-[42vw] w-[42vw] max-h-[620px] max-w-[620px] opacity-[0.045] lg:h-[34vw] lg:w-[34vw]" />
       </div>
       <div
         aria-hidden="true"

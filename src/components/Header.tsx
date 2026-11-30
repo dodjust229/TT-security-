@@ -10,24 +10,20 @@ const liens = [
   { href: '#contact', label: 'Contact' },
 ];
 
+export function LogoMark({ className = '' }: { className?: string }) {
+  return <img src="/tt-security-mark.svg" alt="" aria-hidden="true" className={className} />;
+}
+
 export function Logo({ varianteFoncee = false }: { varianteFoncee?: boolean }) {
   return (
     <a href="#accueil" className="flex items-center gap-3" aria-label="TT SECURITY, accueil">
-      <span
-        className={`flex h-10 w-10 items-center justify-center rounded-lg border font-display text-sm tracking-wider ${
-          varianteFoncee
-            ? 'border-vert-500/40 bg-nuit-900 text-vert-400'
-            : 'border-white/15 bg-white/5 text-white'
-        }`}
-      >
-        <span className="font-extrabold">TT</span>
-      </span>
+      <LogoMark className="h-10 w-10 shrink-0" />
       <span className="leading-tight">
         <strong className="block font-display text-base font-extrabold tracking-wide text-white">
-          TT SECURITY
+          <span className="text-vert-400">TT</span> SECURITY
         </strong>
         <small
-          className={`block text-[10px] uppercase tracking-[0.22em] ${
+          className={`block text-[10px] uppercase tracking-[0.18em] ${
             varianteFoncee ? 'text-nuit-300' : 'text-white/60'
           }`}
         >

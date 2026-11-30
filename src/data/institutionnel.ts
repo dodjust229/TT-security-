@@ -11,6 +11,12 @@ export const telephone2 = {
   tel: 'tel:+2290197280191',
 } as const;
 
+export const informationsAffiche = {
+  adresse: '06 BP 2076 Cotonou (République du Bénin)',
+  email: 'ttsecurite2015@gmail.com',
+  numerosLusSurAffiche: '+229 97 08 02 71 / 01 40 54 38 56',
+} as const;
+
 export const services = [
   {
     numero: '01',

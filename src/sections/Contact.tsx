@@ -1,6 +1,7 @@
 import { Phone, MessageCircle, MapPin, Clock } from 'lucide-react';
-import { telephone1, telephone2 } from '@/data/institutionnel';
+import { informationsAffiche, telephone1, telephone2 } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';
+import { LogoMark } from '@/components/Header';
 
 export function Contact() {
   return (
@@ -9,9 +10,7 @@ export function Contact() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 flex items-center justify-center"
       >
-        <span className="select-none font-display text-[36vw] font-extrabold leading-none text-white/[0.03]">
-          TT
-        </span>
+        <LogoMark className="h-[36vw] w-[36vw] max-h-[520px] max-w-[520px] opacity-[0.035]" />
       </div>
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2 lg:px-8">
         <Reveal>
@@ -33,7 +32,7 @@ export function Contact() {
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-vert-400" aria-hidden="true" />
-              Société basée au Bénin, active notamment sur la plateforme portuaire de Cotonou.
+              {informationsAffiche.adresse}, adresse communiquée sur l’affiche fournie.
             </li>
           </ul>
         </Reveal>
@@ -90,7 +89,7 @@ export function Contact() {
               </a>
             </div>
             <p className="mt-6 rounded-lg border border-white/10 bg-nuit-900/60 px-4 py-3 text-xs leading-relaxed text-nuit-300">
-              Un formulaire de demande de devis est prévu dans une prochaine étape. Il sera activé
+              E-mail communiqué sur l’affiche : <span className="text-white">{informationsAffiche.email}</span>. Adresse et e-mail à confirmer par la direction avant publication définitive. Un formulaire de demande de devis est prévu dans une prochaine étape. Il sera activé
               uniquement après validation du circuit de conformité et de traitement des demandes par
               la direction. En attendant, appelez-nous ou écrivez-nous sur WhatsApp.
             </p>
