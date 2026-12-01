@@ -86,7 +86,5 @@ Dépôt de CV, espace administrateur, CRM, portail client, paiement en ligne et 
 
 ## Évolution sur branche dédiée
 
-Les améliorations institutionnelles sont préparées sur une branche de travail isolée. Elles ne
-sont pas fusionnées dans `main` et ne déclenchent aucun déploiement Render sans validation finale.
-Voir `docs/audit-evolution-v1.md` pour l'inventaire des contenus et des éléments encore soumis à
-validation.
+Les évolutions validées sont fusionnées dans `main` et déployées automatiquement sur Render.
+Voir `docs/audit-evolution-v1.md` pour l'inventaire des contenus et des éléments encore soumis à validation.
