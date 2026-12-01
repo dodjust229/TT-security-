@@ -42,6 +42,18 @@ section[id] {
   transform-origin: center;
 }
 
+.logo-backdrop {
+  filter: blur(4px);
+  opacity: 0.82;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 255, 255, 0.75) 0%,
+    rgba(255, 255, 255, 0.48) 42%,
+    rgba(255, 255, 255, 0.12) 76%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
 .hero-orbit {
   animation: ambient-float 9s ease-in-out infinite;
 }

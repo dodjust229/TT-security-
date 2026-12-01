@@ -16,15 +16,16 @@ export function Logo() {
   return (
     <a
       href="#accueil"
-      className="inline-flex h-[4rem] w-[5.25rem] items-center justify-center overflow-hidden rounded-lg border border-white/50 bg-white px-1.5 py-1 shadow-lg shadow-black/10 transition hover:shadow-black/20"
+      className="relative inline-flex h-12 w-16 items-center justify-center transition-transform duration-300 hover:scale-[1.03]"
       aria-label="TT SECURITY SARL, accueil"
     >
+      <span aria-hidden="true" className="logo-backdrop absolute inset-[-0.75rem] rounded-full" />
       <img
         src="/tt-security-logo.png"
         alt=""
         width={837}
         height={640}
-        className="h-full w-full object-contain"
+        className="relative z-10 h-full w-full object-contain"
         decoding="async"
       />
     </a>

@@ -1,5 +1,4 @@
-import { Shield, Phone, MessageCircle, ArrowDown } from 'lucide-react';
-import { telephone1, telephone2, services } from '@/data/institutionnel';
+import { ArrowDown, ArrowUpRight, Shield } from 'lucide-react';
 import { Reveal } from '@/components/Reveal';
 
 export function Hero() {
@@ -21,7 +20,7 @@ export function Hero() {
             style={{ animationDelay: '0ms' }}
           >
             <Shield className="h-4 w-4" aria-hidden="true" />
-            La sécurité, avec exigence
+            Sécurité Tout Territoire
           </p>
           <h1
             className="animate-hero mt-6 font-display text-[clamp(1.875rem,8vw,3rem)] font-extrabold leading-[1.15] text-white sm:text-5xl lg:text-5xl"
@@ -35,47 +34,30 @@ export function Hero() {
             className="animate-hero mt-6 max-w-xl text-base leading-relaxed text-nuit-100 sm:text-lg"
             style={{ animationDelay: '240ms' }}
           >
-            TT SECURITY SARL intervient dans la surveillance des matériels privés et publics, le
-            gardiennage, la sûreté des biens meubles et immeubles et la garde rapprochée.
+            TT SECURITY SARL accompagne les acteurs publics et privés dans la protection de leurs
+            personnes, de leurs matériels et de leurs biens.
           </p>
           <div
             className="animate-hero mt-9 flex flex-col gap-3 sm:flex-row sm:items-center"
             style={{ animationDelay: '360ms' }}
           >
             <a
-              href="#contact"
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-vert-500 px-6 py-3.5 font-semibold text-white shadow-lg shadow-vert-500/25 transition hover:-translate-y-0.5 hover:bg-vert-400"
+              href="#services"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-vert-500 px-6 py-3.5 font-semibold text-nuit-950 shadow-lg shadow-vert-500/25 transition hover:-translate-y-0.5 hover:bg-vert-400"
             >
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              Contacter TT SECURITY
+              Découvrir nos expertises
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
-              href={telephone1.whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/20 px-6 py-3.5 font-semibold text-white transition hover:-translate-y-0.5 hover:border-vert-400 hover:text-vert-400"
+              href="#contact"
+              className="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/20 px-6 py-3.5 font-semibold text-white transition hover:-translate-y-0.5 hover:border-vert-400 hover:text-vert-400"
             >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              Écrire sur WhatsApp
+              Contacter TT SECURITY
             </a>
           </div>
-          <p
-            className="animate-hero mt-6 text-sm text-nuit-300"
-            style={{ animationDelay: '480ms' }}
-          >
-            Contact direct :{' '}
-            <a href={telephone1.tel} className="font-semibold text-white hover:text-vert-400">
-              {telephone1.affichage}
-            </a>{' '}
-            ·{' '}
-            <a href={telephone2.tel} className="font-semibold text-white hover:text-vert-400">
-              {telephone2.affichage}
-            </a>
-          </p>
         </div>
 
         <div
-          aria-hidden="true"
           className="animate-hero relative hidden lg:block"
           style={{ animationDelay: '520ms' }}
         >
@@ -88,40 +70,32 @@ export function Hero() {
                 <div className="absolute inset-0 opacity-25 [background-image:linear-gradient(rgba(255,255,255,.07)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.07)_1px,transparent_1px)] [background-size:28px_28px]" />
                 <div className="absolute h-72 w-72 rounded-full border border-vert-400/20 shadow-[0_0_100px_rgba(23,163,74,0.12)]" />
                 <div className="absolute h-56 w-56 rounded-full border border-white/[0.08]" />
-                <div className="relative z-10 rounded-2xl border border-white/70 bg-white p-3 shadow-2xl shadow-black/40">
+                <div className="relative z-10 w-full max-w-[25rem]">
+                  <span
+                    aria-hidden="true"
+                    className="logo-backdrop absolute inset-[-2rem] rounded-full"
+                  />
                   <img
                     src="/tt-security-logo.png"
-                    alt=""
+                    alt="Logo TT SECURITY"
                     width={837}
                     height={640}
-                    className="poster-mark block w-[min(100%,21rem)] object-contain"
+                    className="poster-mark relative block w-full object-contain drop-shadow-[0_12px_24px_rgba(0,0,0,0.2)]"
                     decoding="async"
                   />
                 </div>
-                <p className="relative z-10 mt-7 text-center text-xs font-semibold uppercase tracking-[0.22em] text-vert-300">
-                  Surveillance · Gardiennage · Sûreté
-                </p>
-                <p className="relative z-10 mt-2 text-center text-xs tracking-[0.12em] text-nuit-300">
-                  Garde rapprochée
-                </p>
               </div>
-            </div>
-            <div className="absolute -bottom-5 -left-5 rounded-xl border border-white/10 bg-nuit-950/90 px-4 py-3 shadow-xl shadow-black/30">
-              <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-vert-400">
-                TT SECURITY SARL
-              </span>
-              <span className="mt-1 block text-xs text-white/85">Au service des personnes et des biens</span>
             </div>
           </div>
         </div>
       </div>
 
       <a
-        href="#entreprise"
+        href="#vitrine"
         className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-nuit-300 transition hover:text-vert-400 sm:flex"
-        aria-label="Descendre vers la présentation de l'entreprise"
+        aria-label="Découvrir l’identité de TT SECURITY"
       >
-        <span className="text-[10px] uppercase tracking-[0.3em]">Découvrir</span>
+        <span className="text-[10px] uppercase tracking-[0.3em]">Tout Territoire</span>
         <ArrowDown className="h-4 w-4 animate-bounce" aria-hidden="true" />
       </a>
     </section>
@@ -137,18 +111,14 @@ export function Entreprise() {
             01 — L’entreprise
           </p>
           <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            TT SECURITY SARL,{' '}
-            <span className="text-vert-400">au service des personnes et des biens.</span>
+            Plus de 15 ans d’expérience au service de{' '}
+            <span className="text-vert-400">la sécurité.</span>
           </h2>
           <p className="mt-6 leading-relaxed text-nuit-100">
-            TT SECURITY SARL est une société exerçant dans les domaines de la surveillance des
-            matériels privés et publics, du gardiennage, de la sûreté des biens meubles et immeubles
-            ainsi que de la garde rapprochée.
-          </p>
-          <p className="mt-4 leading-relaxed text-nuit-100">
-            Présente depuis plusieurs années dans le secteur de la sécurité, la société a accompagné
-            différentes organisations publiques et privées dans leurs besoins de surveillance et de
-            protection.
+            TT SECURITY SARL accompagne les acteurs publics et privés dans leurs besoins de
+            surveillance et de protection. Son expérience s’exprime à travers quatre domaines :
+            surveillance des matériels privés et publics, gardiennage, sûreté des biens meubles et
+            immeubles et garde rapprochée.
           </p>
           <a
             href="#services"
@@ -159,24 +129,27 @@ export function Entreprise() {
           </a>
         </Reveal>
         <Reveal delay={120}>
-          <div className="relative isolate overflow-hidden rounded-2xl border border-white/10 bg-nuit-950/70 p-7 sm:p-9">
+          <div className="relative isolate flex min-h-[20rem] flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-nuit-800/80 via-nuit-950 to-nuit-950 p-7 sm:p-9">
             <img
               aria-hidden="true"
               src="/tt-security-logo.png"
               alt=""
-              className="pointer-events-none absolute -right-8 -top-7 w-44 opacity-[0.08] mix-blend-multiply"
+              className="pointer-events-none absolute -right-8 -top-7 w-56 opacity-[0.08] mix-blend-screen"
             />
             <p className="relative text-xs font-semibold uppercase tracking-[0.25em] text-vert-400">
-              Domaines d’intervention
+              L’expérience TT SECURITY
             </p>
-            <ul className="relative mt-6 space-y-3">
-              {services.map((service) => (
-                <li key={service.numero} className="flex gap-3 text-sm leading-relaxed text-nuit-100">
-                  <span className="font-display font-bold text-vert-400">{service.numero}</span>
-                  <span>{service.titre}</span>
-                </li>
-              ))}
-            </ul>
+            <div className="relative mt-10 flex items-end gap-4">
+              <span className="font-display text-8xl font-extrabold leading-none tracking-tight text-white sm:text-9xl">
+                15<span className="text-vert-400">+</span>
+              </span>
+              <span className="mb-3 max-w-24 text-sm font-medium leading-snug text-nuit-100">
+                années d’expérience
+              </span>
+            </div>
+            <p className="relative mt-7 max-w-sm border-t border-white/10 pt-5 text-sm leading-relaxed text-nuit-100">
+              Une expérience mise au service des personnes, des matériels et des biens.
+            </p>
           </div>
         </Reveal>
       </div>

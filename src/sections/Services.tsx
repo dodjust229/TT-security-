@@ -9,7 +9,7 @@ export function Services() {
         aria-hidden="true"
         src="/tt-security-logo.png"
         alt=""
-        className="pointer-events-none absolute -right-16 top-10 w-[28vw] max-w-[26rem] opacity-[0.035] mix-blend-multiply"
+        className="pointer-events-none absolute -right-16 top-10 w-[28vw] max-w-[26rem] opacity-[0.04] mix-blend-screen"
       />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
@@ -20,8 +20,8 @@ export function Services() {
             Quatre domaines d’intervention, <span className="text-vert-400">une seule exigence.</span>
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-nuit-100">
-            Les domaines d’intervention communiqués par TT SECURITY sont présentés ici sans ajout
-            de prestations non confirmées.
+            Surveillance, gardiennage, sûreté des biens et garde rapprochée : quatre expertises au
+            service des besoins de sécurité des acteurs publics et privés.
           </p>
         </Reveal>
 

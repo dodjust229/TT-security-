@@ -2,27 +2,51 @@ import { Reveal } from '@/components/Reveal';
 
 export function References() {
   return (
-    <section id="references" className="grain relative overflow-hidden bg-nuit-950 py-24 lg:py-32">
+    <section id="references" className="grain relative isolate overflow-hidden bg-nuit-950 py-24 lg:py-32">
+      <img
+        aria-hidden="true"
+        src="/tt-security-logo.png"
+        alt=""
+        className="pointer-events-none absolute -right-20 top-0 w-[min(52vw,38rem)] opacity-[0.035] mix-blend-screen"
+      />
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-vert-400">
             04 — Références
           </p>
           <h2 className="mt-4 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            La confiance commence par <span className="text-vert-400">des informations vérifiables.</span>
+            La confiance se construit dans <span className="text-vert-400">la durée.</span>
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-nuit-100">
-            Les références communiquées par l’entreprise ne sont pas affichées tant que leur
-            exactitude et l’autorisation de citation ne sont pas confirmées.
+            TT SECURITY accompagne des organisations publiques et privées. La discrétion
+            professionnelle guide la communication autour de chaque organisation et de chaque
+            mission.
           </p>
         </Reveal>
-        <Reveal delay={90}>
-          <div className="mt-10 flex max-w-2xl items-start gap-4 rounded-xl border border-white/10 bg-nuit-900/70 p-6">
-            <span aria-hidden="true" className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-vert-400" />
-            <p className="text-sm leading-relaxed text-nuit-100">
-              Les noms de clients, logos et détails de missions seront ajoutés uniquement après
-              validation par TT SECURITY et autorisation des organisations concernées.
-            </p>
+        <Reveal delay={90} className="relative">
+          <div className="mt-10 grid gap-4 sm:grid-cols-2">
+            <article className="rounded-2xl border border-white/10 bg-nuit-900/70 p-6 sm:p-7">
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-vert-400">
+                Secteur public
+              </p>
+              <h3 className="mt-3 font-display text-xl font-bold text-white">
+                Surveillance et protection des matériels
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-nuit-100">
+                Une attention portée aux biens et équipements des organisations publiques.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-white/10 bg-nuit-900/70 p-6 sm:p-7">
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-vert-400">
+                Secteur privé
+              </p>
+              <h3 className="mt-3 font-display text-xl font-bold text-white">
+                Gardiennage et sûreté des biens
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-nuit-100">
+                La protection des biens meubles et immeubles au cœur des activités de TT SECURITY.
+              </p>
+            </article>
           </div>
         </Reveal>
       </div>

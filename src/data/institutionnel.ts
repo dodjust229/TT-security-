@@ -11,35 +11,36 @@ export const telephone2 = {
   tel: 'tel:+2290197280191',
 } as const;
 
-const adresseIndicative =
-  'Togblégbé, carré 325, lot n°005, avant le carrefour Tunde Motors, Finagnon, Cotonou, Bénin';
-
 export const localisation = {
-  adresse: adresseIndicative,
-  source: 'Ancienne fiche Pages Jaunes',
-  mapsEmbed: `https://www.google.com/maps?q=${encodeURIComponent(adresseIndicative)}&output=embed`,
-  itineraire: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(adresseIndicative)}`,
+  mapsEmbed:
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.82478825423243!2d2.4840384615400803!3d6.368596807149037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103cabcb47911f45%3A0x5a236530e0d5f5ae!2sTT%20SECURITY!5e0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103cabcb47911f45%3A0x5a236530e0d5f5ae!2sTT%20SECURITY!5e0!3m2!1sfr!2sus!4v1796109552158!5m2!1sfr!2sus',
+  itineraire:
+    'https://www.google.com/maps/dir/?api=1&destination=6.368596807149037%2C2.4840384615400803',
 } as const;
 
 export const services = [
   {
     numero: '01',
     titre: 'Surveillance des matériels privés et publics',
-    description: 'Surveillance des matériels et équipements privés ou publics.',
+    description:
+      'Une présence de surveillance appliquée aux matériels et équipements des secteurs privé et public.',
   },
   {
     numero: '02',
     titre: 'Gardiennage',
-    description: 'Prestations de gardiennage, définies selon le besoin exprimé.',
+    description:
+      'Le gardiennage contribue à la protection des sites, installations et biens confiés.',
   },
   {
     numero: '03',
     titre: 'Sûreté des biens meubles et immeubles',
-    description: 'Sûreté des biens meubles et immeubles.',
+    description:
+      'La sûreté couvre la protection des biens meubles et immeubles, selon les enjeux de chaque site.',
   },
   {
     numero: '04',
     titre: 'Garde rapprochée',
-    description: 'Prestations de garde rapprochée.',
+    description:
+      'Une prestation de protection rapprochée centrée sur la sécurité des personnes accompagnées.',
   },
 ] as const;

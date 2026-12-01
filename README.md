@@ -1,4 +1,4 @@
-# TT SECURITY — Site vitrine V1
+# TT SECURITY — Site institutionnel
 
 Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bénin.
 
@@ -6,6 +6,8 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
 
 ## Identité
 
+- **TT :** Tout Territoire — Sécurité Tout Territoire.
+- **Expérience :** plus de 15 ans.
 - **Couleurs officielles :** vert sécurité, bleu nuit, blanc.
 - **Services confirmés (et uniquement ceux-ci) :**
   1. Surveillance des matériels privés et publics
@@ -13,11 +15,11 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
   3. Sûreté des biens meubles et immeubles
   4. Garde rapprochée
 - **Coordonnées :** 01 97 60 32 90 · 01 97 28 01 91 · WhatsApp sur le premier numéro (+229).
-- **Logo :** `public/tt-security-logo.png` est un recadrage fidèle du logo fourni par la direction (853 × 747 px), sans redessin ni déformation.
-- **Identité visuelle :** le logo original est utilisé dans l'en-tête, le pied de page, la vitrine et en filigrane discret. Son mouvement est limité à une respiration très légère et respecte `prefers-reduced-motion`.
+- **Logo :** `public/tt-security-logo.png` est extrait de la version visuelle fournie par la direction, sans redessin ni déformation, avec un fond transparent.
+- **Identité visuelle :** le logo est utilisé dans l'en-tête, le pied de page, la vitrine et en filigrane discret. Son mouvement est limité à une respiration très légère et respecte `prefers-reduced-motion`.
 - **Informations lisibles sur l'affiche :** 06 BP 2076 Cotonou (République du Bénin) et
   `ttsecurite2015@gmail.com`, à confirmer avant publication définitive.
-- **Localisation indicative :** l’adresse relevée sur une ancienne fiche Pages Jaunes est affichée avec un avertissement explicite et une carte Google Maps basée sur une recherche textuelle. Le point exact reste à confirmer.
+- **Localisation :** la carte Google Maps officielle fournie par TT SECURITY est intégrée à la section Contact avec un lien d’itinéraire.
 
 ## Technologies
 
@@ -42,18 +44,18 @@ Créer un service **Static Site** relié à ce dépôt :
 - Build Command : `npm run build`
 - Publish Directory : `dist`
 
-Le fichier `render.yaml` est configuré en conséquence. Les fichiers `app.ts`, `render.ts` et
-`pnpm-lock.yaml` concernent un ancien webhook séparé : ils ne font pas partie du site et ne
-doivent pas être déployés comme page publique.
+Le fichier `render.yaml` est configuré en conséquence. Les fichiers `app.ts` et `render.ts`
+concernent un ancien webhook séparé : ils ne font pas partie du site et ne doivent pas être
+déployés comme page publique.
 
-## À valider avant publication
+## Informations internes
 
 1. Obtenir un original vectoriel du logo si disponible pour les usages d’impression ; le site utilise l’image fournie, recadrée sans redessin.
 2. La page « À propos » reprend la présentation institutionnelle déjà présente dans `docs/contenu-institutionnel-v1.md`. Le texte intégral séparé mentionné dans le brief n'est pas fourni dans les fichiers du projet et n'a pas été reconstitué.
 3. Confirmer les titres sportifs de SODJINOU Fulbert avant publication détaillée.
 4. Confirmer l'autorisation de citer les références clients (SOBEBRA, MAEP, NYM, DIFEZI, LNB,
    Port Autonome de Cotonou) — aucun logo tiers n'est utilisé.
-5. Confirmer l’adresse indiquée sur l’ancienne fiche Pages Jaunes, l’e-mail, les horaires et les zones d’intervention. La carte et l’itinéraire restent indicatifs. L'affiche montre aussi
+5. Confirmer l'e-mail, les horaires et les zones d’intervention. L'affiche montre aussi
    des numéros différents (`+229 97 08 02 71 / 01 40 54 38 56`) : ils ne remplacent pas les numéros
    actuellement validés sans confirmation explicite.
 6. Définir le nom de domaine définitif, puis actualiser le sitemap et les métadonnées SEO.
@@ -62,7 +64,7 @@ doivent pas être déployés comme page publique.
    tarifs visibles ne sont pas intégrés au site car elles ne figurent pas parmi les quatre services
    institutionnels confirmés.
 
-## Périmètre exclu de cette V1
+## Périmètre du site
 
 Formulaire de devis (désactivé tant que la conformité n'est pas validée), dépôt de CV, espace
 administrateur, CRM, portail client, paiement en ligne, chatbot.

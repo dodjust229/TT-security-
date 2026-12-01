@@ -11,18 +11,28 @@ export function Carrieres() {
             03 — Carrières
           </p>
           <h2 className="mt-4 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            Vous souhaitez en savoir plus sur <span className="text-vert-400">les opportunités ?</span>
+            Faites connaître votre <span className="text-vert-400">parcours.</span>
           </h2>
           <p className="mt-5 max-w-2xl leading-relaxed text-nuit-100">
-            Ce site ne publie pas d’offres d’emploi et ne collecte pas de CV. Pour vous renseigner,
-            contactez TT SECURITY directement par téléphone.
+            Les personnes intéressées par les métiers de la surveillance, du gardiennage, de la
+            sûreté ou de la garde rapprochée peuvent présenter leur parcours directement à
+            TT SECURITY.
+          </p>
+          <p className="mt-4 max-w-2xl leading-relaxed text-nuit-100">
+            Lors de votre appel, précisez votre expérience et le domaine qui vous intéresse afin
+            d’orienter votre démarche.
           </p>
           <a
             href={telephone1.tel}
-            className="mt-7 inline-flex items-center gap-2 rounded-lg border border-vert-400/50 px-5 py-3 font-semibold text-white transition hover:bg-vert-500 hover:text-nuit-950"
+            className="mt-7 inline-flex min-h-12 items-center gap-3 rounded-lg border border-vert-400/50 px-5 py-3 font-semibold text-white transition hover:bg-vert-500 hover:text-nuit-950"
           >
             <Phone className="h-4 w-4 text-vert-300" aria-hidden="true" />
-            Appeler le {telephone1.affichage}
+            <span>
+              <span className="block">Appeler le {telephone1.affichage}</span>
+              <span className="block text-xs font-normal text-nuit-300">
+                Pour présenter votre candidature
+              </span>
+            </span>
           </a>
         </Reveal>
       </div>

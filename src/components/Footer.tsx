@@ -9,8 +9,8 @@ export function Footer() {
         <div>
           <Logo />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-nuit-300">
-            Surveillance, gardiennage, sûreté des biens et garde rapprochée — au service des
-            personnes et des biens.
+            Sécurité Tout Territoire : surveillance, gardiennage, sûreté des biens et garde
+            rapprochée.
           </p>
         </div>
         <nav aria-label="Pied de page">
