@@ -2,49 +2,44 @@ import { Reveal } from '@/components/Reveal';
 
 export function References() {
   return (
-    <section id="references" className="grain relative isolate overflow-hidden bg-nuit-950 py-24 lg:py-32">
-      <img
-        aria-hidden="true"
-        src="/tt-security-logo.png"
-        alt=""
-        className="pointer-events-none absolute -right-20 top-0 w-[min(52vw,38rem)] opacity-[0.035] mix-blend-screen"
-      />
+    <section id="references" className="bg-paper-100 py-20 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-vert-400">
-            04 — Références
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-electric-700">
+            Références
           </p>
-          <h2 className="mt-4 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            La confiance se construit dans <span className="text-vert-400">la durée.</span>
+          <h2 className="mt-4 max-w-3xl font-display text-3xl font-extrabold leading-tight tracking-tight text-ink-950 sm:text-4xl">
+            Une expérience auprès d’organisations publiques et privées.
           </h2>
-          <p className="mt-4 max-w-2xl leading-relaxed text-nuit-100">
-            TT SECURITY accompagne des organisations publiques et privées. La discrétion
-            professionnelle guide la communication autour de chaque organisation et de chaque
-            mission.
+          <p className="mt-4 max-w-2xl leading-relaxed text-ink-600">
+            La discrétion professionnelle guide la présentation des organisations accompagnées et
+            des missions réalisées.
           </p>
         </Reveal>
-        <Reveal delay={90} className="relative">
-          <div className="mt-10 grid gap-4 sm:grid-cols-2">
-            <article className="rounded-2xl border border-white/10 bg-nuit-900/70 p-6 sm:p-7">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-vert-400">
+        <Reveal delay={90}>
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            <article className="rounded-2xl border border-paper-200 bg-white p-6 sm:p-8">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-electric-700">
                 Secteur public
               </p>
-              <h3 className="mt-3 font-display text-xl font-bold text-white">
-                Surveillance et protection des matériels
+              <h3 className="mt-4 font-display text-xl font-extrabold text-ink-950">
+                Organisations et acteurs institutionnels
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-nuit-100">
-                Une attention portée aux biens et équipements des organisations publiques.
+              <p className="mt-3 text-sm leading-relaxed text-ink-600">
+                Une présence auprès d’organisations du secteur public, dans le respect de la
+                confidentialité des missions.
               </p>
             </article>
-            <article className="rounded-2xl border border-white/10 bg-nuit-900/70 p-6 sm:p-7">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-vert-400">
+            <article className="rounded-2xl border border-paper-200 bg-white p-6 sm:p-8">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-electric-700">
                 Secteur privé
               </p>
-              <h3 className="mt-3 font-display text-xl font-bold text-white">
-                Gardiennage et sûreté des biens
+              <h3 className="mt-4 font-display text-xl font-extrabold text-ink-950">
+                Entreprises et organisations privées
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-nuit-100">
-                La protection des biens meubles et immeubles au cœur des activités de TT SECURITY.
+              <p className="mt-3 text-sm leading-relaxed text-ink-600">
+                Des missions conduites auprès d’acteurs privés, dans le respect des engagements et
+                de la discrétion professionnelle.
               </p>
             </article>
           </div>

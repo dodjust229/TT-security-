@@ -7,10 +7,7 @@ html {
 }
 
 body {
-  @apply bg-nuit-950 font-body text-nuit-100 antialiased;
-  background-image:
-    radial-gradient(ellipse at 12% 0%, rgba(23, 163, 74, 0.06), transparent 34%),
-    radial-gradient(ellipse at 88% 55%, rgba(27, 68, 104, 0.08), transparent 42%);
+  @apply bg-paper-50 font-body text-ink-900 antialiased;
 }
 
 section[id] {
@@ -18,18 +15,19 @@ section[id] {
 }
 
 ::selection {
-  @apply bg-vert-500 text-white;
+  @apply bg-electric-500 text-white;
 }
 
 :focus-visible {
-  @apply outline-none ring-2 ring-vert-400 ring-offset-2 ring-offset-nuit-950;
+  @apply outline-none ring-2 ring-electric-500 ring-offset-2 ring-offset-paper-50;
 }
 
 .reveal {
   opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(16px);
+  transition:
+    opacity 0.48s cubic-bezier(0.2, 0.75, 0.25, 1),
+    transform 0.48s cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 
 .reveal.is-visible {
@@ -37,93 +35,38 @@ section[id] {
   transform: none;
 }
 
-.poster-mark {
-  animation: logo-breathe 7s ease-in-out infinite;
-  transform-origin: center;
-}
-
-.logo-backdrop {
-  filter: blur(4px);
-  opacity: 0.82;
-  background: radial-gradient(
-    ellipse at center,
-    rgba(255, 255, 255, 0.75) 0%,
-    rgba(255, 255, 255, 0.48) 42%,
-    rgba(255, 255, 255, 0.12) 76%,
-    rgba(255, 255, 255, 0) 100%
-  );
-}
-
-.hero-orbit {
-  animation: ambient-float 9s ease-in-out infinite;
-}
-
-.grain::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0.35;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 3px 3px;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
   .reveal {
     opacity: 1;
     transform: none;
-    transition: none;
-  }
-  .animate-bounce {
-    animation: none !important;
-  }
-  .animate-hero {
-    animation: none !important;
-    opacity: 1 !important;
-  }
-  .poster-mark {
-    animation: none;
-  }
-  .hero-orbit {
-    animation: none;
-  }
-}
-
-@keyframes logo-breathe {
-  0%,
-  100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.012);
   }
 }
 
 .animate-hero {
   opacity: 0;
-  animation: hero-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: hero-in 0.62s cubic-bezier(0.2, 0.75, 0.25, 1) forwards;
 }
 
 @keyframes hero-in {
   from {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
     transform: none;
-  }
-}
-
-@keyframes ambient-float {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-8px);
   }
 }

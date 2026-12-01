@@ -1,14 +1,13 @@
 import { useEffect, useState } from 'react';
-import { Menu, X, Phone } from 'lucide-react';
+import { ArrowUpRight, Menu, X, Phone } from 'lucide-react';
 import { telephone1, telephone2 } from '@/data/institutionnel';
 
 const liens = [
-  { href: '#accueil', label: 'Accueil' },
   { href: '#entreprise', label: 'À propos' },
-  { href: '#services', label: 'Services' },
-  { href: '#carrieres', label: 'Carrières' },
+  { href: '#services', label: 'Expertises' },
+  { href: '#direction', label: 'Direction' },
   { href: '#references', label: 'Références' },
-  { href: '#localisation', label: 'Localisation' },
+  { href: '#carrieres', label: 'Carrières' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -16,16 +15,15 @@ export function Logo() {
   return (
     <a
       href="#accueil"
-      className="relative inline-flex h-12 w-16 items-center justify-center transition-transform duration-300 hover:scale-[1.03]"
+      className="inline-flex h-10 w-14 items-center justify-center transition-transform duration-300 hover:scale-[1.02]"
       aria-label="TT SECURITY SARL, accueil"
     >
-      <span aria-hidden="true" className="logo-backdrop absolute inset-[-0.75rem] rounded-full" />
       <img
         src="/tt-security-logo.png"
         alt=""
         width={837}
         height={640}
-        className="relative z-10 h-full w-full object-contain"
+        className="h-full w-full object-contain"
         decoding="async"
       />
     </a>
@@ -56,49 +54,53 @@ export function Header() {
     <>
       <a
         href="#contenu"
-        className="sr-only fixed left-4 top-4 z-[60] rounded bg-white px-4 py-3 font-semibold text-nuit-950 focus:not-sr-only"
+        className="sr-only fixed left-4 top-4 z-[60] rounded bg-white px-4 py-3 font-semibold text-ink-950 focus:not-sr-only"
       >
         Aller au contenu
       </a>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-          defile || ouvert ? 'bg-nuit-950/95 shadow-lg shadow-black/30 backdrop-blur' : 'bg-transparent'
+        className={`fixed inset-x-0 top-0 z-50 border-b border-paper-200/80 bg-paper-50/90 backdrop-blur-xl transition-shadow duration-300 ${
+          defile || ouvert ? 'shadow-lg shadow-ink-950/5' : 'shadow-none'
         }`}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 xl:px-8">
           <Logo />
-          <nav className="hidden items-center gap-5 lg:flex" aria-label="Navigation principale">
+          <nav className="hidden items-center gap-4 xl:flex" aria-label="Navigation principale">
             {liens.map((lien) => (
               <a
                 key={lien.href}
                 href={lien.href}
-                className="text-sm font-medium text-white/75 transition hover:text-vert-400"
+                className="text-sm font-semibold text-ink-700 transition-colors hover:text-electric-600"
               >
                 {lien.label}
               </a>
             ))}
             <a
-              href={telephone1.tel}
-              className="flex items-center gap-2 rounded-lg bg-vert-500 px-4 py-2 text-sm font-semibold text-nuit-950 transition hover:bg-vert-400"
+              href="#devis"
+              className="inline-flex items-center gap-2 rounded-xl bg-electric-600 px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-electric-600/15 transition hover:-translate-y-0.5 hover:bg-electric-700"
             >
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              {telephone1.affichage}
+              Devis professionnel
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </nav>
           <button
             type="button"
-            className="rounded-lg border border-white/15 p-2 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vert-400 lg:hidden"
+            className="rounded-xl border border-paper-300 p-2.5 text-ink-900 transition-colors hover:border-electric-400 hover:text-electric-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric-500 xl:hidden"
             aria-label={ouvert ? 'Fermer le menu' : 'Ouvrir le menu'}
             aria-expanded={ouvert}
             aria-controls="navigation-mobile"
             onClick={() => setOuvert((v) => !v)}
           >
-            {ouvert ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {ouvert ? (
+              <X className="h-5 w-5" aria-hidden="true" />
+            ) : (
+              <Menu className="h-5 w-5" aria-hidden="true" />
+            )}
           </button>
         </div>
         <nav
           id="navigation-mobile"
-          className="border-t border-white/10 bg-nuit-950/98 px-5 pb-6 pt-2 backdrop-blur lg:hidden"
+          className="border-t border-paper-200 bg-white/98 px-5 pb-6 pt-2 backdrop-blur xl:hidden"
           aria-label="Menu mobile"
           hidden={!ouvert}
         >
@@ -107,26 +109,34 @@ export function Header() {
               key={lien.href}
               href={lien.href}
               onClick={() => setOuvert(false)}
-              className="block border-b border-white/5 py-3 text-base text-white/85 transition hover:text-vert-400"
+              className="block border-b border-paper-200 py-3 text-base font-medium text-ink-900 transition-colors hover:text-electric-600"
             >
               {lien.label}
             </a>
           ))}
-          <div className="mt-4 space-y-2">
+          <a
+            href="#devis"
+            onClick={() => setOuvert(false)}
+            className="mt-4 flex min-h-12 items-center justify-center gap-2 rounded-xl bg-electric-600 px-4 py-3 font-bold text-white transition-colors hover:bg-electric-700"
+          >
+            Demander un devis
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+          <div className="mt-3 grid gap-2 sm:grid-cols-2">
             <a
               href={telephone1.tel}
-              className="flex items-center justify-center gap-2 rounded-lg bg-vert-500 px-4 py-3 font-semibold text-nuit-950"
+              className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-paper-300 px-4 py-3 font-semibold text-ink-900 transition-colors hover:border-electric-400 hover:text-electric-700"
               onClick={() => setOuvert(false)}
             >
-              <Phone className="h-4 w-4" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-electric-600" aria-hidden="true" />
               Appeler le {telephone1.affichage}
             </a>
             <a
               href={telephone2.tel}
-              className="flex items-center justify-center gap-2 rounded-lg border border-white/20 px-4 py-3 font-semibold text-white"
+              className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-paper-300 px-4 py-3 font-semibold text-ink-900 transition-colors hover:border-electric-400 hover:text-electric-700"
               onClick={() => setOuvert(false)}
             >
-              <Phone className="h-4 w-4" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-electric-600" aria-hidden="true" />
               Appeler le {telephone2.affichage}
             </a>
           </div>

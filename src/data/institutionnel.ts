@@ -23,24 +23,52 @@ export const services = [
     numero: '01',
     titre: 'Surveillance des matériels privés et publics',
     description:
-      'Une présence de surveillance appliquée aux matériels et équipements des secteurs privé et public.',
+      'La surveillance des matériels et des équipements des secteurs public et privé.',
   },
   {
     numero: '02',
     titre: 'Gardiennage',
     description:
-      'Le gardiennage contribue à la protection des sites, installations et biens confiés.',
+      'Le gardiennage des sites, installations et biens confiés à TT SECURITY.',
   },
   {
     numero: '03',
     titre: 'Sûreté des biens meubles et immeubles',
     description:
-      'La sûreté couvre la protection des biens meubles et immeubles, selon les enjeux de chaque site.',
+      'La protection des biens meubles et immeubles, selon les besoins de chaque organisation.',
   },
   {
     numero: '04',
     titre: 'Garde rapprochée',
     description:
-      'Une prestation de protection rapprochée centrée sur la sécurité des personnes accompagnées.',
+      'La protection rapprochée des personnes accompagnées.',
+  },
+] as const;
+
+export const prestationsComplementaires = [
+  'Vidéosurveillance',
+  'Contrôle d’accès',
+  'Système anti-intrusion',
+  'Système anti-braquage',
+  'Protection incendie',
+  'Géolocalisation',
+  'Protocole cérémonial',
+] as const;
+
+export const direction = [
+  {
+    numero: '01',
+    nom: 'Fulbert Sodjinou',
+    fonction: 'Gérant statutaire et directeur général',
+  },
+  {
+    numero: '02',
+    nom: 'Iréné Tovihoudji',
+    fonction: 'Affaires administratives et financières',
+  },
+  {
+    numero: '03',
+    nom: 'Yonnantché Boya',
+    fonction: 'Coordination des activités',
   },
 ] as const;
