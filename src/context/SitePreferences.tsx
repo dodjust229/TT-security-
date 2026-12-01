@@ -249,7 +249,7 @@ const translations = {
           description: 'Entreprise béninoise du secteur brassicole.',
           href: 'https://www.sobebra.bj/',
           logo: 'https://www.sobebra.bj/app/uploads/2025/02/logo-footer.png',
-          logoFallback: 'https://www.24haubenin.bj/local/cache-vignettes/L1024xH538/ad68c2d0b326d3844d516fb7f7bdbd-04b7d.png',
+          logoFallback: undefined,
         },
         {
           name: 'Société NYM',
@@ -559,7 +559,7 @@ const translations = {
           description: 'A brewing company in Benin.',
           href: 'https://www.sobebra.bj/',
           logo: 'https://www.sobebra.bj/app/uploads/2025/02/logo-footer.png',
-          logoFallback: 'https://www.24haubenin.bj/local/cache-vignettes/L1024xH538/ad68c2d0b326d3844d516fb7f7bdbd-04b7d.png',
+          logoFallback: undefined,
         },
         {
           name: 'Société NYM',
@@ -869,7 +869,7 @@ const translations = {
           description: 'Brauereiunternehmen in Benin.',
           href: 'https://www.sobebra.bj/',
           logo: 'https://www.sobebra.bj/app/uploads/2025/02/logo-footer.png',
-          logoFallback: 'https://www.24haubenin.bj/local/cache-vignettes/L1024xH538/ad68c2d0b326d3844d516fb7f7bdbd-04b7d.png',
+          logoFallback: undefined,
         },
         {
           name: 'Société NYM',
