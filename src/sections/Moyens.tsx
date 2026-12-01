@@ -1,4 +1,4 @@
-import { ShieldCheck, Truck, Users } from 'lucide-react';
+import { ShieldCheck, Users } from 'lucide-react';
 import { Reveal } from '@/components/Reveal';
 
 export function Moyens() {
@@ -52,22 +52,27 @@ export function Moyens() {
               </article>
             </Reveal>
             <Reveal delay={140}>
-              <article className="rounded-2xl border border-dashed border-paper-300 bg-paper-50 p-6">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-electric-700">
-                  <Truck className="h-5 w-5" aria-hidden="true" />
-                </span>
-                <h3 className="mt-5 font-display text-xl font-extrabold text-ink-950">
-                  Équipements documentés
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink-600">
-                  Les détecteurs, torches et autres équipements approuvés seront publiés dès
-                  réception des photographies réelles validées.
-                </p>
-                <div className="mt-5 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.12em] text-ink-500">
-                  <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-                  Validation des visuels requise
-                </div>
-              </article>
+              <figure className="overflow-hidden rounded-2xl border border-paper-200 bg-white">
+                <img
+                  src="/equipements-detection.webp"
+                  alt="Détecteur de métaux et équipements de contrôle documentés"
+                  width={1365}
+                  height={910}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full object-cover"
+                />
+                <figcaption className="p-5">
+                  <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.12em] text-electric-700">
+                    <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+                    Équipement documenté
+                  </span>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-600">
+                    Présentation d’un détecteur de métaux et d’équipements associés communiqués par
+                    TT SECURITY SARL.
+                  </p>
+                </figcaption>
+              </figure>
             </Reveal>
           </div>
         </div>

@@ -52,16 +52,22 @@ export const direction = [
     numero: '01',
     nom: 'SODJINOU Fulbert',
     fonction: 'Gérant statutaire et Directeur Général',
+    photo: '/sodjinou-fulbert.webp',
+    photoPosition: 'center 28%',
   },
   {
     numero: '02',
     nom: 'TOVIHOUDJI Iréné',
     fonction: 'Directeur des Affaires Financières',
+    photo: '/tovihoudji-irene.webp',
+    photoPosition: 'center 18%',
   },
   {
     numero: '03',
     nom: 'BOYA Yonnantché',
     fonction: 'Associé — Coordination des activités',
+    photo: undefined,
+    photoPosition: undefined,
   },
 ] as const;
 

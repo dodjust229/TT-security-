@@ -26,9 +26,10 @@ La photographie réelle de l’entrée des locaux et du véhicule de service fou
 conversation est intégrée à l’accueil et à la rubrique « Moyens opérationnels ». Elle n’est pas
 présentée comme une preuve d’une prestation ou d’un contrat.
 
-Les portraits réels des dirigeants restent en attente dans des emplacements clairement identifiés.
-Aucun substitut générique ou généré n'est présenté comme un portrait authentique. Les détecteurs,
-torches et autres équipements restent également en attente des photographies approuvées.
+Les portraits réels de SODJINOU Fulbert et de TOVIHOUDJI Iréné sont intégrés dans les fiches
+correspondantes. Le portrait de BOYA Yonnantché reste représenté par un emplacement à fournir.
+Le détecteur de métaux communiqué est intégré dans « Moyens opérationnels ». La photographie du
+cercueil n'est pas utilisée.
 
 ## Parcours commerciaux
 
