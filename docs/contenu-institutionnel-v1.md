@@ -42,10 +42,12 @@ La version demandée présente exactement les organisations suivantes :
 - Société NYM
 - Société DIFEZI
 
-Les présenter comme références communiquées par TT SECURITY SARL, sans préciser de relation
-contractuelle, de mission ou de partenariat non confirmée. Utiliser uniquement les liens fournis
-pour LNB, PAC et SOBEBRA. Ne pas ajouter de lien MAEP, NYM ou DIFEZI avant validation d'une source
-officielle ou d'un annuaire fiable. Aucun logo tiers n'est intégré.
+Les présenter sobrement, sans préciser de relation contractuelle, de mission ou de partenariat
+non confirmée. Les liens officiels retenus sont MAEP (https://agriculture.gouv.bj/), LNB
+(https://loteriebenin.bj/), PAC (https://portdecotonou.bj/) et SOBEBRA
+(https://www.sobebra.bj/). Les logos LNB et PAC sont repris des sites officiels; la version PAC
+utilisée est le logo 2026. Pour MAEP, garder l'icône sectorielle plutôt que d'extraire le logo
+intégré à la page. Pour NYM et DIFEZI, ne pas ajouter de lien ni de logo.
 
 ## 3. Direction et gouvernance
 

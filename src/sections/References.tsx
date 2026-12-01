@@ -28,8 +28,22 @@ export function References() {
               const content = (
                 <>
                   <div className="flex items-start justify-between gap-4">
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-electric-500/10 text-electric-700">
-                      <Icon className="h-5 w-5" aria-hidden="true" />
+                    <span className="flex h-14 w-24 shrink-0 items-center text-electric-700">
+                      {item.logo ? (
+                        <img
+                          src={item.logo}
+                          alt=""
+                          width={96}
+                          height={56}
+                          loading="lazy"
+                          decoding="async"
+                          className="h-full w-full object-contain object-left"
+                        />
+                      ) : (
+                        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-electric-500/10">
+                          <Icon className="h-5 w-5" aria-hidden="true" />
+                        </span>
+                      )}
                     </span>
                     {item.href && (
                       <ArrowUpRight className="h-4 w-4 shrink-0 text-ink-500" aria-hidden="true" />

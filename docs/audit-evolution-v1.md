@@ -40,7 +40,7 @@ cercueil n'est pas utilisée.
 
 ## Informations toujours à confirmer
 
-- Sources officielles ou annuaires fiables pour les liens MAEP, Société NYM et Société DIFEZI.
+- Sources officielles ou annuaires fiables pour les liens et logos NYM et DIFEZI.
 - Biographies, titres sportifs et portraits des responsables.
 - Photographies approuvées des dirigeants, du véhicule, des locaux et des équipements.
 - Adresse professionnelle, horaires et zones d'intervention si leur publication est souhaitée.
