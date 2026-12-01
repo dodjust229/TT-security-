@@ -1,5 +1,3 @@
-import { Building2, CheckCircle2 } from 'lucide-react';
-import { references } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';
 
 export function References() {
@@ -11,33 +9,22 @@ export function References() {
             04 — Références
           </p>
           <h2 className="mt-4 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            Des organisations nous ont <span className="text-vert-400">fait confiance.</span>
+            La confiance commence par <span className="text-vert-400">des informations vérifiables.</span>
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-nuit-100">
-            Les références ci-dessous ont été communiquées par la société. Leur citation publique
-            reste soumise à l’autorisation de la direction et des organisations concernées : cette
-            page est présentée sous réserve de confirmation finale.
+            Les références communiquées par l’entreprise ne sont pas affichées tant que leur
+            exactitude et l’autorisation de citation ne sont pas confirmées.
           </p>
         </Reveal>
-
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {references.map((ref, i) => (
-            <Reveal key={ref.nom} delay={i * 60}>
-              <div className="flex h-full items-start gap-4 rounded-xl border border-white/10 bg-nuit-900/70 p-6 transition hover:border-vert-500/40">
-                <Building2 className="mt-0.5 h-5 w-5 shrink-0 text-vert-400" aria-hidden="true" />
-                <div>
-                  <h3 className="font-display text-base font-bold leading-snug text-white">
-                    {ref.nom}
-                  </h3>
-                  <p className="mt-1 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-vert-400">
-                    <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                    {ref.statut}
-                  </p>
-                </div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal delay={90}>
+          <div className="mt-10 flex max-w-2xl items-start gap-4 rounded-xl border border-white/10 bg-nuit-900/70 p-6">
+            <span aria-hidden="true" className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-vert-400" />
+            <p className="text-sm leading-relaxed text-nuit-100">
+              Les noms de clients, logos et détails de missions seront ajoutés uniquement après
+              validation par TT SECURITY et autorisation des organisations concernées.
+            </p>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

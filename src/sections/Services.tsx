@@ -20,8 +20,8 @@ export function Services() {
             Quatre domaines d’intervention, <span className="text-vert-400">une seule exigence.</span>
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-nuit-100">
-            Nos prestations se concentrent sur quatre domaines précis. Chaque mission démarre par
-            l’écoute de votre besoin et la compréhension de votre environnement.
+            Les domaines d’intervention communiqués par TT SECURITY sont présentés ici sans ajout
+            de prestations non confirmées.
           </p>
         </Reveal>
 
@@ -42,14 +42,12 @@ export function Services() {
                   {service.titre}
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-nuit-100">{service.description}</p>
-                <ul className="mt-5 space-y-2 border-t border-white/5 pt-5">
-                  {service.points.map((point) => (
-                    <li key={point} className="flex items-start gap-2 text-sm text-white/75">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-vert-500" aria-hidden="true" />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
+                <a
+                  href="#contact"
+                  className="mt-auto inline-flex items-center gap-2 pt-8 text-sm font-semibold text-vert-300 transition hover:text-white"
+                >
+                  Échanger sur ce besoin <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
               </article>
             </Reveal>
           ))}

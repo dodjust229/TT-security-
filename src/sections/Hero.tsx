@@ -1,17 +1,17 @@
 import { Shield, Phone, MessageCircle, ArrowDown } from 'lucide-react';
 import { telephone1, telephone2 } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';
-import { LogoMark } from '@/components/Header';
 
 export function Hero() {
   return (
     <section id="accueil" className="grain relative flex min-h-screen items-center overflow-hidden bg-nuit-950">
-      {/* Filigrane du symbole officiel dérivé de l’affiche */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 flex items-center justify-center"
+        className="pointer-events-none absolute inset-y-0 right-0 flex items-center overflow-hidden"
       >
-        <LogoMark className="h-[42vw] w-[42vw] max-h-[620px] max-w-[620px] opacity-[0.045] lg:h-[34vw] lg:w-[34vw]" />
+        <span className="translate-x-[15%] select-none font-display text-[32vw] font-extrabold leading-none tracking-[-0.12em] text-white/[0.035]">
+          TT
+        </span>
       </div>
       <div
         aria-hidden="true"
@@ -32,7 +32,7 @@ export function Hero() {
             La sécurité, avec exigence
           </p>
           <h1
-            className="animate-hero mt-6 font-display text-4xl font-extrabold leading-[1.15] text-white sm:text-5xl lg:text-6xl"
+            className="animate-hero mt-6 font-display text-[clamp(1.875rem,8vw,3rem)] font-extrabold leading-[1.15] text-white sm:text-5xl lg:text-6xl"
             style={{ animationDelay: '120ms' }}
           >
             Protéger vos biens.
@@ -43,9 +43,8 @@ export function Hero() {
             className="animate-hero mt-6 max-w-xl text-base leading-relaxed text-nuit-100 sm:text-lg"
             style={{ animationDelay: '240ms' }}
           >
-            TT SECURITY SARL assure la surveillance des matériels privés et publics, le gardiennage,
-            la sûreté des biens meubles et immeubles ainsi que la garde rapprochée — au service des
-            personnes et des biens.
+            TT SECURITY SARL intervient dans la surveillance des matériels privés et publics, le
+            gardiennage, la sûreté des biens meubles et immeubles et la garde rapprochée.
           </p>
           <div
             className="animate-hero mt-9 flex flex-col gap-3 sm:flex-row sm:items-center"
@@ -56,7 +55,7 @@ export function Hero() {
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-vert-500 px-6 py-3.5 font-semibold text-white shadow-lg shadow-vert-500/25 transition hover:-translate-y-0.5 hover:bg-vert-400"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
-              Parler à un responsable
+              Contacter TT SECURITY
             </a>
             <a
               href={telephone1.whatsapp}
@@ -105,52 +104,34 @@ export function Entreprise() {
             01 — L’entreprise
           </p>
           <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            Une présence qui rassure, <span className="text-vert-400">une rigueur qui dure.</span>
+            Une présentation fidèle, <span className="text-vert-400">sans approximation.</span>
           </h2>
           <p className="mt-6 leading-relaxed text-nuit-100">
-            TT SECURITY SARL est une société de sécurité privée qui exerce dans la surveillance des
-            matériels privés et publics, le gardiennage, la sûreté des biens meubles et immeubles
-            ainsi que la garde rapprochée.
+            Le texte intégral « À propos » demandé n’est pas disponible dans les documents du
+            projet. Pour ne pas le reconstituer ni en publier une version abrégée, cette présentation
+            détaillée attend le contenu source validé par TT SECURITY.
           </p>
-          <p className="mt-4 leading-relaxed text-nuit-100">
-            Présente depuis plusieurs années dans le secteur, la société a accompagné des
-            organisations publiques et privées dans leurs besoins de surveillance et de protection.
-            Notre approche : comprendre chaque environnement, définir un dispositif adapté et agir
-            avec rigueur.
-          </p>
+          <a
+            href="#services"
+            className="mt-7 inline-flex items-center gap-2 font-semibold text-vert-300 transition hover:text-white"
+          >
+            Voir les domaines d’intervention communiqués
+            <span aria-hidden="true">→</span>
+          </a>
         </Reveal>
         <Reveal delay={120}>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {[
-              {
-                titre: 'Des responsables identifiés',
-                texte:
-                  'Une gouvernance claire : un gérant statutaire et directeur général, un directeur des affaires financières, un associé à la coordination.',
-              },
-              {
-                titre: 'Des missions cadrées',
-                texte:
-                  'Chaque dispositif est défini avec le client avant le démarrage : périmètre, présence, consignes et comptes-rendus.',
-              },
-              {
-                titre: 'Des références réelles',
-                texte:
-                  'La société compte des organisations publiques et privées parmi ses clients et intervient sur la plateforme portuaire de Cotonou.',
-              },
-              {
-                titre: 'Un contact direct',
-                texte:
-                  'Pas de standard impersonnel : deux numéros téléphoniques et un WhatsApp pour joindre directement la société.',
-              },
-            ].map((item) => (
-              <div
-                key={item.titre}
-                className="rounded-xl border border-white/10 bg-nuit-950/60 p-6 transition hover:border-vert-500/40"
-              >
-                <h3 className="font-display text-base font-bold text-white">{item.titre}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-nuit-100">{item.texte}</p>
-              </div>
-            ))}
+          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-nuit-950/70 p-7 sm:p-9">
+            <span aria-hidden="true" className="absolute -right-4 -top-10 font-display text-8xl font-extrabold tracking-tighter text-white/[0.04] sm:text-9xl">TT</span>
+            <p className="relative text-xs font-semibold uppercase tracking-[0.25em] text-vert-400">
+              Texte institutionnel intégral
+            </p>
+            <p className="relative mt-6 font-display text-2xl font-bold leading-snug text-white sm:text-3xl">
+              Source à fournir et à valider avant publication.
+            </p>
+            <p className="relative mt-4 text-sm leading-relaxed text-nuit-300">
+              En attendant, seuls les services communiqués et les moyens de contact confirmés sont
+              présentés sur ce site.
+            </p>
           </div>
         </Reveal>
       </div>

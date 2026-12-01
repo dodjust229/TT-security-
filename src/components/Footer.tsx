@@ -18,6 +18,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-white/75">
             <li><a href="#entreprise" className="transition hover:text-vert-400">À propos</a></li>
             <li><a href="#services" className="transition hover:text-vert-400">Services</a></li>
+            <li><a href="#carrieres" className="transition hover:text-vert-400">Carrières</a></li>
             <li><a href="#references" className="transition hover:text-vert-400">Références</a></li>
             <li><a href="#contact" className="transition hover:text-vert-400">Contact</a></li>
           </ul>
