@@ -245,11 +245,11 @@ const translations = {
       private: 'Secteur privé',
       privateItems: [
         {
-          name: 'SOBEBRA (Société Béninoise de Brasseries)',
+          name: 'SOBEBRA (Société Béninoise de Boissons Rafraîchissantes)',
           description: 'Entreprise béninoise du secteur brassicole.',
           href: 'https://www.sobebra.bj/',
           logo: 'https://www.sobebra.bj/app/uploads/2025/02/logo-footer.png',
-          logoFallback: undefined,
+          logoFallback: 'https://www.sobebra.bj/app/themes/sob/static_assets/images/icon-sobebra.png',
         },
         {
           name: 'Société NYM',
@@ -555,11 +555,11 @@ const translations = {
       private: 'Private sector',
       privateItems: [
         {
-          name: 'SOBEBRA (Société Béninoise de Brasseries)',
+          name: 'SOBEBRA (Société Béninoise de Boissons Rafraîchissantes)',
           description: 'A brewing company in Benin.',
           href: 'https://www.sobebra.bj/',
           logo: 'https://www.sobebra.bj/app/uploads/2025/02/logo-footer.png',
-          logoFallback: undefined,
+          logoFallback: 'https://www.sobebra.bj/app/themes/sob/static_assets/images/icon-sobebra.png',
         },
         {
           name: 'Société NYM',
@@ -865,11 +865,11 @@ const translations = {
       private: 'Privater Sektor',
       privateItems: [
         {
-          name: 'SOBEBRA (Société Béninoise de Brasseries)',
+          name: 'SOBEBRA (Société Béninoise de Boissons Rafraîchissantes)',
           description: 'Brauereiunternehmen in Benin.',
           href: 'https://www.sobebra.bj/',
           logo: 'https://www.sobebra.bj/app/uploads/2025/02/logo-footer.png',
-          logoFallback: undefined,
+          logoFallback: 'https://www.sobebra.bj/app/themes/sob/static_assets/images/icon-sobebra.png',
         },
         {
           name: 'Société NYM',

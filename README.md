@@ -67,8 +67,7 @@ déployés comme page publique.
 1. Obtenir un original vectoriel du logo si disponible pour les usages d’impression ; le site utilise l’image fournie, recadrée sans redessin.
 2. La page « À propos » reprend la présentation institutionnelle déjà présente dans `docs/contenu-institutionnel-v1.md`. Le texte intégral séparé mentionné dans le brief n'est pas fourni dans les fichiers du projet et n'a pas été reconstitué.
 3. Confirmer les titres sportifs de SODJINOU Fulbert avant publication détaillée.
-4. Confirmer l'autorisation de citer les références clients (SOBEBRA, MAEP, NYM, DIFEZI, LNB,
-   Port Autonome de Cotonou) — aucun logo tiers n'est utilisé.
+4. L'autorisation de citer les références et d'utiliser les logos MAEP, LNB, PAC et SOBEBRA a été confirmée par la direction ; NYM et DIFEZI restent affichées sans logo.
 5. Confirmer l'e-mail, les horaires et les zones d’intervention. L'affiche montre aussi
    des numéros différents (`+229 97 08 02 71 / 01 40 54 38 56`) : ils ne remplacent pas les numéros
    actuellement validés sans confirmation explicite.
@@ -84,9 +83,7 @@ déployés comme page publique.
 Un formulaire de saisie prépare un message WhatsApp mais ne collecte ni ne stocke les données.
 Dépôt de CV, espace administrateur, CRM, portail client, paiement en ligne et chatbot restent hors périmètre.
 
-## Évolution sur branche dédiée
+## État du déploiement
 
-Les améliorations institutionnelles sont préparées sur une branche de travail isolée. Elles ne
-sont pas fusionnées dans `main` et ne déclenchent aucun déploiement Render sans validation finale.
-Voir `docs/audit-evolution-v1.md` pour l'inventaire des contenus et des éléments encore soumis à
-validation.
+Les évolutions validées sont fusionnées dans `main` et déployées automatiquement sur Render.
+Voir `docs/audit-evolution-v1.md` pour l'inventaire des contenus et des éléments encore soumis à validation.
