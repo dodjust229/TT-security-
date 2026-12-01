@@ -45,9 +45,7 @@ La version demandée présente exactement les organisations suivantes :
 Les présenter sobrement, sans préciser de relation contractuelle, de mission ou de partenariat
 non confirmée. Les liens officiels retenus sont MAEP (https://agriculture.gouv.bj/), LNB
 (https://loteriebenin.bj/), PAC (https://portdecotonou.bj/) et SOBEBRA
-(https://www.sobebra.bj/). Les logos LNB et PAC sont repris des sites officiels; la version PAC
-utilisée est le logo 2026. Pour MAEP, garder l'icône sectorielle plutôt que d'extraire le logo
-intégré à la page. Pour NYM et DIFEZI, ne pas ajouter de lien ni de logo.
+(https://www.sobebra.bj/). Les logos MAEP et SOBEBRA sont repris de sources institutionnelles identifiées ; MAEP dispose d'une image de repli hébergée par la BOAD, et SOBEBRA d'un symbole officiel de repli issu de son site. Les logos LNB et PAC sont intégrés localement ; la version PAC utilisée est le logo 2026. Pour NYM et DIFEZI, ne pas ajouter de lien ni de logo.
 
 ## 3. Direction et gouvernance
 
@@ -80,7 +78,7 @@ supplémentaire n'est indiqué dans la présentation publique.
 - Année exacte de création de TT SECURITY SARL.
 - Adresse complète et libellé officiel.
 - Confirmation des domaines d'intervention et de leur formulation.
-- Autorisation de citer les références clients et d'utiliser leurs logos.
+- L'autorisation de citer les références clients et d'utiliser leurs logos a été confirmée par la direction.
 - Intitulés exacts des titres sportifs de SODJINOU Fulbert et éléments de preuve.
 - Validation des biographies et des titres des trois dirigeants.
 - Agréments, autorisations, assurances et certifications éventuellement publiables.
