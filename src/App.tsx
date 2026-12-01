@@ -12,7 +12,7 @@ import { Moyens } from '@/sections/Moyens';
 
 function App() {
   return (
-    <div className="min-h-screen bg-paper-50">
+    <div className="min-h-screen bg-paper-50 text-ink-900 transition-colors">
       <Header />
       <main id="contenu">
         <Hero />

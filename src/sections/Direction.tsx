@@ -1,20 +1,21 @@
 import { Reveal } from '@/components/Reveal';
 import { direction } from '@/data/institutionnel';
+import { useSitePreferences } from '@/context/SitePreferences';
 
 export function Direction() {
+  const { copy } = useSitePreferences();
   return (
     <section id="direction" className="bg-white py-20 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-electric-700">
-            Gouvernance
+            {copy.leadership.eyebrow}
           </p>
           <h2 className="mt-4 max-w-3xl font-display text-3xl font-extrabold leading-tight tracking-tight text-ink-950 sm:text-4xl">
-            Une direction engagée au service de l’entreprise.
+            {copy.leadership.title}
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-600">
-            Une direction qui assure la conduite de l’entreprise, la gestion financière et la
-            coordination de ses activités.
+            {copy.leadership.intro}
           </p>
         </Reveal>
 
@@ -29,7 +30,7 @@ export function Direction() {
                   <figure className="my-6 aspect-[4/3] overflow-hidden rounded-xl border border-paper-200 bg-white">
                     <img
                       src={responsable.photo}
-                      alt={`Portrait officiel de ${responsable.nom}`}
+                      alt={`${copy.leadership.portraitAlt} ${responsable.nom}`}
                       width={768}
                       height={1024}
                       loading="lazy"
@@ -45,7 +46,7 @@ export function Direction() {
                         {responsable.nom.split(' ').map((mot) => mot[0]).join('').slice(0, 2)}
                       </span>
                       <p className="mt-3 px-3 text-xs font-semibold text-ink-500">
-                        Portrait officiel à intégrer
+                        {copy.leadership.portraitPlaceholder}
                       </p>
                     </div>
                   </div>
@@ -55,7 +56,7 @@ export function Direction() {
                   {responsable.nom}
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink-600">
-                  {responsable.fonction}
+                  {copy.leadership.roles[index]}
                 </p>
               </article>
             </Reveal>
