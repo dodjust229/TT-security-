@@ -3,9 +3,8 @@
 ## Audit initial
 
 - Stack existante conservée : React 18, TypeScript, Vite et Tailwind CSS.
-- Branche de travail : branche dédiée à la présente évolution.
-- Aucun fichier graphique, couleur, dimension ou animation existante n'a été réinitialisé.
-- `main` reste non modifié par cette évolution et aucun déploiement Render n'est déclenché.
+- Branche de travail initiale dédiée, désormais fusionnée dans `main`.
+- Les modifications validées sont déployées sur Render ; le dernier déploiement est en production.
 - Aucun backend, formulaire de collecte ou stockage de données personnelles n'est ajouté.
 - Le parcours de demande de devis reste un lien WhatsApp prérempli vers le numéro officiel
   `01 97 60 32 90`.
@@ -16,7 +15,7 @@
 - Ajout d'une section « Pourquoi TT SECURITY » fondée sur les prestations communiquées par
   l'entreprise.
 - Harmonisation de la navigation entre l'en-tête, le pied de page et les sections.
-- Conservation des six références professionnelles et de leurs mises en forme institutionnelles.
+- Conservation des six références professionnelles et de leurs mises en forme institutionnelles ; logos MAEP, LNB, PAC et SOBEBRA intégrés, NYM et DIFEZI conservées sans logo.
 - Renforcement de l'avertissement de confidentialité du parcours WhatsApp.
 - Conservation des deux numéros officiels, de la carte Google Maps officielle et de l'itinéraire.
 
@@ -40,7 +39,7 @@ cercueil n'est pas utilisée.
 
 ## Informations toujours à confirmer
 
-- Sources officielles ou annuaires fiables pour les liens et logos NYM et DIFEZI.
+- NYM et DIFEZI restent présentées comme références privées sans logo ni lien, conformément au brief.
 - Biographies, titres sportifs et portraits des responsables.
 - Photographies approuvées des dirigeants, du véhicule, des locaux et des équipements.
 - Adresse professionnelle, horaires et zones d'intervention si leur publication est souhaitée.
