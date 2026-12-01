@@ -36,7 +36,9 @@ export function Devis() {
             Parlons de votre projet de sécurité.
           </h2>
           <p className="mt-5 max-w-xl leading-relaxed text-white/75">
-            Décrivez votre besoin à TT SECURITY SARL pour engager un échange professionnel.
+            Chaque besoin de sécurité dépend de l’environnement, des biens à protéger et des
+            exigences de l’organisation. Présentez votre projet à TT SECURITY SARL afin d’engager un
+            échange adapté à votre situation.
           </p>
         </Reveal>
 

@@ -37,8 +37,8 @@ export function Hero() {
             className="animate-hero mt-6 max-w-xl text-base leading-relaxed text-ink-600 sm:text-lg"
             style={{ animationDelay: '160ms' }}
           >
-            TT SECURITY SARL accompagne les acteurs publics et privés dans leurs enjeux de
-            surveillance et de protection.
+            TT SECURITY SARL met son expérience au service de la surveillance des matériels, du
+            gardiennage, de la sûreté des biens et de la protection rapprochée des personnes.
           </p>
           <div
             className="animate-hero mt-9 flex flex-col gap-3 sm:flex-row sm:items-center"
@@ -55,7 +55,7 @@ export function Hero() {
               href="#services"
               className="inline-flex min-h-[3.25rem] items-center justify-center gap-2 rounded-xl border border-paper-300 bg-white/70 px-6 py-3.5 font-bold text-ink-900 transition duration-300 hover:-translate-y-0.5 hover:border-electric-400 hover:text-electric-700"
             >
-              Nos expertises
+              Découvrir nos expertises
               <ArrowDown className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
@@ -120,8 +120,14 @@ export function Entreprise() {
             Une entreprise de sécurité, ancrée dans la durée.
           </h2>
           <p className="mt-6 max-w-2xl leading-relaxed text-ink-600">
-            TT SECURITY SARL accompagne les acteurs publics et privés dans leurs enjeux de
-            sécurité. TT signifie « Tout Territoire », la signature de l’entreprise.
+            Depuis plus de 15 ans, TT SECURITY SARL évolue dans le domaine de la sécurité privée au
+            Bénin. Son expérience s’appuie sur quatre domaines d’intervention : la surveillance des
+            matériels privés et publics, le gardiennage, la sûreté des biens meubles et immeubles
+            ainsi que la garde rapprochée.
+          </p>
+          <p className="mt-4 max-w-2xl leading-relaxed text-ink-600">
+            À travers ces activités, l’entreprise répond aux besoins de protection des organisations,
+            de leurs installations, de leurs équipements et des personnes.
           </p>
           <a
             href="#services"
@@ -153,7 +159,8 @@ export function Entreprise() {
               </span>
             </div>
             <p className="relative mt-7 max-w-sm border-t border-white/15 pt-5 text-sm leading-relaxed text-white/75">
-              Une expérience au service des personnes, des organisations et de leurs biens.
+              Une expérience construite dans le domaine de la surveillance et de la protection des
+              personnes et des biens.
             </p>
           </div>
         </Reveal>

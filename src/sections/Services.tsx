@@ -1,5 +1,5 @@
 import { ArrowUpRight, Building2, Eye, ShieldCheck, UserRound } from 'lucide-react';
-import { prestationsComplementaires, services } from '@/data/institutionnel';
+import { services } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';
 
 const icones = [Eye, ShieldCheck, Building2, UserRound] as const;
@@ -50,24 +50,6 @@ export function Services() {
             </Reveal>
           ))}
         </div>
-
-        <Reveal delay={120}>
-          <div className="mt-12 border-t border-paper-300 pt-8">
-            <h3 className="text-sm font-bold uppercase tracking-[0.14em] text-ink-700">
-              Prestations complémentaires
-            </h3>
-            <ul className="mt-5 flex flex-wrap gap-2.5">
-              {prestationsComplementaires.map((prestation) => (
-                <li
-                  key={prestation}
-                  className="rounded-full border border-paper-300 bg-white px-4 py-2 text-sm font-medium text-ink-700"
-                >
-                  {prestation}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </Reveal>
       </div>
     </section>
   );

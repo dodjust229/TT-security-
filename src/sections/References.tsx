@@ -12,8 +12,8 @@ export function References() {
             Une expérience auprès d’organisations publiques et privées.
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-600">
-            La discrétion professionnelle guide la présentation des organisations accompagnées et
-            des missions réalisées.
+            Au fil de son parcours, TT SECURITY SARL a développé son expérience auprès
+            d’organisations publiques et privées, dans différents environnements professionnels.
           </p>
         </Reveal>
         <Reveal delay={90}>
@@ -23,11 +23,14 @@ export function References() {
                 Secteur public
               </p>
               <h3 className="mt-4 font-display text-xl font-extrabold text-ink-950">
-                Organisations et acteurs institutionnels
+                Ministère de l’Agriculture, de l’Élevage et de la Pêche (MAEP)
               </h3>
+              <ul className="mt-3 space-y-1 text-sm leading-relaxed text-ink-600">
+                <li>Loterie Nationale du Bénin (LNB)</li>
+                <li>Port Autonome de Cotonou</li>
+              </ul>
               <p className="mt-3 text-sm leading-relaxed text-ink-600">
-                Une présence auprès d’organisations du secteur public, dans le respect de la
-                confidentialité des missions.
+                Une expérience auprès d’acteurs institutionnels et d’organisations du secteur public.
               </p>
             </article>
             <article className="rounded-2xl border border-paper-200 bg-white p-6 sm:p-8">
@@ -35,11 +38,14 @@ export function References() {
                 Secteur privé
               </p>
               <h3 className="mt-4 font-display text-xl font-extrabold text-ink-950">
-                Entreprises et organisations privées
+                SOBEBRA
               </h3>
+              <ul className="mt-3 space-y-1 text-sm leading-relaxed text-ink-600">
+                <li>Société NYM</li>
+                <li>Société DIFEZI</li>
+              </ul>
               <p className="mt-3 text-sm leading-relaxed text-ink-600">
-                Des missions conduites auprès d’acteurs privés, dans le respect des engagements et
-                de la discrétion professionnelle.
+                Une expérience auprès d’entreprises et d’organisations du secteur privé.
               </p>
             </article>
           </div>

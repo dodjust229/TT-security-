@@ -23,52 +23,42 @@ export const services = [
     numero: '01',
     titre: 'Surveillance des matériels privés et publics',
     description:
-      'La surveillance des matériels et des équipements des secteurs public et privé.',
+      'Une vigilance portée sur les matériels, les équipements et les biens confiés à la surveillance de TT SECURITY, dans les environnements publics comme privés.',
   },
   {
     numero: '02',
     titre: 'Gardiennage',
     description:
-      'Le gardiennage des sites, installations et biens confiés à TT SECURITY.',
+      'Une présence de sécurité organisée autour des sites et installations confiés à TT SECURITY, dans le respect des consignes et des exigences propres à chaque environnement.',
   },
   {
     numero: '03',
     titre: 'Sûreté des biens meubles et immeubles',
     description:
-      'La protection des biens meubles et immeubles, selon les besoins de chaque organisation.',
+      'La protection des biens mobiliers et immobiliers des organisations, en tenant compte de la nature des lieux, des biens et des enjeux de sûreté.',
   },
   {
     numero: '04',
     titre: 'Garde rapprochée',
     description:
-      'La protection rapprochée des personnes accompagnées.',
+      'Un accompagnement de protection rapprochée destiné à préserver l’intégrité et la sécurité des personnes concernées.',
   },
-] as const;
-
-export const prestationsComplementaires = [
-  'Vidéosurveillance',
-  'Contrôle d’accès',
-  'Système anti-intrusion',
-  'Système anti-braquage',
-  'Protection incendie',
-  'Géolocalisation',
-  'Protocole cérémonial',
 ] as const;
 
 export const direction = [
   {
     numero: '01',
-    nom: 'Fulbert Sodjinou',
-    fonction: 'Gérant statutaire et directeur général',
+    nom: 'SODJINOU Fulbert',
+    fonction: 'Gérant statutaire et Directeur Général',
   },
   {
     numero: '02',
-    nom: 'Iréné Tovihoudji',
-    fonction: 'Affaires administratives et financières',
+    nom: 'TOVIHOUDJI Iréné',
+    fonction: 'Directeur des Affaires Financières',
   },
   {
     numero: '03',
-    nom: 'Yonnantché Boya',
-    fonction: 'Coordination des activités',
+    nom: 'BOYA Yonnantché',
+    fonction: 'Associé — Coordination des activités',
   },
 ] as const;

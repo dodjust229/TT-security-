@@ -16,8 +16,9 @@ export function Carrieres() {
                 Vous souhaitez rejoindre TT SECURITY ?
               </h2>
               <p className="mt-4 max-w-2xl leading-relaxed text-ink-600">
-                Les personnes souhaitant rejoindre TT SECURITY peuvent présenter leur parcours par
-                téléphone. Lors de l’appel, indiquez votre expérience et le poste recherché.
+                Vous souhaitez évoluer dans le domaine de la sécurité privée ? Présentez votre
+                parcours, votre expérience et votre intérêt pour les métiers exercés au sein de
+                TT SECURITY SARL en contactant directement l’entreprise.
               </p>
             </div>
             <a

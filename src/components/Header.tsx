@@ -5,8 +5,9 @@ import { telephone1, telephone2 } from '@/data/institutionnel';
 const liens = [
   { href: '#entreprise', label: 'À propos' },
   { href: '#services', label: 'Expertises' },
-  { href: '#direction', label: 'Direction' },
+  { href: '#direction', label: 'Gouvernance' },
   { href: '#references', label: 'Références' },
+  { href: '#devis', label: 'Devis' },
   { href: '#carrieres', label: 'Carrières' },
   { href: '#contact', label: 'Contact' },
 ];
@@ -79,7 +80,7 @@ export function Header() {
               href="#devis"
               className="inline-flex items-center gap-2 rounded-xl bg-electric-600 px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-electric-600/15 transition hover:-translate-y-0.5 hover:bg-electric-700"
             >
-              Devis professionnel
+              Demander un devis
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </nav>

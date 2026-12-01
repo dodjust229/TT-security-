@@ -17,7 +17,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-ink-700">
             <li><a href="#entreprise" className="transition-colors hover:text-electric-700">À propos</a></li>
             <li><a href="#services" className="transition-colors hover:text-electric-700">Expertises</a></li>
-            <li><a href="#direction" className="transition-colors hover:text-electric-700">Direction</a></li>
+            <li><a href="#direction" className="transition-colors hover:text-electric-700">Gouvernance</a></li>
             <li><a href="#references" className="transition-colors hover:text-electric-700">Références</a></li>
             <li><a href="#devis" className="transition-colors hover:text-electric-700">Devis</a></li>
             <li><a href="#carrieres" className="transition-colors hover:text-electric-700">Carrières</a></li>

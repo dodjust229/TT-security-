@@ -13,7 +13,8 @@ export function Direction() {
             Une direction engagée au service de l’entreprise.
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-600">
-            Les responsables de TT SECURITY SARL et leurs fonctions au sein de l’entreprise.
+            Une direction qui assure la conduite de l’entreprise, la gestion financière et la
+            coordination de ses activités.
           </p>
         </Reveal>
 
