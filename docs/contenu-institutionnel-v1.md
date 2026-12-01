@@ -12,25 +12,42 @@ TT SECURITY SARL est une société exerçant dans les domaines de la surveillanc
 Présente depuis plusieurs années dans le secteur de la sécurité, la société a accompagné différentes organisations publiques et privées dans leurs besoins de surveillance et de protection.
 
 ### Domaines d'intervention communiqués
+
+Les quatre prestations suivantes figurent dans le contenu institutionnel initial :
 - Surveillance des matériels privés et publics
 - Gardiennage
 - Sûreté des biens meubles et immeubles
 - Garde rapprochée
 
-Ne pas ajouter vidéosurveillance, contrôle d'accès, sécurité incendie ou autres prestations sans confirmation de la direction.
+Le brief de reprise du 1er décembre 2026 autorise également la présentation des prestations
+suivantes :
+- Vidéosurveillance
+- Contrôle d'accès
+- Systèmes anti-intrusion
+- Systèmes anti-braquage
+- Protection incendie
+- Géolocalisation
+- Protocole cérémonial
+
+Présenter ces prestations comme des services communiqués, et non comme des certifications,
+garanties ou capacités techniques certifiées. N'en déduire aucune autre prestation.
 
 ## 2. Références communiquées par la société
 
-La société indique avoir compté parmi ses clients :
-- SOBEBRA
-- Ministère de l'Agriculture, de l'Élevage et de la Pêche (MAEP)
+La version demandée présente exactement les organisations suivantes :
+- MAEP (Ministère de l’Agriculture, de l’Élevage et de la Pêche)
+- Loterie Nationale du Bénin (LNB)
+- Port Autonome de Cotonou (PAC)
+- SOBEBRA (Société Béninoise de Brasseries)
 - Société NYM
 - Société DIFEZI
-- Loterie Nationale du Bénin (LNB)
 
-La société indique intervenir actuellement pour le Port Autonome de Cotonou.
-
-**Avant publication :** obtenir la validation de la direction et vérifier que chaque nom peut être cité publiquement. Ne pas utiliser les logos de ces organisations sans autorisation écrite. Ne pas laisser entendre que tous ces clients sont encore actifs.
+Les présenter sobrement, sans préciser de relation contractuelle, de mission ou de partenariat
+non confirmée. Les liens officiels retenus sont MAEP (https://agriculture.gouv.bj/), LNB
+(https://loteriebenin.bj/), PAC (https://portdecotonou.bj/) et SOBEBRA
+(https://www.sobebra.bj/). Les logos LNB et PAC sont repris des sites officiels; la version PAC
+utilisée est le logo 2026. Pour MAEP, garder l'icône sectorielle plutôt que d'extraire le logo
+intégré à la page. Pour NYM et DIFEZI, ne pas ajouter de lien ni de logo.
 
 ## 3. Direction et gouvernance
 
@@ -47,9 +64,10 @@ La société présente SODJINOU Fulbert comme double champion d'Afrique de boxe,
 De formation commerciale, TOVIHOUDJI Iréné exerce au sein de TT SECURITY depuis mai 2010. Il occupe désormais la fonction de Directeur des Affaires Financières.
 
 ### BOYA Yonnantché
-**Associé — Coordination des activités**
+**Coordination des activités**
 
-Gestionnaire et opérateur économique intervenant sur la plateforme portuaire depuis plus de quinze ans, BOYA Yonnantché contribue à la coordination des activités de TT SECURITY et intervient dans la négociation des contrats de la société.
+BOYA Yonnantché contribue à la coordination des activités de TT SECURITY. Aucun intitulé de poste
+supplémentaire n'est indiqué dans la présentation publique.
 
 ## 4. Coordonnées officielles à utiliser
 

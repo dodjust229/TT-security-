@@ -9,11 +9,15 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
 - **TT :** Tout Territoire — Sécurité Tout Territoire.
 - **Expérience :** plus de 15 ans.
 - **Couleurs officielles :** vert sécurité, bleu nuit, blanc.
-- **Services confirmés (et uniquement ceux-ci) :**
-  1. Surveillance des matériels privés et publics
-  2. Gardiennage
-  3. Sûreté des biens meubles et immeubles
-  4. Garde rapprochée
+- **Prestations communiquées :**
+  - Surveillance et protection : surveillance des matériels privés et publics, gardiennage,
+    sûreté des biens meubles et immeubles.
+  - Protection des personnes : garde rapprochée.
+  - Sécurité électronique : vidéosurveillance, contrôle d'accès, systèmes anti-intrusion et
+    systèmes anti-braquage.
+  - Solutions complémentaires : protection incendie, géolocalisation et protocole cérémonial.
+  Ces prestations ne sont présentées ni comme des certifications, ni comme des garanties ou
+  capacités techniques certifiées.
 - **Coordonnées :** 01 97 60 32 90 · 01 97 28 01 91 · WhatsApp sur le premier numéro (+229).
 - **Logo :** `public/tt-security-logo.png` est extrait de la version visuelle fournie par la direction, sans redessin ni déformation, avec un fond transparent.
 - **Identité visuelle :** le logo est utilisé dans l'en-tête, le pied de page, la vitrine et en filigrane discret. Son mouvement est limité à une respiration très légère et respecte `prefers-reduced-motion`.
@@ -82,7 +86,7 @@ Dépôt de CV, espace administrateur, CRM, portail client, paiement en ligne et 
 
 ## Évolution sur branche dédiée
 
-Les améliorations institutionnelles en cours sont préparées sur la branche
-`feature/tt-security-site-evolution`. Elles ne sont pas fusionnées dans `main` et ne déclenchent
-aucun nouveau déploiement Render. Voir `docs/audit-evolution-v1.md` pour l'inventaire des contenus
-et des éléments encore soumis à validation.
+Les améliorations institutionnelles sont préparées sur une branche de travail isolée. Elles ne
+sont pas fusionnées dans `main` et ne déclenchent aucun déploiement Render sans validation finale.
+Voir `docs/audit-evolution-v1.md` pour l'inventaire des contenus et des éléments encore soumis à
+validation.

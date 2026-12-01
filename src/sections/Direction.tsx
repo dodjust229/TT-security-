@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/Reveal';
+import { UserRound } from 'lucide-react';
 import { direction } from '@/data/institutionnel';
 import { useSitePreferences } from '@/context/SitePreferences';
 
@@ -40,15 +41,8 @@ export function Direction() {
                     />
                   </figure>
                 ) : (
-                  <div className="my-6 flex aspect-[4/3] items-center justify-center rounded-xl border border-dashed border-paper-300 bg-white">
-                    <div className="text-center">
-                      <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-electric-500/10 font-display text-xl font-extrabold text-electric-700">
-                        {responsable.nom.split(' ').map((mot) => mot[0]).join('').slice(0, 2)}
-                      </span>
-                      <p className="mt-3 px-3 text-xs font-semibold text-ink-500">
-                        {copy.leadership.portraitPlaceholder}
-                      </p>
-                    </div>
+                  <div className="my-6 flex aspect-[4/3] items-center justify-center rounded-xl border border-paper-200 bg-white">
+                    <UserRound className="h-12 w-12 text-ink-300" aria-hidden="true" />
                   </div>
                 )}
                 <div className="my-6 h-px w-full bg-gradient-to-r from-electric-500/50 via-cyan-400/40 to-transparent" />
@@ -57,6 +51,9 @@ export function Direction() {
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink-600">
                   {copy.leadership.roles[index]}
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-ink-600">
+                  {copy.leadership.summaries[index]}
                 </p>
               </article>
             </Reveal>
