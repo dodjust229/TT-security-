@@ -11,6 +11,16 @@ export const telephone2 = {
   tel: 'tel:+2290197280191',
 } as const;
 
+const adresseIndicative =
+  'Togblégbé, carré 325, lot n°005, avant le carrefour Tunde Motors, Finagnon, Cotonou, Bénin';
+
+export const localisation = {
+  adresse: adresseIndicative,
+  source: 'Ancienne fiche Pages Jaunes',
+  mapsEmbed: `https://www.google.com/maps?q=${encodeURIComponent(adresseIndicative)}&output=embed`,
+  itineraire: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(adresseIndicative)}`,
+} as const;
+
 export const services = [
   {
     numero: '01',

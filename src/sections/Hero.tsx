@@ -4,14 +4,7 @@ import { Reveal } from '@/components/Reveal';
 
 export function Hero() {
   return (
-    <section id="accueil" className="grain relative flex min-h-screen items-center overflow-hidden bg-nuit-950">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-[4%] top-[24%] hidden w-[min(26vw,19rem)] max-w-[19rem] opacity-[0.08] mix-blend-screen xl:block"
-      >
-        <div className="absolute inset-1/4 rounded-full bg-white/[0.12] blur-[90px]" />
-        <img src="/tt-security-logo.png" alt="" className="relative w-full object-contain" />
-      </div>
+    <section id="accueil" className="grain relative isolate flex min-h-screen items-center overflow-hidden bg-nuit-950">
       <div
         aria-hidden="true"
         className="absolute -left-40 top-1/4 h-[520px] w-[520px] rounded-full bg-vert-500/10 blur-[140px]"
@@ -21,8 +14,8 @@ export function Hero() {
         className="absolute -right-32 bottom-0 h-[420px] w-[420px] rounded-full bg-nuit-600/30 blur-[120px]"
       />
 
-      <div className="relative mx-auto w-full max-w-7xl px-5 pb-24 pt-36 lg:px-8 lg:pt-40">
-        <div className="max-w-3xl">
+      <div className="relative mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-5 pb-24 pt-36 lg:grid-cols-[1.15fr_0.85fr] lg:px-8 lg:pt-40">
+        <div className="min-w-0 max-w-3xl">
           <p
             className="animate-hero flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.3em] text-vert-400"
             style={{ animationDelay: '0ms' }}
@@ -31,7 +24,7 @@ export function Hero() {
             La sécurité, avec exigence
           </p>
           <h1
-            className="animate-hero mt-6 font-display text-[clamp(1.875rem,8vw,3rem)] font-extrabold leading-[1.15] text-white sm:text-5xl lg:text-6xl"
+            className="animate-hero mt-6 font-display text-[clamp(1.875rem,8vw,3rem)] font-extrabold leading-[1.15] text-white sm:text-5xl lg:text-5xl"
             style={{ animationDelay: '120ms' }}
           >
             Protéger vos biens.
@@ -80,6 +73,47 @@ export function Hero() {
             </a>
           </p>
         </div>
+
+        <div
+          aria-hidden="true"
+          className="animate-hero relative hidden lg:block"
+          style={{ animationDelay: '520ms' }}
+        >
+          <div className="hero-orbit relative mx-auto max-w-[31rem]">
+            <div className="absolute -inset-8 rounded-full bg-vert-500/[0.08] blur-3xl" />
+            <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-nuit-700/60 via-nuit-900 to-nuit-950 p-4 shadow-2xl shadow-black/40">
+              <div className="absolute inset-4 rounded-[1.5rem] border border-white/[0.07]" />
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_42%,rgba(23,163,74,.15),transparent_58%)]" />
+              <div className="relative flex min-h-[26rem] flex-col items-center justify-center overflow-hidden rounded-[1.5rem] border border-white/5 bg-nuit-950/55 px-8 py-10">
+                <div className="absolute inset-0 opacity-25 [background-image:linear-gradient(rgba(255,255,255,.07)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.07)_1px,transparent_1px)] [background-size:28px_28px]" />
+                <div className="absolute h-72 w-72 rounded-full border border-vert-400/20 shadow-[0_0_100px_rgba(23,163,74,0.12)]" />
+                <div className="absolute h-56 w-56 rounded-full border border-white/[0.08]" />
+                <div className="relative z-10 rounded-2xl border border-white/70 bg-white p-3 shadow-2xl shadow-black/40">
+                  <img
+                    src="/tt-security-logo.png"
+                    alt=""
+                    width={837}
+                    height={640}
+                    className="poster-mark block w-[min(100%,21rem)] object-contain"
+                    decoding="async"
+                  />
+                </div>
+                <p className="relative z-10 mt-7 text-center text-xs font-semibold uppercase tracking-[0.22em] text-vert-300">
+                  Surveillance · Gardiennage · Sûreté
+                </p>
+                <p className="relative z-10 mt-2 text-center text-xs tracking-[0.12em] text-nuit-300">
+                  Garde rapprochée
+                </p>
+              </div>
+            </div>
+            <div className="absolute -bottom-5 -left-5 rounded-xl border border-white/10 bg-nuit-950/90 px-4 py-3 shadow-xl shadow-black/30">
+              <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-vert-400">
+                TT SECURITY SARL
+              </span>
+              <span className="mt-1 block text-xs text-white/85">Au service des personnes et des biens</span>
+            </div>
+          </div>
+        </div>
       </div>
 
       <a
@@ -97,7 +131,7 @@ export function Hero() {
 export function Entreprise() {
   return (
     <section id="entreprise" className="grain relative overflow-hidden bg-nuit-900 py-24 lg:py-32">
-      <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2 lg:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 lg:grid-cols-2 lg:px-8">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-vert-400">
             01 — L’entreprise
@@ -130,7 +164,7 @@ export function Entreprise() {
               aria-hidden="true"
               src="/tt-security-logo.png"
               alt=""
-              className="pointer-events-none absolute -right-8 -top-7 w-44 opacity-[0.08] mix-blend-screen"
+              className="pointer-events-none absolute -right-8 -top-7 w-44 opacity-[0.08] mix-blend-multiply"
             />
             <p className="relative text-xs font-semibold uppercase tracking-[0.25em] text-vert-400">
               Domaines d’intervention

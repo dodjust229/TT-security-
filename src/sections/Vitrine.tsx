@@ -10,7 +10,7 @@ export function Vitrine() {
     >
       <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_72%_45%,rgba(23,163,74,.14),transparent_42%)]" />
       <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-[48%] border-l border-white/[0.06] lg:block" />
-      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
         <Reveal>
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-vert-400">TT SECURITY SARL</p>
           <h2 className="mt-5 max-w-xl font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl">
@@ -36,9 +36,9 @@ export function Vitrine() {
             <img
               src="/tt-security-logo.png"
               alt=""
-              width={416}
-              height={168}
-              className="poster-mark block w-[min(62vw,15rem)] object-contain sm:w-64"
+              width={837}
+              height={640}
+              className="poster-mark block w-[min(68vw,18rem)] object-contain sm:w-72"
               decoding="async"
             />
           </div>
@@ -46,7 +46,7 @@ export function Vitrine() {
             aria-hidden="true"
             src="/tt-security-logo.png"
             alt=""
-            className="pointer-events-none absolute -bottom-8 -right-8 w-48 opacity-[0.06] mix-blend-screen"
+            className="pointer-events-none absolute -bottom-8 -right-8 w-48 opacity-[0.06] mix-blend-multiply"
           />
         </div>
       </div>

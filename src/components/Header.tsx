@@ -8,6 +8,7 @@ const liens = [
   { href: '#services', label: 'Services' },
   { href: '#carrieres', label: 'Carrières' },
   { href: '#references', label: 'Références' },
+  { href: '#localisation', label: 'Localisation' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -15,15 +16,15 @@ export function Logo() {
   return (
     <a
       href="#accueil"
-      className="inline-flex items-center rounded-lg border border-white/50 bg-white px-2 py-1 shadow-lg shadow-black/10 transition hover:shadow-black/20"
+      className="inline-flex h-[4rem] w-[5.25rem] items-center justify-center overflow-hidden rounded-lg border border-white/50 bg-white px-1.5 py-1 shadow-lg shadow-black/10 transition hover:shadow-black/20"
       aria-label="TT SECURITY SARL, accueil"
     >
       <img
         src="/tt-security-logo.png"
         alt=""
-        width={416}
-        height={168}
-        className="h-10 w-auto max-w-[104px] object-contain sm:h-12 sm:max-w-[120px]"
+        width={837}
+        height={640}
+        className="h-full w-full object-contain"
         decoding="async"
       />
     </a>

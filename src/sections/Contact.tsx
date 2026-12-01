@@ -5,10 +5,10 @@ import { Reveal } from '@/components/Reveal';
 export function Contact() {
   return (
     <section id="contact" className="grain relative overflow-hidden bg-nuit-900 py-24 lg:py-32">
-      <div className="relative mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 lg:grid-cols-2 lg:px-8">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-vert-400">
-            05 — Contact
+            06 — Contact
           </p>
           <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
             Parlons de <span className="text-vert-400">votre sécurité.</span>

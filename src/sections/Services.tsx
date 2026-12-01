@@ -9,7 +9,7 @@ export function Services() {
         aria-hidden="true"
         src="/tt-security-logo.png"
         alt=""
-        className="pointer-events-none absolute -right-16 top-10 w-[28vw] max-w-[26rem] opacity-[0.035] mix-blend-screen"
+        className="pointer-events-none absolute -right-16 top-10 w-[28vw] max-w-[26rem] opacity-[0.035] mix-blend-multiply"
       />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
@@ -28,7 +28,10 @@ export function Services() {
         <div className="mt-14 grid gap-5 sm:grid-cols-2">
           {services.map((service, i) => (
             <Reveal key={service.numero} delay={i * 90}>
-              <article className="group flex h-full flex-col rounded-2xl border border-white/10 bg-nuit-900/80 p-7 transition duration-300 hover:-translate-y-1 hover:border-vert-500/50 hover:shadow-xl hover:shadow-vert-500/5 lg:p-9">
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-nuit-900/95 to-nuit-950 p-7 transition duration-300 hover:-translate-y-1 hover:border-vert-500/50 hover:shadow-xl hover:shadow-vert-500/5 lg:p-9">
+                <span aria-hidden="true" className="pointer-events-none absolute -bottom-10 -right-2 font-display text-[8rem] font-extrabold leading-none text-white/[0.025] transition duration-500 group-hover:text-vert-400/[0.08]">
+                  {service.numero}
+                </span>
                 <div className="flex items-start justify-between">
                   <span className="font-display text-sm font-bold text-vert-400">
                     {service.numero}

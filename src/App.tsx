@@ -5,6 +5,7 @@ import { Vitrine } from '@/sections/Vitrine';
 import { Services } from '@/sections/Services';
 import { Carrieres } from '@/sections/Carrieres';
 import { References } from '@/sections/References';
+import { Localisation } from '@/sections/Localisation';
 import { Contact } from '@/sections/Contact';
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <Services />
         <Carrieres />
         <References />
+        <Localisation />
         <Contact />
       </main>
       <Footer />

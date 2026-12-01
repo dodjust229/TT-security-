@@ -5,7 +5,7 @@ import { Logo } from '@/components/Header';
 export function Footer() {
   return (
     <footer className="border-t border-white/10 bg-nuit-950">
-      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-3 lg:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 py-14 lg:grid-cols-3 lg:px-8">
         <div>
           <Logo />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-nuit-300">
@@ -20,6 +20,7 @@ export function Footer() {
             <li><a href="#services" className="transition hover:text-vert-400">Services</a></li>
             <li><a href="#carrieres" className="transition hover:text-vert-400">Carrières</a></li>
             <li><a href="#references" className="transition hover:text-vert-400">Références</a></li>
+            <li><a href="#localisation" className="transition hover:text-vert-400">Localisation</a></li>
             <li><a href="#contact" className="transition hover:text-vert-400">Contact</a></li>
           </ul>
         </nav>

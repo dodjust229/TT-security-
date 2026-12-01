@@ -25,18 +25,19 @@ ne doivent pas être ajoutés au service statique.
 
 ## Informations à valider avant publication
 
-- Le fichier `public/tt-security-logo.png` est un recadrage transparent de l’affiche fournie par la
-  direction, sans redessin. La source disponible mesure 110 × 110 px : une version vectorielle ou
-  haute résolution améliorera la netteté, mais n’est pas requise pour le rendu actuel.
+- Le fichier `public/tt-security-logo.png` est un recadrage du logo fourni par la direction (853 ×
+  747 px), sans redessin ni déformation. Un original vectoriel reste préférable pour l’impression.
 - La présentation de l’entreprise publiée sur la page « À propos » reprend le texte disponible
   dans `docs/contenu-institutionnel-v1.md`. Le texte intégral distinct mentionné dans le brief n’est
   pas présent dans les fichiers du projet et n’a pas été reconstitué.
 - Confirmer les références et obtenir les autorisations de citation nécessaires.
-- Confirmer les biographies, les titres, l'adresse, l'e-mail, les horaires et les zones d'intervention.
+- Confirmer les biographies, les titres, l'adresse de l’ancienne fiche Pages Jaunes, l'e-mail, les horaires et les zones d'intervention. L’adresse et le point affiché dans Google Maps sont explicitement indicatifs jusqu’à cette confirmation.
 - Valider le circuit de confidentialité et de traitement des demandes avant d'activer un formulaire.
 
-Ces éléments ne sont pas affichés tant qu'ils ne sont pas confirmés. Les deux numéros de téléphone
-communiqués sont les seuls moyens de contact publiés; le formulaire reste désactivé.
+Ces éléments ne sont pas affichés tant qu'ils ne sont pas confirmés, à l'exception de l'adresse
+indicative accompagnée d'un avertissement visible. La carte est chargée de façon différée; son
+contenu et les itinéraires sont fournis par Google Maps. Les deux numéros de téléphone communiqués
+sont les seuls moyens de contact publiés; le formulaire reste désactivé.
 
 ## SEO et domaine
 

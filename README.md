@@ -13,10 +13,11 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
   3. Sûreté des biens meubles et immeubles
   4. Garde rapprochée
 - **Coordonnées :** 01 97 60 32 90 · 01 97 28 01 91 · WhatsApp sur le premier numéro (+229).
-- **Logo :** `public/tt-security-logo.png` est un recadrage transparent de l'affiche fournie, sans redessin ni déformation. Le fichier source disponible mesure 110 × 110 px ; le traitement nettoie le fond et facilite son affichage, sans prétendre recréer les détails absents.
+- **Logo :** `public/tt-security-logo.png` est un recadrage fidèle du logo fourni par la direction (853 × 747 px), sans redessin ni déformation.
 - **Identité visuelle :** le logo original est utilisé dans l'en-tête, le pied de page, la vitrine et en filigrane discret. Son mouvement est limité à une respiration très légère et respecte `prefers-reduced-motion`.
 - **Informations lisibles sur l'affiche :** 06 BP 2076 Cotonou (République du Bénin) et
   `ttsecurite2015@gmail.com`, à confirmer avant publication définitive.
+- **Localisation indicative :** l’adresse relevée sur une ancienne fiche Pages Jaunes est affichée avec un avertissement explicite et une carte Google Maps basée sur une recherche textuelle. Le point exact reste à confirmer.
 
 ## Technologies
 
@@ -47,12 +48,12 @@ doivent pas être déployés comme page publique.
 
 ## À valider avant publication
 
-1. Remplacer le recadrage du logo par un original vectoriel ou une image source haute résolution si disponible ; aucun tracé de formes n'a été inventé.
+1. Obtenir un original vectoriel du logo si disponible pour les usages d’impression ; le site utilise l’image fournie, recadrée sans redessin.
 2. La page « À propos » reprend la présentation institutionnelle déjà présente dans `docs/contenu-institutionnel-v1.md`. Le texte intégral séparé mentionné dans le brief n'est pas fourni dans les fichiers du projet et n'a pas été reconstitué.
 3. Confirmer les titres sportifs de SODJINOU Fulbert avant publication détaillée.
 4. Confirmer l'autorisation de citer les références clients (SOBEBRA, MAEP, NYM, DIFEZI, LNB,
    Port Autonome de Cotonou) — aucun logo tiers n'est utilisé.
-5. Confirmer l'adresse, l'e-mail, les horaires et les zones d'intervention. L'affiche montre aussi
+5. Confirmer l’adresse indiquée sur l’ancienne fiche Pages Jaunes, l’e-mail, les horaires et les zones d’intervention. La carte et l’itinéraire restent indicatifs. L'affiche montre aussi
    des numéros différents (`+229 97 08 02 71 / 01 40 54 38 56`) : ils ne remplacent pas les numéros
    actuellement validés sans confirmation explicite.
 6. Définir le nom de domaine définitif, puis actualiser le sitemap et les métadonnées SEO.
