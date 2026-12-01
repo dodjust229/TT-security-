@@ -1,4 +1,4 @@
-import { ArrowUpRight, Building2, Landmark } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { Reveal } from '@/components/Reveal';
 import { useSitePreferences } from '@/context/SitePreferences';
 
@@ -18,51 +18,52 @@ export function References() {
             {copy.references.intro}
           </p>
         </Reveal>
-        <Reveal delay={90}>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              ...copy.references.publicItems.map((item) => ({ ...item, sector: copy.references.public })),
-              ...copy.references.privateItems.map((item) => ({ ...item, sector: copy.references.private })),
-            ].map((item) => {
-              const Icon = item.sector === copy.references.public ? Landmark : Building2;
-              const content = (
-                <>
-                  <div className="flex items-start justify-between gap-4">
-                    <span className="flex h-14 w-24 shrink-0 items-center text-electric-700">
-                      {item.logo ? (
-                        <img
-                          src={item.logo}
-                          alt=""
-                          width={96}
-                          height={56}
-                          loading="lazy"
-                          decoding="async"
-                          className="h-full w-full object-contain object-left"
-                        />
-                      ) : (
-                        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-electric-500/10">
-                          <Icon className="h-5 w-5" aria-hidden="true" />
-                        </span>
-                      )}
-                    </span>
-                    {item.href && (
-                      <ArrowUpRight className="h-4 w-4 shrink-0 text-ink-500" aria-hidden="true" />
-                    )}
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            ...copy.references.publicItems.map((item) => ({ ...item, sector: copy.references.public })),
+            ...copy.references.privateItems.map((item) => ({ ...item, sector: copy.references.private })),
+          ].map((item, index) => {
+            const content = (
+              <>
+                {item.logo && (
+                  <div className="flex h-14 w-32 items-center justify-center">
+                    <img
+                      src={item.logo}
+                      alt=""
+                      width={128}
+                      height={56}
+                      loading="lazy"
+                      decoding="async"
+                      onError={(event) => {
+                        if (item.logoFallback && event.currentTarget.src !== item.logoFallback) {
+                          event.currentTarget.src = item.logoFallback;
+                        } else {
+                          event.currentTarget.style.visibility = 'hidden';
+                        }
+                      }}
+                      className="max-h-14 max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                    />
                   </div>
-                  <p className="mt-5 text-xs font-bold uppercase tracking-[0.14em] text-electric-700">
+                )}
+                <div className="flex items-center justify-between gap-4">
+                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-electric-700">
                     {item.sector}
                   </p>
-                  <h3 className="mt-2 font-display text-lg font-extrabold leading-snug text-ink-950">
-                    {item.name}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-ink-600">{item.description}</p>
-                </>
-              );
+                  {item.href && (
+                    <ArrowUpRight className="h-4 w-4 shrink-0 text-ink-500" aria-hidden="true" />
+                  )}
+                </div>
+                <h3 className="mt-2 font-display text-lg font-extrabold leading-snug text-ink-950">
+                  {item.name}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink-600">{item.description}</p>
+              </>
+            );
 
-              return (
+            return (
+              <Reveal key={item.name} delay={index * 70} className="h-full">
                 <article
-                  key={item.name}
-                  className="h-full rounded-2xl border border-paper-200 bg-white p-6 transition duration-300 hover:-translate-y-0.5 hover:border-electric-300 sm:p-7"
+                  className="group h-full rounded-2xl border border-paper-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-electric-300 hover:shadow-lg sm:p-7"
                 >
                   {item.href ? (
                     <a
@@ -78,10 +79,10 @@ export function References() {
                     content
                   )}
                 </article>
-              );
-            })}
-          </div>
-        </Reveal>
+              </Reveal>
+            );
+          })}
+        </div>
       </div>
     </section>
   );
