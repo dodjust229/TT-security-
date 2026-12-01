@@ -41,7 +41,7 @@ export function References() {
                           event.currentTarget.style.visibility = 'hidden';
                         }
                       }}
-                      className="max-h-14 max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                      className={`h-14 w-32 max-w-full object-contain transition-transform duration-300 group-hover:scale-105 ${item.name.startsWith('MAEP') ? 'object-cover' : ''}`}
                     />
                   </div>
                 )}
