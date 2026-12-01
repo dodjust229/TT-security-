@@ -1,4 +1,5 @@
-import { FormEvent, useState } from 'react';
+import { useState } from 'react';
+import type { FormEvent } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { telephone1 } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';

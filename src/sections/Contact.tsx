@@ -90,8 +90,10 @@ export function Contact() {
                   TT SECURITY à Cotonou.
                 </h3>
                 <p className="mt-4 max-w-md leading-relaxed text-ink-600">
-                  Retrouvez TT SECURITY SARL à Cotonou et accédez directement à son emplacement sur
-                  Google Maps.
+                  <strong className="font-semibold text-ink-900">{localisation.adresse}</strong>
+                  <span className="mt-2 block">
+                    Retrouvez l’emplacement exact sur Google Maps.
+                  </span>
                 </p>
                 <a
                   href={localisation.itineraire}

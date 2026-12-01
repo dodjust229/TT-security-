@@ -23,8 +23,9 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
 
 ## Technologies
 
-Site vitrine React + Vite + TypeScript + Tailwind CSS. Aucune donnée personnelle n'est collectée :
-pas de formulaire actif, pas de compte, pas de base de données.
+Site vitrine React + Vite + TypeScript + Tailwind CSS. Les parcours de devis et de candidature
+utilisent WhatsApp : aucune donnée n'est enregistrée dans une base, aucun succès n'est simulé,
+et l'utilisateur confirme lui-même l'envoi dans WhatsApp.
 
 ## Développement local
 
@@ -59,15 +60,16 @@ déployés comme page publique.
    des numéros différents (`+229 97 08 02 71 / 01 40 54 38 56`) : ils ne remplacent pas les numéros
    actuellement validés sans confirmation explicite.
 6. Définir le nom de domaine définitif, puis actualiser le sitemap et les métadonnées SEO.
-7. Valider le circuit de conformité (APDP) avant toute activation d'un formulaire de devis.
+7. Valider les règles de conformité applicables avant toute collecte de données par un backend ou
+   un CRM. Le parcours actuel reste limité à une ouverture WhatsApp.
 8. L'affiche mentionne également « gym tonique » et « sport d'entretien » ; ces activités et les
    tarifs visibles ne sont pas intégrés au site car elles ne figurent pas parmi les quatre services
    institutionnels confirmés.
 
 ## Périmètre du site
 
-Formulaire de devis (désactivé tant que la conformité n'est pas validée), dépôt de CV, espace
-administrateur, CRM, portail client, paiement en ligne, chatbot.
+Un formulaire de saisie prépare un message WhatsApp mais ne collecte ni ne stocke les données.
+Dépôt de CV, espace administrateur, CRM, portail client, paiement en ligne et chatbot restent hors périmètre.
 
 ## Évolution sur branche dédiée
 

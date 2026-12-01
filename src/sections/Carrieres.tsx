@@ -1,8 +1,12 @@
-import { Phone } from 'lucide-react';
+import { MessageCircle, Phone } from 'lucide-react';
 import { telephone1 } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';
 
 export function Carrieres() {
+  const lienCandidature = `https://wa.me/${telephone1.international.replace(/\D/g, '')}?text=${encodeURIComponent(
+    'Bonjour TT SECURITY, je souhaite poser ma candidature. Je joins ci-dessous mon parcours, mon expérience et le poste qui m’intéresse :'
+  )}`;
+
   return (
     <section id="carrieres" className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
@@ -21,18 +25,24 @@ export function Carrieres() {
                 TT SECURITY SARL en contactant directement l’entreprise.
               </p>
             </div>
-            <a
-              href={telephone1.tel}
-              className="mt-6 inline-flex min-h-12 shrink-0 items-center gap-3 rounded-xl border border-paper-300 bg-white px-5 py-3 font-bold text-ink-900 transition-colors hover:border-electric-400 hover:text-electric-700 lg:mt-0"
-            >
-              <Phone className="h-4 w-4 text-electric-600" aria-hidden="true" />
-              <span>
-                <span className="block">Appeler le {telephone1.affichage}</span>
-                <span className="block text-xs font-medium text-ink-500">
-                  Pour présenter votre candidature
-                </span>
-              </span>
-            </a>
+            <div className="mt-6 flex flex-col gap-3 lg:mt-0 lg:items-end">
+              <a
+                href={lienCandidature}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 shrink-0 items-center gap-3 rounded-xl bg-electric-600 px-5 py-3 font-bold text-white transition-colors hover:bg-electric-700"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                Présenter ma candidature
+              </a>
+              <a
+                href={telephone1.tel}
+                className="inline-flex min-h-12 shrink-0 items-center gap-3 rounded-xl border border-paper-300 bg-white px-5 py-3 font-bold text-ink-900 transition-colors hover:border-electric-400 hover:text-electric-700"
+              >
+                <Phone className="h-4 w-4 text-electric-600" aria-hidden="true" />
+                Appeler le {telephone1.affichage}
+              </a>
+            </div>
           </div>
         </Reveal>
       </div>

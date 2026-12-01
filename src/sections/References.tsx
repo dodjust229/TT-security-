@@ -57,6 +57,11 @@ export function References() {
               </p>
             </article>
           </div>
+          <p className="mt-5 text-xs leading-relaxed text-ink-500">
+            Ces organisations sont citées parmi les références communiquées par TT SECURITY SARL.
+            Cette présentation n’implique aucune information relative à une relation contractuelle
+            ou partenariale actuellement active.
+          </p>
         </Reveal>
       </div>
     </section>

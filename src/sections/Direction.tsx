@@ -25,6 +25,16 @@ export function Direction() {
                 <p className="font-display text-sm font-extrabold tracking-[0.18em] text-electric-600">
                   {responsable.numero}
                 </p>
+                <div className="my-6 flex aspect-[4/3] items-center justify-center rounded-xl border border-dashed border-paper-300 bg-white">
+                  <div className="text-center">
+                    <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-electric-500/10 font-display text-xl font-extrabold text-electric-700">
+                      {responsable.nom.split(' ').map((mot) => mot[0]).join('').slice(0, 2)}
+                    </span>
+                    <p className="mt-3 px-3 text-xs font-semibold text-ink-500">
+                      Portrait officiel à intégrer
+                    </p>
+                  </div>
+                </div>
                 <div className="my-6 h-px w-full bg-gradient-to-r from-electric-500/50 via-cyan-400/40 to-transparent" />
                 <h3 className="font-display text-xl font-extrabold text-ink-950">
                   {responsable.nom}

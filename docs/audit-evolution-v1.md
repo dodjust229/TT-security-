@@ -22,13 +22,20 @@
 
 ## Visuels et médias
 
-Aucune photographie de dirigeant, de véhicule, de matériel ou de personnel n'est disponible dans
-les fichiers du dépôt au début de cette évolution. Aucun substitut générique ou généré n'a donc
-été présenté comme une photographie authentique de TT SECURITY.
+La photographie réelle de l’entrée des locaux et du véhicule de service fourni dans cette
+conversation est intégrée à l’accueil et à la rubrique « Moyens opérationnels ». Elle n’est pas
+présentée comme une preuve d’une prestation ou d’un contrat.
 
-Les portraits réels pourront être intégrés dans les cartes de gouvernance lors de la livraison des
-fichiers approuvés. Les équipements réels pourront être présentés dans une nouvelle rubrique
-« Moyens opérationnels » sans modifier les autres sections.
+Les portraits réels des dirigeants restent en attente dans des emplacements clairement identifiés.
+Aucun substitut générique ou généré n'est présenté comme un portrait authentique. Les détecteurs,
+torches et autres équipements restent également en attente des photographies approuvées.
+
+## Parcours commerciaux
+
+- Le formulaire de demande de devis construit un message WhatsApp prérempli et n’affiche aucun
+  succès automatique. L’envoi réel reste soumis à la validation de l’utilisateur dans WhatsApp.
+- La rubrique carrières propose un parcours WhatsApp prérempli pour l’envoi du parcours, de
+  l’expérience et du poste recherché.
 
 ## Informations toujours à confirmer
 
