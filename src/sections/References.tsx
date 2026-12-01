@@ -22,14 +22,18 @@ export function References() {
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-electric-700">
                 Secteur public
               </p>
-              <h3 className="mt-4 font-display text-xl font-extrabold text-ink-950">
-                Ministère de l’Agriculture, de l’Élevage et de la Pêche (MAEP)
-              </h3>
-              <ul className="mt-3 space-y-1 text-sm leading-relaxed text-ink-600">
-                <li>Loterie Nationale du Bénin (LNB)</li>
-                <li>Port Autonome de Cotonou</li>
+              <ul className="mt-4 space-y-3">
+                <li className="font-display text-base font-extrabold leading-snug text-ink-950 sm:text-lg">
+                  MINISTÈRE DE L’AGRICULTURE, DE L’ÉLEVAGE ET DE LA PÊCHE (MAEP)
+                </li>
+                <li className="font-display text-base font-extrabold leading-snug text-ink-950 sm:text-lg">
+                  LOTERIE NATIONALE DU BÉNIN
+                </li>
+                <li className="font-display text-base font-extrabold leading-snug text-ink-950 sm:text-lg">
+                  PORT AUTONOME DE COTONOU
+                </li>
               </ul>
-              <p className="mt-3 text-sm leading-relaxed text-ink-600">
+              <p className="mt-4 text-sm leading-relaxed text-ink-600">
                 Une expérience auprès d’acteurs institutionnels et d’organisations du secteur public.
               </p>
             </article>
@@ -37,14 +41,18 @@ export function References() {
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-electric-700">
                 Secteur privé
               </p>
-              <h3 className="mt-4 font-display text-xl font-extrabold text-ink-950">
-                SOBEBRA
-              </h3>
-              <ul className="mt-3 space-y-1 text-sm leading-relaxed text-ink-600">
-                <li>Société NYM</li>
-                <li>Société DIFEZI</li>
+              <ul className="mt-4 space-y-3">
+                <li className="font-display text-base font-extrabold leading-snug text-ink-950 sm:text-lg">
+                  SOBEBRA
+                </li>
+                <li className="font-display text-base font-extrabold leading-snug text-ink-950 sm:text-lg">
+                  SOCIÉTÉ NYM
+                </li>
+                <li className="font-display text-base font-extrabold leading-snug text-ink-950 sm:text-lg">
+                  SOCIÉTÉ DIFEZI
+                </li>
               </ul>
-              <p className="mt-3 text-sm leading-relaxed text-ink-600">
+              <p className="mt-4 text-sm leading-relaxed text-ink-600">
                 Une expérience auprès d’entreprises et d’organisations du secteur privé.
               </p>
             </article>
