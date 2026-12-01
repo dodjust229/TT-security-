@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="border-t border-white/10 bg-nuit-950">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-3 lg:px-8">
         <div>
-          <Logo varianteFoncee />
+          <Logo />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-nuit-300">
             Surveillance, gardiennage, sûreté des biens et garde rapprochée — au service des
             personnes et des biens.

@@ -11,21 +11,21 @@ const liens = [
   { href: '#contact', label: 'Contact' },
 ];
 
-export function Logo({ varianteFoncee = false }: { varianteFoncee?: boolean }) {
+export function Logo() {
   return (
-    <a href="#accueil" className="flex items-center gap-3" aria-label="TT SECURITY, accueil">
-      <span className="leading-tight">
-        <strong className="block font-display text-lg font-extrabold tracking-wide text-white">
-          <span className="text-vert-400">TT</span> SECURITY
-        </strong>
-        <small
-          className={`block text-[10px] uppercase tracking-[0.18em] ${
-            varianteFoncee ? 'text-nuit-300' : 'text-white/60'
-          }`}
-        >
-          Sécurité privée
-        </small>
-      </span>
+    <a
+      href="#accueil"
+      className="inline-flex items-center rounded-lg border border-white/50 bg-white px-2 py-1 shadow-lg shadow-black/10 transition hover:shadow-black/20"
+      aria-label="TT SECURITY SARL, accueil"
+    >
+      <img
+        src="/tt-security-logo.png"
+        alt=""
+        width={416}
+        height={168}
+        className="h-10 w-auto max-w-[104px] object-contain sm:h-12 sm:max-w-[120px]"
+        decoding="async"
+      />
     </a>
   );
 }

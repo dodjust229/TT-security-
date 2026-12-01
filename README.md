@@ -13,8 +13,8 @@ Site institutionnel de TT SECURITY SARL, entreprise de sécurité privée au Bé
   3. Sûreté des biens meubles et immeubles
   4. Garde rapprochée
 - **Coordonnées :** 01 97 60 32 90 · 01 97 28 01 91 · WhatsApp sur le premier numéro (+229).
-- **Logo :** symbole géométrique vert dérivé de l'affiche fournie par la direction, utilisé dans l'en-tête, la vitrine immersive et en filigrane.
-- **Vitrine :** une composition pleine largeur reprend les codes de l'affiche avec un parallax léger au défilement et une pulsation respectueuse de `prefers-reduced-motion`.
+- **Logo :** `public/tt-security-logo.png` est un recadrage transparent de l'affiche fournie, sans redessin ni déformation. Le fichier source disponible mesure 110 × 110 px ; le traitement nettoie le fond et facilite son affichage, sans prétendre recréer les détails absents.
+- **Identité visuelle :** le logo original est utilisé dans l'en-tête, le pied de page, la vitrine et en filigrane discret. Son mouvement est limité à une respiration très légère et respecte `prefers-reduced-motion`.
 - **Informations lisibles sur l'affiche :** 06 BP 2076 Cotonou (République du Bénin) et
   `ttsecurite2015@gmail.com`, à confirmer avant publication définitive.
 
@@ -47,10 +47,8 @@ doivent pas être déployés comme page publique.
 
 ## À valider avant publication
 
-1. Faire valider le symbole vectorisé à partir de l'affiche fournie et remplacer cette version
-   par le fichier source officiel si la direction en dispose.
-2. Fournir le **texte intégral « À propos »** que le client souhaite publier tel quel (actuellement
-   introuvable dans le dépôt : la page À propos s'appuie sur le contenu institutionnel validé).
+1. Remplacer le recadrage du logo par un original vectoriel ou une image source haute résolution si disponible ; aucun tracé de formes n'a été inventé.
+2. La page « À propos » reprend la présentation institutionnelle déjà présente dans `docs/contenu-institutionnel-v1.md`. Le texte intégral séparé mentionné dans le brief n'est pas fourni dans les fichiers du projet et n'a pas été reconstitué.
 3. Confirmer les titres sportifs de SODJINOU Fulbert avant publication détaillée.
 4. Confirmer l'autorisation de citer les références clients (SOBEBRA, MAEP, NYM, DIFEZI, LNB,
    Port Autonome de Cotonou) — aucun logo tiers n'est utilisé.

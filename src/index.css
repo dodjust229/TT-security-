@@ -30,6 +30,11 @@ body {
   transform: none;
 }
 
+.poster-mark {
+  animation: logo-breathe 7s ease-in-out infinite;
+  transform-origin: center;
+}
+
 .grain::before {
   content: '';
   position: absolute;
@@ -61,27 +66,13 @@ body {
   }
 }
 
-.poster-mark {
-  animation: poster-heartbeat 3.2s ease-in-out infinite;
-  transform-origin: center;
-}
-
-@keyframes poster-heartbeat {
+@keyframes logo-breathe {
   0%,
   100% {
     transform: scale(1);
   }
-  12% {
-    transform: scale(1.04);
-  }
-  24% {
-    transform: scale(1);
-  }
-  36% {
-    transform: scale(1.025);
-  }
-  52% {
-    transform: scale(1);
+  50% {
+    transform: scale(1.012);
   }
 }
 

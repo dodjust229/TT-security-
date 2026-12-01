@@ -1,5 +1,5 @@
 import { Shield, Phone, MessageCircle, ArrowDown } from 'lucide-react';
-import { telephone1, telephone2 } from '@/data/institutionnel';
+import { telephone1, telephone2, services } from '@/data/institutionnel';
 import { Reveal } from '@/components/Reveal';
 
 export function Hero() {
@@ -7,11 +7,10 @@ export function Hero() {
     <section id="accueil" className="grain relative flex min-h-screen items-center overflow-hidden bg-nuit-950">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 right-0 flex items-center overflow-hidden"
+        className="pointer-events-none absolute right-[4%] top-[24%] hidden w-[min(26vw,19rem)] max-w-[19rem] opacity-[0.08] mix-blend-screen xl:block"
       >
-        <span className="translate-x-[15%] select-none font-display text-[32vw] font-extrabold leading-none tracking-[-0.12em] text-white/[0.035]">
-          TT
-        </span>
+        <div className="absolute inset-1/4 rounded-full bg-white/[0.12] blur-[90px]" />
+        <img src="/tt-security-logo.png" alt="" className="relative w-full object-contain" />
       </div>
       <div
         aria-hidden="true"
@@ -104,34 +103,46 @@ export function Entreprise() {
             01 — L’entreprise
           </p>
           <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            Une présentation fidèle, <span className="text-vert-400">sans approximation.</span>
+            TT SECURITY SARL,{' '}
+            <span className="text-vert-400">au service des personnes et des biens.</span>
           </h2>
           <p className="mt-6 leading-relaxed text-nuit-100">
-            Le texte intégral « À propos » demandé n’est pas disponible dans les documents du
-            projet. Pour ne pas le reconstituer ni en publier une version abrégée, cette présentation
-            détaillée attend le contenu source validé par TT SECURITY.
+            TT SECURITY SARL est une société exerçant dans les domaines de la surveillance des
+            matériels privés et publics, du gardiennage, de la sûreté des biens meubles et immeubles
+            ainsi que de la garde rapprochée.
+          </p>
+          <p className="mt-4 leading-relaxed text-nuit-100">
+            Présente depuis plusieurs années dans le secteur de la sécurité, la société a accompagné
+            différentes organisations publiques et privées dans leurs besoins de surveillance et de
+            protection.
           </p>
           <a
             href="#services"
             className="mt-7 inline-flex items-center gap-2 font-semibold text-vert-300 transition hover:text-white"
           >
-            Voir les domaines d’intervention communiqués
+            Découvrir les domaines d’intervention
             <span aria-hidden="true">→</span>
           </a>
         </Reveal>
         <Reveal delay={120}>
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-nuit-950/70 p-7 sm:p-9">
-            <span aria-hidden="true" className="absolute -right-4 -top-10 font-display text-8xl font-extrabold tracking-tighter text-white/[0.04] sm:text-9xl">TT</span>
+          <div className="relative isolate overflow-hidden rounded-2xl border border-white/10 bg-nuit-950/70 p-7 sm:p-9">
+            <img
+              aria-hidden="true"
+              src="/tt-security-logo.png"
+              alt=""
+              className="pointer-events-none absolute -right-8 -top-7 w-44 opacity-[0.08] mix-blend-screen"
+            />
             <p className="relative text-xs font-semibold uppercase tracking-[0.25em] text-vert-400">
-              Texte institutionnel intégral
+              Domaines d’intervention
             </p>
-            <p className="relative mt-6 font-display text-2xl font-bold leading-snug text-white sm:text-3xl">
-              Source à fournir et à valider avant publication.
-            </p>
-            <p className="relative mt-4 text-sm leading-relaxed text-nuit-300">
-              En attendant, seuls les services communiqués et les moyens de contact confirmés sont
-              présentés sur ce site.
-            </p>
+            <ul className="relative mt-6 space-y-3">
+              {services.map((service) => (
+                <li key={service.numero} className="flex gap-3 text-sm leading-relaxed text-nuit-100">
+                  <span className="font-display font-bold text-vert-400">{service.numero}</span>
+                  <span>{service.titre}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </Reveal>
       </div>

@@ -17,7 +17,8 @@ export function Vitrine() {
             La sécurité au service des personnes et des biens.
           </h2>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-nuit-100">
-            Une présentation claire des domaines d’intervention communiqués par l’entreprise.
+            Surveillance des matériels privés et publics, gardiennage, sûreté des biens meubles et
+            immeubles et garde rapprochée : les quatre domaines communiqués par TT SECURITY.
           </p>
           <a
             href="#services"
@@ -31,14 +32,22 @@ export function Vitrine() {
           <div aria-hidden="true" className="absolute inset-0 opacity-30 [background-image:linear-gradient(rgba(255,255,255,.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.06)_1px,transparent_1px)] [background-size:32px_32px]" />
           <div aria-hidden="true" className="absolute h-40 w-40 rounded-full border border-vert-400/30 shadow-[0_0_90px_rgba(23,163,74,0.12)] sm:h-56 sm:w-56" />
           <div aria-hidden="true" className="absolute h-28 w-28 rounded-full border border-vert-400/20 sm:h-40 sm:w-40" />
-          <div className="relative text-center">
-            <p className="font-display text-[clamp(1.75rem,8vw,4.5rem)] font-extrabold tracking-[-0.09em] text-white">
-              <span className="text-vert-400">TT</span> SECURITY
-            </p>
-            <p className="mt-4 text-[10px] font-semibold uppercase tracking-[0.25em] text-nuit-300 sm:text-xs">
-              Protection · Surveillance · Sécurité
-            </p>
+          <div className="relative z-10 rounded-2xl border border-white/70 bg-white px-4 py-3 shadow-2xl shadow-black/30 sm:px-6 sm:py-4">
+            <img
+              src="/tt-security-logo.png"
+              alt=""
+              width={416}
+              height={168}
+              className="poster-mark block w-[min(62vw,15rem)] object-contain sm:w-64"
+              decoding="async"
+            />
           </div>
+          <img
+            aria-hidden="true"
+            src="/tt-security-logo.png"
+            alt=""
+            className="pointer-events-none absolute -bottom-8 -right-8 w-48 opacity-[0.06] mix-blend-screen"
+          />
         </div>
       </div>
     </section>

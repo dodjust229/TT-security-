@@ -25,9 +25,12 @@ ne doivent pas être ajoutés au service statique.
 
 ## Informations à valider avant publication
 
-- Fournir le fichier source du logo officiel : les fichiers graphiques antérieurs ne sont pas
-  considérés comme une source officielle et ne sont donc pas utilisés.
-- Fournir le texte intégral « À propos » si une reproduction fidèle de ce contenu est souhaitée.
+- Le fichier `public/tt-security-logo.png` est un recadrage transparent de l’affiche fournie par la
+  direction, sans redessin. La source disponible mesure 110 × 110 px : une version vectorielle ou
+  haute résolution améliorera la netteté, mais n’est pas requise pour le rendu actuel.
+- La présentation de l’entreprise publiée sur la page « À propos » reprend le texte disponible
+  dans `docs/contenu-institutionnel-v1.md`. Le texte intégral distinct mentionné dans le brief n’est
+  pas présent dans les fichiers du projet et n’a pas été reconstitué.
 - Confirmer les références et obtenir les autorisations de citation nécessaires.
 - Confirmer les biographies, les titres, l'adresse, l'e-mail, les horaires et les zones d'intervention.
 - Valider le circuit de confidentialité et de traitement des demandes avant d'activer un formulaire.

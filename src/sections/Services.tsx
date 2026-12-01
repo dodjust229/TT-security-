@@ -5,12 +5,12 @@ import { Reveal } from '@/components/Reveal';
 export function Services() {
   return (
     <section id="services" className="grain relative overflow-hidden bg-nuit-950 py-24 lg:py-32">
-      <div
+      <img
         aria-hidden="true"
-        className="pointer-events-none absolute right-0 top-10 select-none font-display text-[26vw] font-extrabold leading-none text-white/[0.025]"
-      >
-        TT
-      </div>
+        src="/tt-security-logo.png"
+        alt=""
+        className="pointer-events-none absolute -right-16 top-10 w-[28vw] max-w-[26rem] opacity-[0.035] mix-blend-screen"
+      />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-vert-400">
