@@ -7,6 +7,8 @@ import { References } from '@/sections/References';
 import { Direction } from '@/sections/Direction';
 import { Devis } from '@/sections/Devis';
 import { Contact } from '@/sections/Contact';
+import { Domaines, Pourquoi } from '@/sections/Institutionnel';
+import { Moyens } from '@/sections/Moyens';
 
 function App() {
   return (
@@ -16,6 +18,9 @@ function App() {
         <Hero />
         <Entreprise />
         <Services />
+        <Domaines />
+        <Pourquoi />
+        <Moyens />
         <Direction />
         <References />
         <Devis />

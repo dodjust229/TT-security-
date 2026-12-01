@@ -68,3 +68,10 @@ déployés comme page publique.
 
 Formulaire de devis (désactivé tant que la conformité n'est pas validée), dépôt de CV, espace
 administrateur, CRM, portail client, paiement en ligne, chatbot.
+
+## Évolution sur branche dédiée
+
+Les améliorations institutionnelles en cours sont préparées sur la branche
+`feature/tt-security-site-evolution`. Elles ne sont pas fusionnées dans `main` et ne déclenchent
+aucun nouveau déploiement Render. Voir `docs/audit-evolution-v1.md` pour l'inventaire des contenus
+et des éléments encore soumis à validation.

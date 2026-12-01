@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, ShieldCheck } from 'lucide-react';
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { Reveal } from '@/components/Reveal';
 
 export function Hero() {
@@ -61,38 +61,22 @@ export function Hero() {
           </div>
         </div>
 
-        <div
-          aria-hidden="true"
-          className="animate-hero relative hidden lg:block"
-          style={{ animationDelay: '180ms' }}
-        >
-          <div className="relative mx-auto aspect-[0.92] w-full max-w-[31rem]">
-            <div className="absolute inset-4 rounded-[2rem] bg-gradient-to-br from-electric-500 via-electric-400 to-cyan-400 shadow-2xl shadow-electric-600/15" />
-            <div className="absolute inset-5 overflow-hidden rounded-[1.75rem] bg-ink-950 p-8 text-white">
-              <div className="absolute inset-0 opacity-30 [background-image:linear-gradient(rgba(255,255,255,.09)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.09)_1px,transparent_1px)] [background-size:36px_36px]" />
-              <div className="absolute -right-16 -top-20 h-72 w-72 rounded-full border border-white/10" />
-              <div className="absolute -right-4 -top-8 h-48 w-48 rounded-full border border-cyan-300/20" />
-              <div className="relative flex h-full flex-col items-center justify-center">
-                <div className="relative flex h-48 w-48 items-center justify-center rounded-full border border-cyan-300/30 bg-white/[0.04] shadow-[0_0_90px_rgba(75,210,245,.12)]">
-                  <div className="absolute inset-4 rounded-full border border-white/10" />
-                  <div className="absolute inset-9 rounded-full border border-electric-300/30" />
-                  <ShieldCheck className="relative h-20 w-20 text-cyan-300" strokeWidth={1.2} />
-                </div>
-                <p className="mt-8 text-center text-xs font-bold uppercase tracking-[0.28em] text-cyan-300">
-                  Sécurité Tout Territoire
-                </p>
-                <div className="mt-5 h-px w-20 bg-gradient-to-r from-transparent via-cyan-300 to-transparent" />
-              </div>
-            </div>
-            <div className="absolute -left-5 top-1/3 rounded-2xl border border-paper-200 bg-white px-5 py-4 shadow-xl shadow-ink-950/10">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-500">
-                Une présence engagée
-              </p>
-              <p className="mt-1 font-display text-lg font-extrabold text-ink-950">
-                Public <span className="text-electric-600">·</span> Privé
-              </p>
-            </div>
-          </div>
+        <div className="animate-hero relative" style={{ animationDelay: '180ms' }}>
+          <figure className="relative mx-auto aspect-[4/3] w-full overflow-hidden rounded-[1.75rem] border border-paper-200 bg-ink-950 shadow-2xl shadow-ink-950/15 sm:aspect-[5/4] lg:aspect-[0.92]">
+            <img
+              src="/tt-security-premises-hero.png"
+              alt="Entrée des locaux TT SECURITY avec véhicule de service"
+              width={1365}
+              height={910}
+              className="h-full w-full object-cover"
+              fetchPriority="high"
+              decoding="async"
+            />
+            <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ink-950/70 to-transparent" />
+            <figcaption className="absolute bottom-5 left-5 rounded-xl border border-white/20 bg-ink-950/75 px-4 py-3 text-xs font-bold uppercase tracking-[0.16em] text-white backdrop-blur">
+              Présence professionnelle
+            </figcaption>
+          </figure>
         </div>
       </div>
 

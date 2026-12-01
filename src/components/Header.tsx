@@ -5,6 +5,9 @@ import { telephone1, telephone2 } from '@/data/institutionnel';
 const liens = [
   { href: '#entreprise', label: 'À propos' },
   { href: '#services', label: 'Expertises' },
+  { href: '#domaines', label: 'Domaines' },
+  { href: '#pourquoi', label: 'Pourquoi nous' },
+  { href: '#moyens', label: 'Moyens' },
   { href: '#direction', label: 'Gouvernance' },
   { href: '#references', label: 'Références' },
   { href: '#devis', label: 'Devis' },

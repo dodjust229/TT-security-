@@ -12,6 +12,8 @@ export const telephone2 = {
 } as const;
 
 export const localisation = {
+  adresse:
+    'Togblégbé, carré 325, lot n°005, avant Carrefour Tunde Motors, Finagnon, Cotonou, Bénin',
   mapsEmbed:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.82478825423243!2d2.4840384615400803!3d6.368596807149037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103cabcb47911f45%3A0x5a236530e0d5f5ae!2sTT%20SECURITY!5e0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103cabcb47911f45%3A0x5a236530e0d5f5ae!2sTT%20SECURITY!5e0!3m2!1sfr!2sus!4v1796109552158!5m2!1sfr!2sus',
   itineraire:
@@ -60,5 +62,50 @@ export const direction = [
     numero: '03',
     nom: 'BOYA Yonnantché',
     fonction: 'Associé — Coordination des activités',
+  },
+] as const;
+
+export const domaines = [
+  {
+    numero: '01',
+    titre: 'Organisations publiques',
+    description:
+      'Accompagnement des institutions et services publics selon les besoins de surveillance des matériels, des équipements et des installations.',
+  },
+  {
+    numero: '02',
+    titre: 'Entreprises et organisations privées',
+    description:
+      'Protection des sites, matériels et biens mobiliers ou immobiliers confiés aux équipes de TT SECURITY.',
+  },
+  {
+    numero: '03',
+    titre: 'Biens matériels et installations',
+    description:
+      'Organisation de missions de surveillance et de gardiennage adaptées à la nature des lieux et des biens à protéger.',
+  },
+  {
+    numero: '04',
+    titre: 'Protection des personnes',
+    description:
+      'Solutions de garde rapprochée destinées à accompagner les personnes selon les exigences de sécurité communiquées.',
+  },
+] as const;
+
+export const engagements = [
+  {
+    titre: 'Une expérience de plus de 15 ans',
+    description:
+      'Une expérience mise au service des organisations publiques et privées dans les domaines de la surveillance et de la protection.',
+  },
+  {
+    titre: 'Une organisation structurée',
+    description:
+      'Une gouvernance assurée par une direction générale, une direction financière et une coordination des activités.',
+  },
+  {
+    titre: 'Quatre domaines officiels',
+    description:
+      'Des prestations de surveillance, de gardiennage, de sûreté des biens et de garde rapprochée clairement identifiées.',
   },
 ] as const;
