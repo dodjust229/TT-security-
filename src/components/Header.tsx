@@ -16,11 +16,12 @@ const liens = [
   '#contact',
 ];
 
-export function Logo() {
+export function Logo({ onNavigate }: { onNavigate?: () => void } = {}) {
   const { copy } = useSitePreferences();
   return (
     <a
       href="#accueil"
+      onClick={onNavigate}
       className="inline-flex h-10 w-14 items-center justify-center transition-transform duration-300 hover:scale-[1.02]"
       aria-label={copy.preferences.logo}
     >
@@ -61,6 +62,7 @@ export function Header() {
     <>
       <a
         href="#contenu"
+        onClick={() => setOuvert(false)}
         className="sr-only fixed left-4 top-4 z-[60] rounded bg-white px-4 py-3 font-semibold text-ink-950 focus:not-sr-only"
       >
         {copy.preferences.skip}
@@ -71,7 +73,7 @@ export function Header() {
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 xl:px-8">
-          <Logo />
+          <Logo onNavigate={() => setOuvert(false)} />
           <nav className="hidden items-center gap-3 2xl:flex" aria-label={copy.preferences.mainNav}>
             {liens.map((href, index) => (
               <a

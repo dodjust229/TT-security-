@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="und">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -24,29 +24,9 @@
     <title>TT SECURITY SARL | Sécurité Tout Territoire au Bénin</title>
   </head>
   <body>
-    <script>
-      try {
-        const language = localStorage.getItem('tt-security-language');
-        document.documentElement.lang =
-          language === 'en' || language === 'de' || language === 'fr' ? language : 'fr';
-        const theme = localStorage.getItem('tt-security-theme');
-        document.documentElement.dataset.theme =
-          theme === 'light' || theme === 'dark'
-            ? theme
-            : window.matchMedia('(prefers-color-scheme: dark)').matches
-              ? 'dark'
-              : 'light';
-        document.querySelector('meta[name="theme-color"]').content =
-          document.documentElement.dataset.theme === 'dark' ? '#0B1220' : '#F8FAFE';
-      } catch {
-        document.documentElement.lang = 'fr';
-        document.documentElement.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches
-          ? 'dark'
-          : 'light';
-      }
-    </script>
+    <script src="/theme-init.js"></script>
     <div id="root">
-      <p style="padding: 2rem; font-family: system-ui, sans-serif">TT SECURITY SARL — Sécurité Tout Territoire.</p>
+      <p style="padding: 2rem; font-family: system-ui, sans-serif">TT SECURITY SARL</p>
     </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
