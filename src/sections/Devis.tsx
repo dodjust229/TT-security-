@@ -7,6 +7,7 @@ import { useSitePreferences } from '@/context/SitePreferences';
 
 export function Devis() {
   const { copy } = useSitePreferences();
+  const prestationGroups = copy.services.groups;
   const [organisation, setOrganisation] = useState('');
   const [contact, setContact] = useState('');
   const [telephone, setTelephone] = useState('');
@@ -25,7 +26,11 @@ export function Devis() {
         `${copy.quote.whatsappMessage[3]} ${contact}`,
         `${copy.quote.whatsappMessage[4]} ${telephone}`,
         `${copy.quote.whatsappMessage[5]} ${
-          prestationIndex === '' ? '' : copy.services.items[Number(prestationIndex)].title
+          prestationIndex === ''
+            ? ''
+            : prestationGroups[Number(prestationIndex.split(':')[0])]?.items[
+                Number(prestationIndex.split(':')[1])
+              ]?.title ?? ''
         }`,
         `${copy.quote.whatsappMessage[6]} ${localisation}`,
         `${copy.quote.whatsappMessage[7]} ${periode}`,
@@ -100,8 +105,14 @@ export function Devis() {
                   className="mt-2 min-h-12 w-full rounded-xl border border-white/15 bg-white px-3 text-sm text-ink-950 outline-none focus:border-cyan-300"
                 >
                   <option value="">{copy.quote.choose}</option>
-                  {copy.services.items.map((service, index) => (
-                    <option key={index} value={String(index)}>{service.title}</option>
+                  {prestationGroups.map((group, groupIndex) => (
+                    <optgroup key={group.title} label={group.title}>
+                      {group.items.map((service, itemIndex) => (
+                        <option key={service.title} value={`${groupIndex}:${itemIndex}`}>
+                          {service.title}
+                        </option>
+                      ))}
+                    </optgroup>
                   ))}
                 </select>
               </label>

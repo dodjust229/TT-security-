@@ -5,39 +5,52 @@ import { useSitePreferences } from '@/context/SitePreferences';
 export function Hero() {
   const { copy } = useSitePreferences();
   return (
-    <section id="accueil" className="relative isolate overflow-hidden bg-paper-50 pt-14 lg:pt-24">
+    <section
+      id="accueil"
+      className="relative isolate min-h-[calc(100svh-5rem)] overflow-hidden bg-ink-950"
+    >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_83%_18%,rgba(75,210,245,0.2),transparent_34%),radial-gradient(ellipse_at_5%_92%,rgba(59,103,245,0.1),transparent_32%)]"
-      />
+        className="pointer-events-none absolute inset-0"
+      >
+        <img
+          src="/tt-security-premises-hero.png"
+          alt=""
+          width={1365}
+          height={910}
+          fetchPriority="high"
+          decoding="async"
+          className="h-full w-full object-cover object-[center_42%] sm:object-center"
+        />
+      </div>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-40 [background-image:linear-gradient(rgba(17,28,54,.035)_1px,transparent_1px),linear-gradient(90deg,rgba(17,28,54,.035)_1px,transparent_1px)] [background-size:48px_48px]"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink-950/95 via-ink-950/80 to-ink-950/55"
       />
 
-      <div className="relative mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-5 py-8 lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[1.08fr_0.92fr] lg:px-8 lg:py-20">
+      <div className="relative mx-auto flex min-h-[calc(100svh-5rem)] w-full max-w-7xl items-center px-5 py-20 lg:px-8 lg:py-24">
         <div className="min-w-0 max-w-3xl">
           <p
-            className="animate-hero flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-electric-700 sm:text-sm"
+            className="animate-hero flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-cyan-200 sm:text-sm"
             style={{ animationDelay: '0ms' }}
           >
             <span
-              className="h-2 w-2 rounded-full bg-cyan-500 shadow-[0_0_0_5px_rgba(23,184,229,.13)]"
+              className="h-2 w-2 rounded-full bg-cyan-300 shadow-[0_0_0_5px_rgba(23,184,229,.2)]"
               aria-hidden="true"
             />
             {copy.hero.strapline}
           </p>
           <h1
-            className="animate-hero mt-6 max-w-3xl font-display text-[clamp(2.6rem,6.1vw,5.25rem)] font-extrabold leading-[1.04] tracking-tight text-ink-950"
+            className="animate-hero mt-6 max-w-3xl font-display text-[clamp(2.6rem,6.1vw,5.25rem)] font-extrabold leading-[1.04] tracking-tight text-white"
             style={{ animationDelay: '80ms' }}
           >
             {copy.hero.headline}
             <br />
             {copy.hero.headlineContinuation}
-            <span className="text-electric-600">{copy.hero.headlineEmphasis}</span>
+            <span className="text-cyan-300">{copy.hero.headlineEmphasis}</span>
           </h1>
           <p
-            className="animate-hero mt-6 max-w-xl text-base leading-relaxed text-ink-600 sm:text-lg"
+            className="animate-hero mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg"
             style={{ animationDelay: '160ms' }}
           >
             {copy.hero.intro}
@@ -55,36 +68,18 @@ export function Hero() {
             </a>
             <a
               href="#services"
-              className="inline-flex min-h-[3.25rem] items-center justify-center gap-2 rounded-xl border border-paper-300 bg-white/70 px-6 py-3.5 font-bold text-ink-900 transition duration-300 hover:-translate-y-0.5 hover:border-electric-400 hover:text-electric-700"
+              className="inline-flex min-h-[3.25rem] items-center justify-center gap-2 rounded-xl border border-white/35 bg-white/10 px-6 py-3.5 font-bold text-white backdrop-blur-sm transition duration-300 hover:-translate-y-0.5 hover:border-cyan-300 hover:bg-white/15 hover:text-cyan-100"
             >
               {copy.common.exploreExpertise}
               <ArrowDown className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
         </div>
-
-        <div className="animate-hero relative" style={{ animationDelay: '180ms' }}>
-          <figure className="relative mx-auto aspect-[4/3] w-full overflow-hidden rounded-[1.75rem] border border-paper-200 bg-ink-950 shadow-2xl shadow-ink-950/15 sm:aspect-[5/4] lg:aspect-[0.92]">
-            <img
-              src="/tt-security-premises-hero.png"
-              alt={copy.hero.photoAlt}
-              width={1365}
-              height={910}
-              className="h-full w-full object-cover"
-              fetchPriority="high"
-              decoding="async"
-            />
-            <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ink-950/70 to-transparent" />
-            <figcaption className="absolute bottom-5 left-5 rounded-xl border border-white/20 bg-ink-950/75 px-4 py-3 text-xs font-bold uppercase tracking-[0.16em] text-white backdrop-blur">
-              {copy.hero.photoCaption}
-            </figcaption>
-          </figure>
-        </div>
       </div>
 
       <a
         href="#entreprise"
-        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-ink-500 transition-colors hover:text-electric-700 lg:flex"
+        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-white/75 transition-colors hover:text-white lg:flex"
         aria-label={copy.hero.discoverLabel}
       >
         <span>{copy.common.discover}</span>

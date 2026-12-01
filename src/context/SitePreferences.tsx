@@ -55,55 +55,97 @@ const translations = {
       headlineEmphasis: 'l’essentiel.',
       intro:
         'TT SECURITY SARL met son expérience au service de la surveillance des matériels, du gardiennage, de la sûreté des biens et de la protection rapprochée des personnes.',
-      photoAlt: 'Entrée des locaux TT SECURITY avec véhicule de service',
-      photoCaption: 'Présence professionnelle',
       discoverLabel: 'Découvrir TT SECURITY',
     },
     company: {
       eyebrow: 'À propos de TT SECURITY',
-      title: 'Une entreprise de sécurité, ancrée dans la durée.',
+      title: 'La sécurité privée au Bénin, depuis plus de 15 ans.',
       paragraph1:
-        'Depuis plus de 15 ans, TT SECURITY SARL évolue dans le domaine de la sécurité privée au Bénin. Son expérience s’appuie sur quatre domaines d’intervention : la surveillance des matériels privés et publics, le gardiennage, la sûreté des biens meubles et immeubles ainsi que la garde rapprochée.',
+        'Depuis plus de 15 ans, TT SECURITY SARL exerce dans la sécurité privée au Bénin. Ses prestations couvrent la surveillance des matériels privés et publics, le gardiennage, la sûreté des biens meubles et immeubles et la garde rapprochée.',
       paragraph2:
-        'À travers ces activités, l’entreprise répond aux besoins de protection des organisations, de leurs installations, de leurs équipements et des personnes.',
+        'L’entreprise intervient auprès d’organisations qui souhaitent protéger leurs installations, leurs équipements, leurs biens ou des personnes.',
       link: 'Découvrir les expertises',
       experience: 'L’expérience TT SECURITY',
       years: 'années d’expérience',
-      summary:
-        'Une expérience construite dans le domaine de la surveillance et de la protection des personnes et des biens.',
+      summary: 'Surveillance et protection des personnes et des biens.',
     },
     services: {
       eyebrow: 'Nos expertises',
-      title: 'Des expertises organisées autour de vos enjeux.',
-      intro: 'Les domaines d’intervention de TT SECURITY SARL, réunis dans une présentation claire.',
-      items: [
+      title: 'Prestations de sécurité',
+      intro: 'Les prestations communiquées par TT SECURITY SARL, présentées par domaine d’intervention.',
+      groups: [
         {
-          title: 'Surveillance des matériels privés et publics',
-          description:
-            'Une vigilance portée sur les matériels, les équipements et les biens confiés à la surveillance de TT SECURITY, dans les environnements publics comme privés.',
+          title: 'Surveillance et protection',
+          items: [
+            {
+              title: 'Surveillance des matériels privés et publics',
+              description:
+                'Surveillance de matériels et d’équipements dans des environnements publics ou privés.',
+            },
+            {
+              title: 'Gardiennage',
+              description: 'Gardiennage de sites et d’installations.',
+            },
+            {
+              title: 'Sûreté des biens meubles et immeubles',
+              description: 'Protection des biens mobiliers et immobiliers.',
+            },
+          ],
         },
         {
-          title: 'Gardiennage',
-          description:
-            'Une présence de sécurité organisée autour des sites et installations confiés à TT SECURITY, dans le respect des consignes et des exigences propres à chaque environnement.',
+          title: 'Protection des personnes',
+          items: [
+            {
+              title: 'Garde rapprochée',
+              description: 'Protection rapprochée des personnes.',
+            },
+          ],
         },
         {
-          title: 'Sûreté des biens meubles et immeubles',
-          description:
-            'La protection des biens mobiliers et immobiliers des organisations, en tenant compte de la nature des lieux, des biens et des enjeux de sûreté.',
+          title: 'Sécurité électronique',
+          items: [
+            {
+              title: 'Vidéosurveillance',
+              description: 'Surveillance vidéo des sites et installations.',
+            },
+            {
+              title: 'Contrôle d’accès',
+              description: 'Contrôle des accès aux sites et espaces concernés.',
+            },
+            {
+              title: 'Systèmes anti-intrusion',
+              description: 'Systèmes de détection des intrusions.',
+            },
+            {
+              title: 'Systèmes anti-braquage',
+              description: 'Systèmes de prévention des braquages.',
+            },
+          ],
         },
         {
-          title: 'Garde rapprochée',
-          description:
-            'Un accompagnement de protection rapprochée destiné à préserver l’intégrité et la sécurité des personnes concernées.',
+          title: 'Solutions complémentaires',
+          items: [
+            {
+              title: 'Protection incendie',
+              description: 'Prestations de protection contre les incendies.',
+            },
+            {
+              title: 'Géolocalisation',
+              description: 'Prestations de géolocalisation.',
+            },
+            {
+              title: 'Protocole cérémonial',
+              description: 'Accompagnement du protocole lors de cérémonies.',
+            },
+          ],
         },
       ],
     },
     institutional: {
       domainsEyebrow: 'Domaines d’intervention',
-      domainsTitle: 'Une réponse adaptée aux environnements à sécuriser.',
+      domainsTitle: 'Des environnements d’intervention variés.',
       domainsIntro:
-        'Chaque mission est étudiée selon la nature du site, des biens concernés et des besoins de protection communiqués par l’organisation.',
+        'TT SECURITY SARL intervient auprès d’organisations publiques et privées, ainsi que pour la protection des biens et des personnes.',
       domains: [
         {
           title: 'Organisations publiques',
@@ -127,22 +169,19 @@ const translations = {
         },
       ],
       whyEyebrow: 'Pourquoi TT SECURITY',
-      whyTitle: 'Une société fondée sur l’expérience et la rigueur.',
+      whyTitle: 'Une expérience de plus de 15 ans.',
       commitments: [
         {
-          title: 'Une expérience de plus de 15 ans',
-          description:
-            'Une expérience mise au service des organisations publiques et privées dans les domaines de la surveillance et de la protection.',
+          title: 'Surveillance et gardiennage',
+          description: 'Des prestations de surveillance des matériels et de gardiennage.',
         },
         {
-          title: 'Une organisation structurée',
-          description:
-            'Une gouvernance assurée par une direction générale, une direction financière et une coordination des activités.',
+          title: 'Sûreté des biens',
+          description: 'La sûreté des biens meubles et immeubles fait partie des prestations communiquées.',
         },
         {
-          title: 'Quatre domaines officiels',
-          description:
-            'Des prestations de surveillance, de gardiennage, de sûreté des biens et de garde rapprochée clairement identifiées.',
+          title: 'Protection rapprochée',
+          description: 'La garde rapprochée complète le catalogue de prestations.',
         },
       ],
     },
@@ -150,13 +189,10 @@ const translations = {
       eyebrow: 'Moyens opérationnels',
       title: 'Une organisation présentée avec ses moyens réels.',
       intro:
-        'Cette rubrique présente l’organisation humaine et les moyens documentés de TT SECURITY sans inventer d’effectifs, de matériels ou de capacités.',
-      premisesAlt: 'Locaux et véhicule de service TT SECURITY',
-      premisesCaption:
-        'Locaux et véhicule de service présentés comme moyens identifiés de l’entreprise.',
+        'Cette rubrique présente les éléments documentés de TT SECURITY SARL.',
       peopleTitle: 'Organisation humaine',
       peopleDescription:
-        'Une direction générale, une direction financière et une coordination des activités structurent les interventions et les relations contractuelles.',
+        'La direction générale, la direction financière et la coordination des activités sont assurées par les responsables présentés ci-dessous.',
       equipmentAlt: 'Détecteur de métaux et équipements de contrôle documentés',
       equipmentLabel: 'Équipement documenté',
       equipmentDescription:
@@ -164,36 +200,61 @@ const translations = {
     },
     leadership: {
       eyebrow: 'Gouvernance',
-      title: 'Une direction engagée au service de l’entreprise.',
-      intro:
-        'Une direction qui assure la conduite de l’entreprise, la gestion financière et la coordination de ses activités.',
+      title: 'La direction de TT SECURITY SARL.',
+      intro: 'Les responsables et fonctions communiqués par l’entreprise.',
       roles: [
         'Gérant statutaire et Directeur Général',
         'Directeur des Affaires Financières',
-        'Associé — Coordination des activités',
+        'Coordination des activités',
+      ],
+      summaries: [
+        'Il assure la gérance statutaire et la direction générale de l’entreprise.',
+        'Il exerce la fonction de Directeur des Affaires Financières.',
+        'Il contribue à la coordination des activités de TT SECURITY SARL.',
       ],
       portraitAlt: 'Portrait officiel de',
-      portraitPlaceholder: 'Portrait officiel à intégrer',
     },
     references: {
       eyebrow: 'Références',
-      title: 'Une expérience auprès d’organisations publiques et privées.',
-      intro:
-        'Au fil de son parcours, TT SECURITY SARL a développé son expérience auprès d’organisations publiques et privées, dans différents environnements professionnels.',
+      title: "Une expérience auprès d'organisations publiques et privées.",
+      intro: 'Les organisations ci-dessous figurent parmi les références communiquées par TT SECURITY SARL.',
       public: 'Secteur public',
-      publicNames: [
-        'MINISTÈRE DE L’AGRICULTURE, DE L’ÉLEVAGE ET DE LA PÊCHE (MAEP)',
-        'LOTERIE NATIONALE DU BÉNIN',
-        'PORT AUTONOME DE COTONOU',
+      publicItems: [
+        {
+          name: 'MAEP (Ministère de l’Agriculture, de l’Élevage et de la Pêche)',
+          description: 'Ministère béninois chargé de l’agriculture, de l’élevage et de la pêche.',
+          href: undefined,
+        },
+        {
+          name: 'Loterie Nationale du Bénin (LNB)',
+          description: 'Opérateur national de loterie du Bénin.',
+          href: 'https://loteriebenin.bj/',
+        },
+        {
+          name: 'Port Autonome de Cotonou (PAC)',
+          description: 'Autorité portuaire de Cotonou.',
+          href: 'https://portdecotonou.bj/',
+        },
       ],
-      publicSummary:
-        'Une expérience auprès d’acteurs institutionnels et d’organisations du secteur public.',
       private: 'Secteur privé',
-      privateNames: ['SOBEBRA', 'SOCIÉTÉ NYM', 'SOCIÉTÉ DIFEZI'],
-      privateSummary:
-        'Une expérience auprès d’entreprises et d’organisations du secteur privé.',
-      disclaimer:
-        'Ces organisations sont citées parmi les références communiquées par TT SECURITY SARL. Cette présentation n’implique aucune information relative à une relation contractuelle ou partenariale actuellement active.',
+      privateItems: [
+        {
+          name: 'SOBEBRA (Société Béninoise de Brasseries)',
+          description: 'Entreprise béninoise du secteur brassicole.',
+          href: 'https://www.sobebra.bj/',
+        },
+        {
+          name: 'Société NYM',
+          description: 'Société du secteur privé citée parmi les références communiquées.',
+          href: undefined,
+        },
+        {
+          name: 'Société DIFEZI',
+          description: 'Société du secteur privé citée parmi les références communiquées.',
+          href: undefined,
+        },
+      ],
+      officialSite: 'Site officiel',
     },
     quote: {
       eyebrow: 'Demande de devis',
@@ -302,55 +363,87 @@ const translations = {
       headlineEmphasis: 'what matters.',
       intro:
         'TT SECURITY SARL applies its experience to equipment monitoring, guarding, property security and close protection for people.',
-      photoAlt: 'Entrance to TT SECURITY premises with a service vehicle',
-      photoCaption: 'Professional presence',
       discoverLabel: 'Discover TT SECURITY',
     },
     company: {
       eyebrow: 'About TT SECURITY',
-      title: 'A security company built to last.',
+      title: 'Private security in Benin for over 15 years.',
       paragraph1:
-        'For more than 15 years, TT SECURITY SARL has operated in the private security sector in Benin. Its experience spans four areas: monitoring private and public equipment, guarding, securing movable and immovable property, and close protection.',
+        'TT SECURITY SARL has worked in private security in Benin for over 15 years. Its services include monitoring private and public equipment, guarding, securing movable and immovable property, and close protection.',
       paragraph2:
-        'Through these services, the company meets organisations’ needs to protect their facilities, equipment, property and people.',
+        'The company works with organisations seeking to protect their sites, equipment, property or people.',
       link: 'Explore our expertise',
       experience: 'The TT SECURITY experience',
       years: 'years of experience',
-      summary:
-        'Experience built in the monitoring and protection of people and property.',
+      summary: 'Monitoring and protection of people and property.',
     },
     services: {
       eyebrow: 'Our expertise',
-      title: 'Expertise focused on your security needs.',
-      intro: 'A clear overview of TT SECURITY SARL’s areas of service.',
-      items: [
+      title: 'Security services',
+      intro: 'Services communicated by TT SECURITY SARL, grouped by area of work.',
+      groups: [
         {
-          title: 'Monitoring private and public equipment',
-          description:
-            'Attentive monitoring of equipment and property entrusted to TT SECURITY, in both public and private environments.',
+          title: 'Monitoring and protection',
+          items: [
+            {
+              title: 'Monitoring private and public equipment',
+              description: 'Monitoring equipment and materials in public or private settings.',
+            },
+            { title: 'Guarding', description: 'Guarding sites and facilities.' },
+            {
+              title: 'Security of movable and immovable property',
+              description: 'Protection of movable and immovable property.',
+            },
+          ],
         },
         {
-          title: 'Guarding',
-          description:
-            'A security presence organised around sites and facilities entrusted to TT SECURITY, following the instructions and requirements of each environment.',
+          title: 'Personal protection',
+          items: [
+            { title: 'Close protection', description: 'Close protection for people.' },
+          ],
         },
         {
-          title: 'Security of movable and immovable property',
-          description:
-            'Protection of organisations’ movable and immovable property, taking into account the sites, assets and security considerations involved.',
+          title: 'Electronic security',
+          items: [
+            {
+              title: 'Video surveillance',
+              description: 'Video monitoring of sites and facilities.',
+            },
+            {
+              title: 'Access control',
+              description: 'Control of access to relevant sites and areas.',
+            },
+            {
+              title: 'Intrusion detection systems',
+              description: 'Systems for detecting intrusions.',
+            },
+            {
+              title: 'Anti-robbery systems',
+              description: 'Systems designed to prevent robbery.',
+            },
+          ],
         },
         {
-          title: 'Close protection',
-          description:
-            'Close-protection support intended to safeguard the integrity and security of the people concerned.',
+          title: 'Additional services',
+          items: [
+            {
+              title: 'Fire protection',
+              description: 'Services for protection against fire.',
+            },
+            { title: 'Geolocation', description: 'Geolocation services.' },
+            {
+              title: 'Ceremonial protocol',
+              description: 'Protocol support for ceremonies.',
+            },
+          ],
         },
       ],
     },
     institutional: {
       domainsEyebrow: 'Areas of service',
-      domainsTitle: 'A response tailored to the environments to be secured.',
+      domainsTitle: 'A range of operating environments.',
       domainsIntro:
-        'Each assignment is considered in light of the site, the property concerned and the organisation’s stated protection needs.',
+        'TT SECURITY SARL works with public and private organisations and provides for the protection of property and people.',
       domains: [
         {
           title: 'Public organisations',
@@ -374,22 +467,19 @@ const translations = {
         },
       ],
       whyEyebrow: 'Why TT SECURITY',
-      whyTitle: 'A company grounded in experience and rigour.',
+      whyTitle: 'More than 15 years of experience.',
       commitments: [
         {
-          title: 'More than 15 years of experience',
-          description:
-            'Experience serving public and private organisations in monitoring and protection.',
+          title: 'Monitoring and guarding',
+          description: 'Services include equipment monitoring and guarding.',
         },
         {
-          title: 'A structured organisation',
-          description:
-            'Governance through general management, financial management and activity coordination.',
+          title: 'Property security',
+          description: 'Security of movable and immovable property is among the services offered.',
         },
         {
-          title: 'Four defined areas of service',
-          description:
-            'Clearly identified services in monitoring, guarding, property security and close protection.',
+          title: 'Close protection',
+          description: 'Close protection is part of the service catalogue.',
         },
       ],
     },
@@ -397,12 +487,10 @@ const translations = {
       eyebrow: 'Operational resources',
       title: 'An overview based on documented resources.',
       intro:
-        'This section describes TT SECURITY’s human organisation and documented resources without inventing staffing, equipment or capabilities.',
-      premisesAlt: 'TT SECURITY premises and service vehicle',
-      premisesCaption: 'Premises and service vehicle identified as company resources.',
+        'This section presents documented information about TT SECURITY SARL.',
       peopleTitle: 'People and organisation',
       peopleDescription:
-        'General management, financial management and activity coordination structure operations and contractual relationships.',
+        'The company lists a general manager, a director of financial affairs and activity coordination among its responsibilities.',
       equipmentAlt: 'Documented metal detector and screening equipment',
       equipmentLabel: 'Documented equipment',
       equipmentDescription:
@@ -410,34 +498,61 @@ const translations = {
     },
     leadership: {
       eyebrow: 'Governance',
-      title: 'Leadership committed to serving the company.',
-      intro:
-        'Leadership responsible for running the company, managing finances and coordinating its activities.',
+      title: 'TT SECURITY SARL leadership.',
+      intro: 'The people and functions named by the company.',
       roles: [
         'Statutory Manager and Chief Executive Officer',
         'Director of Financial Affairs',
-        'Partner — Activity Coordination',
+        'Activity coordination',
+      ],
+      summaries: [
+        'He serves as statutory manager and leads the company.',
+        'He is responsible for financial affairs.',
+        'He contributes to coordinating TT SECURITY SARL’s activities.',
       ],
       portraitAlt: 'Official portrait of',
-      portraitPlaceholder: 'Official portrait to be added',
     },
     references: {
       eyebrow: 'References',
       title: 'Experience with public and private organisations.',
-      intro:
-        'Over the course of its work, TT SECURITY SARL has gained experience with public and private organisations across different professional environments.',
+      intro: 'The organisations below are listed among the references provided by TT SECURITY SARL.',
       public: 'Public sector',
-      publicNames: [
-        'MINISTÈRE DE L’AGRICULTURE, DE L’ÉLEVAGE ET DE LA PÊCHE (MAEP)',
-        'LOTERIE NATIONALE DU BÉNIN',
-        'PORT AUTONOME DE COTONOU',
+      publicItems: [
+        {
+          name: 'MAEP (Ministère de l’Agriculture, de l’Élevage et de la Pêche)',
+          description: 'Benin’s ministry responsible for agriculture, livestock and fisheries.',
+          href: undefined,
+        },
+        {
+          name: 'Loterie Nationale du Bénin (LNB)',
+          description: 'Benin’s national lottery operator.',
+          href: 'https://loteriebenin.bj/',
+        },
+        {
+          name: 'Port Autonome de Cotonou (PAC)',
+          description: 'The port authority of Cotonou.',
+          href: 'https://portdecotonou.bj/',
+        },
       ],
-      publicSummary: 'Experience with public-sector organisations and institutions.',
       private: 'Private sector',
-      privateNames: ['SOBEBRA', 'SOCIÉTÉ NYM', 'SOCIÉTÉ DIFEZI'],
-      privateSummary: 'Experience with private-sector companies and organisations.',
-      disclaimer:
-        'These organisations are listed among the references provided by TT SECURITY SARL. This presentation does not imply that any contractual or partnership relationship is currently active.',
+      privateItems: [
+        {
+          name: 'SOBEBRA (Société Béninoise de Brasseries)',
+          description: 'A brewing company in Benin.',
+          href: 'https://www.sobebra.bj/',
+        },
+        {
+          name: 'Société NYM',
+          description: 'A private-sector company listed among the references provided.',
+          href: undefined,
+        },
+        {
+          name: 'Société DIFEZI',
+          description: 'A private-sector company listed among the references provided.',
+          href: undefined,
+        },
+      ],
+      officialSite: 'Official website',
     },
     quote: {
       eyebrow: 'Request a quote',
@@ -546,55 +661,87 @@ const translations = {
       headlineEmphasis: 'was wirklich zählt.',
       intro:
         'TT SECURITY SARL setzt seine Erfahrung für die Überwachung von Ausrüstung, Bewachung, Objektschutz und den Schutz von Personen ein.',
-      photoAlt: 'Eingang des TT-SECURITY-Geländes mit Dienstfahrzeug',
-      photoCaption: 'Professionelle Präsenz',
       discoverLabel: 'TT SECURITY entdecken',
     },
     company: {
       eyebrow: 'Über TT SECURITY',
-      title: 'Ein Sicherheitsunternehmen mit langfristiger Perspektive.',
+      title: 'Private Sicherheit in Benin seit über 15 Jahren.',
       paragraph1:
-        'Seit mehr als 15 Jahren ist TT SECURITY SARL im Bereich private Sicherheit in Benin tätig. Die Erfahrung umfasst vier Einsatzbereiche: Überwachung privater und öffentlicher Ausrüstung, Bewachung, Schutz beweglicher und unbeweglicher Güter sowie Personenschutz.',
+        'TT SECURITY SARL ist seit über 15 Jahren im Bereich private Sicherheit in Benin tätig. Die Leistungen umfassen die Überwachung privater und öffentlicher Ausrüstung, Bewachung, den Schutz beweglicher und unbeweglicher Güter sowie Personenschutz.',
       paragraph2:
-        'Mit diesen Leistungen unterstützt das Unternehmen Organisationen beim Schutz ihrer Anlagen, Ausrüstung, Güter und Personen.',
+        'Das Unternehmen unterstützt Organisationen, die ihre Standorte, Ausrüstung, Güter oder Personen schützen möchten.',
       link: 'Unsere Leistungen entdecken',
       experience: 'Die Erfahrung von TT SECURITY',
       years: 'Jahre Erfahrung',
-      summary:
-        'Erfahrung in der Überwachung und im Schutz von Personen und Gütern.',
+      summary: 'Überwachung und Schutz von Personen und Gütern.',
     },
     services: {
       eyebrow: 'Unsere Leistungen',
-      title: 'Leistungen, die auf Ihre Sicherheitsanforderungen ausgerichtet sind.',
-      intro: 'Ein klarer Überblick über die Einsatzbereiche von TT SECURITY SARL.',
-      items: [
+      title: 'Sicherheitsdienstleistungen',
+      intro: 'Die von TT SECURITY SARL mitgeteilten Leistungen, gegliedert nach Einsatzbereich.',
+      groups: [
         {
-          title: 'Überwachung privater und öffentlicher Ausrüstung',
-          description:
-            'Sorgfältige Überwachung von Ausrüstung und Gütern, die TT SECURITY anvertraut wurden – in öffentlichen wie privaten Umgebungen.',
-        },
-        {
-          title: 'Bewachung',
-          description:
-            'Eine auf Standorte und Anlagen abgestimmte Sicherheitspräsenz, die Vorgaben und Anforderungen der jeweiligen Umgebung berücksichtigt.',
-        },
-        {
-          title: 'Schutz beweglicher und unbeweglicher Güter',
-          description:
-            'Schutz des beweglichen und unbeweglichen Eigentums von Organisationen unter Berücksichtigung der Standorte, Güter und Sicherheitsanforderungen.',
+          title: 'Überwachung und Schutz',
+          items: [
+            {
+              title: 'Überwachung privater und öffentlicher Ausrüstung',
+              description: 'Überwachung von Ausrüstung in öffentlichen oder privaten Umgebungen.',
+            },
+            { title: 'Bewachung', description: 'Bewachung von Standorten und Anlagen.' },
+            {
+              title: 'Schutz beweglicher und unbeweglicher Güter',
+              description: 'Schutz beweglicher und unbeweglicher Güter.',
+            },
+          ],
         },
         {
           title: 'Personenschutz',
-          description:
-            'Begleitender Personenschutz zum Schutz der Unversehrtheit und Sicherheit der betreffenden Personen.',
+          items: [
+            { title: 'Personenschutz', description: 'Nahschutz für Personen.' },
+          ],
+        },
+        {
+          title: 'Elektronische Sicherheit',
+          items: [
+            {
+              title: 'Videoüberwachung',
+              description: 'Videoüberwachung von Standorten und Anlagen.',
+            },
+            {
+              title: 'Zutrittskontrolle',
+              description: 'Kontrolle des Zugangs zu Standorten und Bereichen.',
+            },
+            {
+              title: 'Einbruchmeldesysteme',
+              description: 'Systeme zur Erkennung von Einbrüchen.',
+            },
+            {
+              title: 'Anti-Überfallsysteme',
+              description: 'Systeme zur Vorbeugung von Überfällen.',
+            },
+          ],
+        },
+        {
+          title: 'Ergänzende Leistungen',
+          items: [
+            {
+              title: 'Brandschutz',
+              description: 'Leistungen zum Schutz vor Bränden.',
+            },
+            { title: 'Geolokalisierung', description: 'Geolokalisierungsdienste.' },
+            {
+              title: 'Zeremonielles Protokoll',
+              description: 'Unterstützung bei Protokoll und Ablauf von Zeremonien.',
+            },
+          ],
         },
       ],
     },
     institutional: {
       domainsEyebrow: 'Einsatzbereiche',
-      domainsTitle: 'Passende Lösungen für unterschiedliche Sicherheitsumgebungen.',
+      domainsTitle: 'Einsätze in unterschiedlichen Umgebungen.',
       domainsIntro:
-        'Jeder Einsatz wird anhand des Standorts, der betroffenen Güter und des von der Organisation mitgeteilten Schutzbedarfs betrachtet.',
+        'TT SECURITY SARL arbeitet mit öffentlichen und privaten Organisationen und bietet Schutz für Güter und Personen.',
       domains: [
         {
           title: 'Öffentliche Organisationen',
@@ -618,22 +765,19 @@ const translations = {
         },
       ],
       whyEyebrow: 'Warum TT SECURITY',
-      whyTitle: 'Ein Unternehmen, das auf Erfahrung und Sorgfalt setzt.',
+      whyTitle: 'Mehr als 15 Jahre Erfahrung.',
       commitments: [
         {
-          title: 'Mehr als 15 Jahre Erfahrung',
-          description:
-            'Erfahrung in der Überwachung und im Schutz für öffentliche und private Organisationen.',
+          title: 'Überwachung und Bewachung',
+          description: 'Zu den Leistungen gehören die Überwachung von Ausrüstung und Bewachung.',
         },
         {
-          title: 'Klare Organisationsstruktur',
-          description:
-            'Unternehmensführung durch Geschäftsleitung, Finanzleitung und Einsatzkoordination.',
+          title: 'Schutz von Gütern',
+          description: 'Der Schutz beweglicher und unbeweglicher Güter gehört zum Leistungsangebot.',
         },
         {
-          title: 'Vier klar definierte Einsatzbereiche',
-          description:
-            'Klar benannte Leistungen in Überwachung, Bewachung, Objektschutz und Personenschutz.',
+          title: 'Personenschutz',
+          description: 'Personenschutz ist Teil des Leistungskatalogs.',
         },
       ],
     },
@@ -641,12 +785,10 @@ const translations = {
       eyebrow: 'Operative Mittel',
       title: 'Ein Überblick über die nachgewiesenen Ressourcen.',
       intro:
-        'Dieser Bereich beschreibt die Personalorganisation und dokumentierten Ressourcen von TT SECURITY, ohne Angaben zu Personalbestand, Ausrüstung oder Fähigkeiten zu erfinden.',
-      premisesAlt: 'TT-SECURITY-Gelände und Dienstfahrzeug',
-      premisesCaption: 'Gelände und Dienstfahrzeug als bekannte Unternehmensressourcen.',
+        'Dieser Bereich stellt dokumentierte Informationen über TT SECURITY SARL vor.',
       peopleTitle: 'Personalorganisation',
       peopleDescription:
-        'Geschäftsleitung, Finanzleitung und Einsatzkoordination strukturieren Einsätze und vertragliche Beziehungen.',
+        'Die Unternehmensleitung, die Finanzleitung und die Koordination der Aktivitäten werden von den unten vorgestellten Verantwortlichen wahrgenommen.',
       equipmentAlt: 'Dokumentierter Metalldetektor und Kontrollausrüstung',
       equipmentLabel: 'Dokumentierte Ausrüstung',
       equipmentDescription:
@@ -654,34 +796,61 @@ const translations = {
     },
     leadership: {
       eyebrow: 'Unternehmensführung',
-      title: 'Eine engagierte Unternehmensleitung.',
-      intro:
-        'Die Leitung verantwortet die Unternehmensführung, das Finanzmanagement und die Koordination der Aktivitäten.',
+      title: 'Geschäftsleitung von TT SECURITY SARL.',
+      intro: 'Die vom Unternehmen genannten Verantwortlichen und Funktionen.',
       roles: [
         'Satzungsmäßiger Geschäftsführer und Generaldirektor',
         'Finanzdirektor',
-        'Gesellschafter — Einsatzkoordination',
+        'Koordination der Aktivitäten',
+      ],
+      summaries: [
+        'Er ist satzungsmäßiger Geschäftsführer und leitet das Unternehmen.',
+        'Er ist für die Finanzangelegenheiten zuständig.',
+        'Er wirkt an der Koordination der Aktivitäten von TT SECURITY SARL mit.',
       ],
       portraitAlt: 'Offizielles Porträt von',
-      portraitPlaceholder: 'Offizielles Porträt folgt',
     },
     references: {
       eyebrow: 'Referenzen',
       title: 'Erfahrung mit öffentlichen und privaten Organisationen.',
-      intro:
-        'Im Laufe seiner Tätigkeit hat TT SECURITY SARL Erfahrungen mit öffentlichen und privaten Organisationen in unterschiedlichen beruflichen Umfeldern gesammelt.',
+      intro: 'Die folgenden Organisationen werden von TT SECURITY SARL als Referenzen genannt.',
       public: 'Öffentlicher Sektor',
-      publicNames: [
-        'MINISTÈRE DE L’AGRICULTURE, DE L’ÉLEVAGE ET DE LA PÊCHE (MAEP)',
-        'LOTERIE NATIONALE DU BÉNIN',
-        'PORT AUTONOME DE COTONOU',
+      publicItems: [
+        {
+          name: 'MAEP (Ministère de l’Agriculture, de l’Élevage et de la Pêche)',
+          description: 'Ministerium in Benin für Landwirtschaft, Viehzucht und Fischerei.',
+          href: undefined,
+        },
+        {
+          name: 'Loterie Nationale du Bénin (LNB)',
+          description: 'Nationale Lotteriegesellschaft von Benin.',
+          href: 'https://loteriebenin.bj/',
+        },
+        {
+          name: 'Port Autonome de Cotonou (PAC)',
+          description: 'Hafenbehörde von Cotonou.',
+          href: 'https://portdecotonou.bj/',
+        },
       ],
-      publicSummary: 'Erfahrung mit Institutionen und Organisationen des öffentlichen Sektors.',
       private: 'Privater Sektor',
-      privateNames: ['SOBEBRA', 'SOCIÉTÉ NYM', 'SOCIÉTÉ DIFEZI'],
-      privateSummary: 'Erfahrung mit Unternehmen und Organisationen des privaten Sektors.',
-      disclaimer:
-        'Diese Organisationen werden als von TT SECURITY SARL mitgeteilte Referenzen aufgeführt. Daraus geht nicht hervor, dass derzeit ein Vertrags- oder Partnerschaftsverhältnis besteht.',
+      privateItems: [
+        {
+          name: 'SOBEBRA (Société Béninoise de Brasseries)',
+          description: 'Brauereiunternehmen in Benin.',
+          href: 'https://www.sobebra.bj/',
+        },
+        {
+          name: 'Société NYM',
+          description: 'Privates Unternehmen, das als Referenz genannt wird.',
+          href: undefined,
+        },
+        {
+          name: 'Société DIFEZI',
+          description: 'Privates Unternehmen, das als Referenz genannt wird.',
+          href: undefined,
+        },
+      ],
+      officialSite: 'Offizielle Website',
     },
     quote: {
       eyebrow: 'Angebotsanfrage',

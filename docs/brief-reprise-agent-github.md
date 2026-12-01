@@ -116,20 +116,31 @@ Le client demande de reprendre **intégralement et fidèlement le texte « À pr
 
 Les deux numéros doivent être visibles et correctement libellés dans la page Contact, l'en-tête ou menu mobile si pertinent, le pied de page et les appels à l'action. Ne pas afficher un seul numéro en oubliant l'autre. Vérifier les liens cliquables tel: avec l'indicatif international +229 et vérifier que le lien WhatsApp ouvre bien une conversation vers le premier numéro. Ne pas inventer d'adresse e-mail.
 
-## 7. Services confirmés
+## 7. Prestations communiquées et autorisées par le brief de reprise du 1er décembre 2026
+
+Le brief de reprise autorise explicitement la présentation des prestations suivantes, en plus
+des quatre activités déjà répertoriées :
 
 - Surveillance des matériels privés et publics
 - Gardiennage
 - Sûreté des biens meubles et immeubles
 - Garde rapprochée
+- Vidéosurveillance
+- Contrôle d'accès
+- Systèmes anti-intrusion
+- Systèmes anti-braquage
+- Protection incendie
+- Géolocalisation
+- Protocole cérémonial
 
-Ne pas ajouter vidéosurveillance, contrôle d'accès, sécurité incendie, anti-intrusion, géolocalisation ou autres prestations sans confirmation explicite.
+Présenter ces prestations comme des services communiqués, sans les qualifier de certifications,
+de garanties ou de capacités techniques certifiées. Ne pas en déduire d'autres prestations.
 
 ## 8. Contenus et précautions de publication
 
 - Ne jamais inventer l'année de création, les effectifs, les chiffres, les certifications, les agréments, les contrats, les résultats ou les zones couvertes.
-- Les références clients communiquées dans le document institutionnel ne doivent être publiées qu'après validation de la direction et autorisation de citation. Ne pas afficher leurs logos sans autorisation écrite.
-- Ne pas présenter une ancienne référence comme un client actuel.
+- Reprendre exactement les six références explicitement demandées dans le brief du 1er décembre 2026. Ne pas ajouter de relation contractuelle, de mission ou de partenariat non confirmée. Ne pas afficher de logo tiers.
+- Ne pas présenter une référence comme une relation actuelle si cela n'a pas été confirmé.
 - Ne pas publier les éléments relatifs à une activité de renseignement ou à une collaboration avec des services de sécurité.
 - Les biographies, titres et distinctions personnelles restent soumis à validation.
 - L'adresse, les horaires et les zones d'intervention ne sont pas à inventer.

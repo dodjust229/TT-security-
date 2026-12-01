@@ -65,7 +65,7 @@ export const direction = [
   {
     numero: '03',
     nom: 'BOYA Yonnantché',
-    fonction: 'Associé — Coordination des activités',
+    fonction: 'Coordination des activités',
     photo: undefined,
     photoPosition: undefined,
   },

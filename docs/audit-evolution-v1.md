@@ -3,7 +3,7 @@
 ## Audit initial
 
 - Stack existante conservée : React 18, TypeScript, Vite et Tailwind CSS.
-- Branche de travail : `feature/tt-security-site-evolution`.
+- Branche de travail : branche dédiée à la présente évolution.
 - Aucun fichier graphique, couleur, dimension ou animation existante n'a été réinitialisé.
 - `main` reste non modifié par cette évolution et aucun déploiement Render n'est déclenché.
 - Aucun backend, formulaire de collecte ou stockage de données personnelles n'est ajouté.
@@ -13,8 +13,8 @@
 ## Améliorations réalisées
 
 - Ajout d'une présentation des domaines d'intervention.
-- Ajout d'une section « Pourquoi TT SECURITY » fondée sur l'expérience, l'organisation et les
-  quatre prestations confirmées.
+- Ajout d'une section « Pourquoi TT SECURITY » fondée sur les prestations communiquées par
+  l'entreprise.
 - Harmonisation de la navigation entre l'en-tête, le pied de page et les sections.
 - Conservation des six références professionnelles et de leurs mises en forme institutionnelles.
 - Renforcement de l'avertissement de confidentialité du parcours WhatsApp.
@@ -23,11 +23,11 @@
 ## Visuels et médias
 
 La photographie réelle de l’entrée des locaux et du véhicule de service fourni dans cette
-conversation est intégrée à l’accueil et à la rubrique « Moyens opérationnels ». Elle n’est pas
-présentée comme une preuve d’une prestation ou d’un contrat.
+conversation est utilisée comme fond du hero. Elle n’est pas présentée comme une preuve d’une
+prestation ou d’un contrat et n’est pas répétée dans une autre section.
 
 Les portraits réels de SODJINOU Fulbert et de TOVIHOUDJI Iréné sont intégrés dans les fiches
-correspondantes. Le portrait de BOYA Yonnantché reste représenté par un emplacement à fournir.
+correspondantes. Le portrait de BOYA Yonnantché n’est pas disponible et aucun portrait fictif n’est utilisé.
 Le détecteur de métaux communiqué est intégré dans « Moyens opérationnels ». La photographie du
 cercueil n'est pas utilisée.
 
@@ -40,7 +40,7 @@ cercueil n'est pas utilisée.
 
 ## Informations toujours à confirmer
 
-- Autorisation de publication détaillée des références.
+- Sources officielles ou annuaires fiables pour les liens MAEP, Société NYM et Société DIFEZI.
 - Biographies, titres sportifs et portraits des responsables.
 - Photographies approuvées des dirigeants, du véhicule, des locaux et des équipements.
 - Adresse professionnelle, horaires et zones d'intervention si leur publication est souhaitée.
