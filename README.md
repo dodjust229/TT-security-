@@ -27,6 +27,15 @@ Site vitrine React + Vite + TypeScript + Tailwind CSS. Les parcours de devis et 
 utilisent WhatsApp : aucune donnée n'est enregistrée dans une base, aucun succès n'est simulé,
 et l'utilisateur confirme lui-même l'envoi dans WhatsApp.
 
+## Langues, apparence et accessibilité
+
+L’interface est disponible en français, anglais et allemand. Le choix de langue et le thème clair
+ou sombre sont mémorisés dans le navigateur ; sans préférence de thème enregistrée, le site suit le
+réglage du système. Les textes des parcours de devis et de candidature sont préparés dans la langue
+active. Le site applique des mesures d’accessibilité telles que la navigation au clavier, le lien
+d’évitement, les libellés accessibles et la prise en compte de `prefers-reduced-motion`. Ces mesures
+ne constituent pas une certification WCAG ni une garantie de conformité réglementaire.
+
 ## Développement local
 
 ```

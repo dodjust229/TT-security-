@@ -2,12 +2,95 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: light;
+  --paper-50: 248 250 254;
+  --paper-100: 239 244 251;
+  --paper-200: 225 233 244;
+  --paper-300: 203 214 230;
+  --ink-950: 17 28 54;
+  --ink-900: 26 41 72;
+  --ink-700: 60 79 112;
+  --ink-600: 82 101 130;
+  --ink-500: 93 110 135;
+  --ink-300: 93 110 135;
+  --ink-100: 221 229 240;
+  --electric-300: 168 187 255;
+  --electric-400: 119 150 255;
+  --electric-500: 59 103 245;
+  --electric-600: 42 80 216;
+  --electric-700: 33 62 168;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper-50: 11 18 32;
+  --paper-100: 17 28 44;
+  --paper-200: 41 55 80;
+  --paper-300: 61 77 103;
+  --ink-950: 241 245 252;
+  --ink-900: 220 229 244;
+  --ink-700: 188 201 221;
+  --ink-600: 165 180 203;
+  --ink-500: 142 159 186;
+  --ink-300: 120 137 165;
+  --ink-100: 220 229 244;
+  --electric-300: 194 208 255;
+  --electric-400: 182 199 255;
+  --electric-500: 159 181 255;
+  --electric-600: 42 80 216;
+  --electric-700: 33 62 168;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
   @apply bg-paper-50 font-body text-ink-900 antialiased;
+}
+
+:root[data-theme='dark'] .bg-white,
+:root[data-theme='dark'] [class~='bg-white/98'] {
+  background-color: #111c2c;
+}
+
+:root[data-theme='dark'] .bg-ink-950 {
+  background-color: #070d18;
+}
+
+:root[data-theme='dark'] [class~='bg-ink-950/75'] {
+  background-color: rgb(7 13 24 / 0.75);
+}
+
+:root[data-theme='dark'] .bg-cyan-300.text-ink-950 {
+  color: #111c36;
+}
+
+:root[data-theme='dark'] input.bg-white,
+:root[data-theme='dark'] select.bg-white,
+:root[data-theme='dark'] textarea.bg-white {
+  background-color: #fff;
+  color: #111c36;
+}
+
+:root[data-theme='dark'] .text-electric-600,
+:root[data-theme='dark'] .text-electric-700 {
+  color: #b6c7ff;
+}
+
+:root[data-theme='dark'] .ring-offset-paper-50 {
+  --tw-ring-offset-color: #0b1220;
+}
+
+:root[data-theme='dark'] .from-ink-950\/70 {
+  --tw-gradient-from: rgb(7 13 24 / 0.7) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(7 13 24 / 0) var(--tw-gradient-to-position);
+}
+
+:root[data-theme='dark'] .hover\:bg-white:hover {
+  background-color: #f8fafe;
+  color: #111c36;
 }
 
 section[id] {
