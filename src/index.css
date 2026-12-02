@@ -4,6 +4,10 @@
 
 :root {
   color-scheme: light;
+  --security-grid-dot: rgba(54, 105, 164, 0.12);
+  --security-ring: rgba(46, 111, 184, 0.11);
+  --security-ring-soft: rgba(46, 111, 184, 0.055);
+  --security-scan: rgba(62, 134, 205, 0.075);
   --paper-50: 248 250 254;
   --paper-100: 239 244 251;
   --paper-200: 225 233 244;
@@ -24,6 +28,10 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
+  --security-grid-dot: rgba(146, 190, 239, 0.13);
+  --security-ring: rgba(121, 178, 239, 0.14);
+  --security-ring-soft: rgba(121, 178, 239, 0.07);
+  --security-scan: rgba(103, 174, 245, 0.085);
   --paper-50: 11 18 32;
   --paper-100: 17 28 44;
   --paper-200: 41 55 80;
@@ -50,9 +58,21 @@ body {
   @apply bg-paper-50 font-body text-ink-900 antialiased;
 }
 
-:root[data-theme='dark'] .bg-white,
+:root[data-theme='dark'] .bg-white {
+  background-color: #17263b;
+}
+
 :root[data-theme='dark'] [class~='bg-white/98'] {
-  background-color: #111c2c;
+  background-color: rgb(17 28 44 / 0.98);
+}
+
+/* Les sections alternent deux surfaces sombres au lieu de conserver des panneaux blancs. */
+:root[data-theme='dark'] main section.bg-white {
+  background-color: #0d1727;
+}
+
+:root[data-theme='dark'] main section.bg-paper-100 {
+  background-color: #111e32;
 }
 
 :root[data-theme='dark'] .bg-ink-950 {
@@ -70,8 +90,14 @@ body {
 :root[data-theme='dark'] input.bg-white,
 :root[data-theme='dark'] select.bg-white,
 :root[data-theme='dark'] textarea.bg-white {
-  background-color: #fff;
-  color: #111c36;
+  border-color: #40516b;
+  background-color: #0b1525;
+  color: #f0f5ff;
+}
+
+:root[data-theme='dark'] input.bg-white::placeholder,
+:root[data-theme='dark'] textarea.bg-white::placeholder {
+  color: #93a5bf;
 }
 
 :root[data-theme='dark'] .text-electric-600,
@@ -93,8 +119,83 @@ body {
   color: #111c36;
 }
 
-section[id] {
+main section[id] {
+  position: relative;
+  isolation: isolate;
   scroll-margin-top: 5.5rem;
+}
+
+/*
+ * Filigrane de sûreté commun : trame de repères, cercles de contrôle
+ * et passage lumineux lent. Le décor reste sous le contenu.
+ */
+main section[id]:not(#accueil)::before,
+footer::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  content: '';
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--security-grid-dot) 1px, transparent 1.5px),
+    radial-gradient(
+      circle at center,
+      transparent 0 5.9rem,
+      var(--security-ring) 5.96rem 6.03rem,
+      transparent 6.1rem 9.2rem,
+      var(--security-ring-soft) 9.26rem 9.33rem,
+      transparent 9.4rem
+    );
+  background-size: 34px 34px, 28rem 28rem;
+  background-position: 0 0, calc(100% + 5rem) 2.5rem;
+  background-repeat: repeat, no-repeat;
+  opacity: 0.52;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
+}
+
+main section[id]:not(#accueil)::after,
+footer::after {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 19%;
+  pointer-events: none;
+  content: '';
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--security-scan) 48%,
+    transparent 100%
+  );
+  transform: translate3d(-145%, 0, 0);
+  animation: security-section-scan 34s ease-in-out infinite;
+}
+
+@keyframes security-section-scan {
+  0%,
+  10% {
+    transform: translate3d(-145%, 0, 0);
+  }
+  88%,
+  100% {
+    transform: translate3d(640%, 0, 0);
+  }
+}
+
+footer {
+  position: relative;
+  isolation: isolate;
+}
+
+main section[id],
+footer,
+header {
+  transition:
+    background-color 0.38s ease,
+    border-color 0.38s ease,
+    color 0.38s ease;
 }
 
 ::selection {
@@ -136,6 +237,29 @@ section[id] {
 }
 
 /* Décor de sûreté : radar lent, repères discrets et balayage non intrusif. */
+.hero-background-image {
+  transition: filter 0.55s ease;
+}
+
+:root[data-theme='dark'] .hero-background-image {
+  filter: brightness(0.48) saturate(0.76) contrast(1.08);
+}
+
+:root[data-theme='dark'] .hero-contrast-overlay {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(3, 10, 23, 0.97) 0%,
+      rgba(3, 10, 23, 0.89) 46%,
+      rgba(3, 10, 23, 0.74) 100%
+    ),
+    linear-gradient(0deg, rgba(3, 10, 23, 0.48), transparent 58%);
+}
+
+:root[data-theme='dark'] .security-visual {
+  opacity: 0.3;
+}
+
 .security-visual {
   position: absolute;
   z-index: 0;
@@ -320,6 +444,12 @@ section[id] {
   .reveal {
     opacity: 1;
     transform: none;
+  }
+
+  main section[id]::after,
+  footer::after {
+    animation: none !important;
+    opacity: 0.22;
   }
 
   .security-visual,
