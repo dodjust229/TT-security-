@@ -26,7 +26,7 @@ export function Services() {
             const Icon = icones[groupIndex];
             return (
               <Reveal key={group.title} delay={groupIndex * 80}>
-                <article className="group flex h-full flex-col rounded-2xl border border-paper-200 bg-white p-6 shadow-sm shadow-ink-950/[0.03] transition duration-300 hover:-translate-y-1 hover:border-electric-300 hover:shadow-xl hover:shadow-electric-600/10 sm:p-8">
+                <article className="security-card group flex h-full flex-col rounded-2xl border border-paper-200 bg-white p-6 shadow-sm shadow-ink-950/[0.03] transition duration-300 hover:-translate-y-1 hover:border-electric-300 hover:shadow-xl hover:shadow-electric-600/10 sm:p-8">
                   <div className="flex items-center gap-4">
                     <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-electric-500/10 text-electric-700 transition-colors group-hover:bg-electric-600 group-hover:text-white">
                       <Icon className="h-5 w-5" aria-hidden="true" />
