@@ -137,7 +137,7 @@ export function Header() {
         </div>
         <nav
           id="navigation-mobile"
-          className="border-t border-paper-200 bg-white/98 px-5 pb-6 pt-2 backdrop-blur 2xl:hidden"
+          className="max-h-[calc(100svh-4.5rem)] overflow-y-auto overscroll-contain border-t border-paper-200 bg-white/98 px-5 pb-6 pt-2 backdrop-blur 2xl:hidden"
           aria-label={copy.preferences.mobileNav}
           hidden={!ouvert}
         >
