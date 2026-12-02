@@ -999,6 +999,8 @@ export function SitePreferencesProvider({ children }: { children: ReactNode }) {
     document.querySelector('meta[name="description"]')?.setAttribute('content', copy.meta.description);
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', copy.meta.title);
     document.querySelector('meta[property="og:description"]')?.setAttribute('content', copy.meta.description);
+    document.querySelector('meta[name="twitter:title"]')?.setAttribute('content', copy.meta.title);
+    document.querySelector('meta[name="twitter:description"]')?.setAttribute('content', copy.meta.description);
     document.querySelector('meta[property="og:locale"]')?.setAttribute('content', copy.meta.locale);
     try {
       window.localStorage.setItem('tt-security-language', language);
