@@ -23,7 +23,7 @@ export function Direction() {
         <div className="mt-12 grid gap-4 md:grid-cols-3">
           {direction.map((responsable, index) => (
             <Reveal key={responsable.numero} delay={index * 80}>
-              <article className="h-full rounded-2xl border border-paper-200 bg-paper-50 p-6 sm:p-7">
+              <article className="security-card h-full rounded-2xl border border-paper-200 bg-paper-50 p-6 sm:p-7">
                 <p className="font-display text-sm font-extrabold tracking-[0.18em] text-electric-600">
                   {responsable.numero}
                 </p>

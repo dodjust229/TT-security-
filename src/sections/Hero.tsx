@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, ShieldCheck } from 'lucide-react';
 import { Reveal } from '@/components/Reveal';
 import { useSitePreferences } from '@/context/SitePreferences';
 
@@ -28,7 +28,19 @@ export function Hero() {
         className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink-950/95 via-ink-950/80 to-ink-950/55"
       />
 
-      <div className="relative mx-auto flex min-h-[calc(100svh-5rem)] w-full max-w-7xl items-center px-5 py-20 lg:px-8 lg:py-24">
+      <div className="security-visual" aria-hidden="true">
+        <div className="security-visual__grid" />
+        <div className="security-visual__radar">
+          <span className="security-visual__point security-visual__point--one" />
+          <span className="security-visual__point security-visual__point--two" />
+          <span className="security-visual__point security-visual__point--three" />
+        </div>
+        <div className="security-visual__shield">
+          <ShieldCheck className="h-10 w-10" strokeWidth={1.25} />
+        </div>
+      </div>
+
+      <div className="relative z-10 mx-auto flex min-h-[calc(100svh-5rem)] w-full max-w-7xl items-center px-5 py-20 lg:px-8 lg:py-24">
         <div className="min-w-0 max-w-3xl">
           <p
             className="animate-hero flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-cyan-200 sm:text-sm"
@@ -79,7 +91,7 @@ export function Hero() {
 
       <a
         href="#entreprise"
-        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-white/75 transition-colors hover:text-white lg:flex"
+        className="absolute bottom-6 left-1/2 z-10 hidden -translate-x-1/2 items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-white/75 transition-colors hover:text-white lg:flex"
         aria-label={copy.hero.discoverLabel}
       >
         <span>{copy.common.discover}</span>

@@ -113,9 +113,194 @@ section[id] {
     transform 0.48s cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 
-.reveal.is-visible {
+.reveal.is-visible,
+.reveal:focus-within {
   opacity: 1;
   transform: none;
+}
+
+.animate-hero {
+  opacity: 0;
+  animation: hero-in 0.62s cubic-bezier(0.2, 0.75, 0.25, 1) forwards;
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Décor de sûreté : radar lent, repères discrets et balayage non intrusif. */
+.security-visual {
+  position: absolute;
+  z-index: 0;
+  top: 51%;
+  right: clamp(1.25rem, 5vw, 5rem);
+  width: clamp(15rem, 33vw, 29rem);
+  aspect-ratio: 1;
+  pointer-events: none;
+  opacity: 0.38;
+  transform: translate3d(0, -50%, 0);
+  animation: security-float 9s ease-in-out infinite;
+}
+
+.security-visual__grid {
+  position: absolute;
+  inset: 2%;
+  border-radius: 50%;
+  background-image:
+    linear-gradient(rgba(157, 204, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(157, 204, 255, 0.07) 1px, transparent 1px);
+  background-size: 2.15rem 2.15rem;
+  mask-image: radial-gradient(circle, #000 20%, transparent 72%);
+}
+
+.security-visual__radar {
+  position: absolute;
+  inset: 11%;
+  overflow: hidden;
+  border: 1px solid rgba(170, 215, 255, 0.24);
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(
+      circle at center,
+      transparent 0 2.2rem,
+      rgba(170, 215, 255, 0.12) 2.25rem 2.3rem
+    ),
+    radial-gradient(circle at center, rgba(94, 171, 240, 0.1), transparent 68%);
+  box-shadow:
+    0 0 0 1.5rem rgba(126, 190, 255, 0.025),
+    0 0 0 3rem rgba(126, 190, 255, 0.02),
+    inset 0 0 2.5rem rgba(126, 190, 255, 0.07);
+}
+
+.security-visual__radar::before {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    rgba(104, 184, 255, 0.015) 235deg,
+    rgba(104, 184, 255, 0.13) 315deg,
+    rgba(104, 184, 255, 0.34) 352deg,
+    transparent 360deg
+  );
+  content: '';
+  animation: security-radar-rotate 18s linear infinite;
+}
+
+.security-visual__radar::after {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 50%;
+  background: linear-gradient(180deg, rgba(190, 226, 255, 0.72), transparent);
+  content: '';
+  transform-origin: bottom center;
+  animation: security-radar-rotate 18s linear infinite;
+}
+
+.security-visual__shield {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 5.5rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(190, 226, 255, 0.35);
+  border-radius: 1.65rem;
+  background: rgba(13, 35, 63, 0.42);
+  color: rgba(201, 230, 255, 0.88);
+  box-shadow:
+    0 0 2.5rem rgba(77, 155, 231, 0.13),
+    inset 0 0 1.5rem rgba(155, 207, 255, 0.06);
+  transform: translate(-50%, -50%);
+  backdrop-filter: blur(5px);
+}
+
+.security-visual__point {
+  position: absolute;
+  z-index: 1;
+  width: 0.4rem;
+  aspect-ratio: 1;
+  border: 1px solid rgba(220, 241, 255, 0.9);
+  border-radius: 50%;
+  background: #8ccaff;
+  box-shadow: 0 0 0 0.3rem rgba(100, 181, 246, 0.12), 0 0 1rem rgba(100, 181, 246, 0.7);
+}
+
+.security-visual__point--one {
+  top: 24%;
+  left: 62%;
+}
+
+.security-visual__point--two {
+  top: 63%;
+  left: 78%;
+}
+
+.security-visual__point--three {
+  top: 74%;
+  left: 31%;
+  opacity: 0.65;
+}
+
+.security-card {
+  position: relative;
+}
+
+.security-card::before {
+  position: absolute;
+  top: 0;
+  left: -38%;
+  width: 32%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.5), transparent);
+  content: '';
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.3s ease,
+    transform 0.75s cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.security-card:hover::before,
+.security-card:focus-within::before {
+  opacity: 1;
+  transform: translateX(430%);
+}
+
+@keyframes security-radar-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes security-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -0.55rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .security-visual {
+    top: 61%;
+    right: -5.5rem;
+    width: 17rem;
+    opacity: 0.2;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -136,20 +321,10 @@ section[id] {
     opacity: 1;
     transform: none;
   }
-}
 
-.animate-hero {
-  opacity: 0;
-  animation: hero-in 0.62s cubic-bezier(0.2, 0.75, 0.25, 1) forwards;
-}
-
-@keyframes hero-in {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
+  .security-visual,
+  .security-visual__radar::before,
+  .security-visual__radar::after {
+    animation: none !important;
   }
 }

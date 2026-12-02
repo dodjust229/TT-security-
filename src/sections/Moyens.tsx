@@ -21,7 +21,7 @@ export function Moyens() {
 
         <div className="mt-12 grid gap-5 md:grid-cols-2">
           <Reveal>
-            <article className="h-full rounded-2xl border border-paper-200 bg-white p-6 sm:p-8">
+            <article className="security-card h-full rounded-2xl border border-paper-200 bg-white p-6 sm:p-8">
               <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-electric-500/10 text-electric-700">
                 <Users className="h-5 w-5" aria-hidden="true" />
               </span>
