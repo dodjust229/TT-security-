@@ -26,7 +26,7 @@ export function Domaines() {
             const Icon = icones[index];
             return (
               <Reveal key={`domain-${index}`} delay={index * 70}>
-                <article className="flex h-full items-start gap-5 rounded-2xl border border-paper-200 bg-paper-50 p-6 sm:p-7">
+                <article className="security-card flex h-full items-start gap-5 rounded-2xl border border-paper-200 bg-paper-50 p-6 sm:p-7">
                   <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-electric-500/10 text-electric-700">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </span>
@@ -68,7 +68,7 @@ export function Pourquoi() {
         <div className="mt-12 grid gap-4 lg:grid-cols-3">
           {copy.institutional.commitments.map((engagement, index) => (
             <Reveal key={`commitment-${index}`} delay={index * 80}>
-              <article className="h-full rounded-2xl border border-white/10 bg-white/[0.04] p-6 sm:p-7">
+              <article className="security-card h-full rounded-2xl border border-white/10 bg-white/[0.04] p-6 sm:p-7">
                 <p className="text-xs font-bold tracking-[0.14em] text-cyan-300">
                   0{index + 1}
                 </p>
