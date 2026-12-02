@@ -20,12 +20,12 @@ export function Hero() {
           height={910}
           fetchPriority="high"
           decoding="async"
-          className="h-full w-full object-cover object-[center_42%] sm:object-center"
+          className="hero-background-image h-full w-full object-cover object-[center_42%] sm:object-center"
         />
       </div>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink-950/95 via-ink-950/80 to-ink-950/55"
+        className="hero-contrast-overlay pointer-events-none absolute inset-0 bg-gradient-to-r from-ink-950/95 via-ink-950/80 to-ink-950/55"
       />
 
       <div className="security-visual" aria-hidden="true">
