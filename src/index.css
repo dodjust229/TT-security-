@@ -88,7 +88,7 @@ body {
   --tw-gradient-to: rgb(7 13 24 / 0) var(--tw-gradient-to-position);
 }
 
-:root[data-theme='dark'] .hover\\:bg-white:hover {
+:root[data-theme='dark'] .hover\:bg-white:hover {
   background-color: #f8fafe;
   color: #111c36;
 }
