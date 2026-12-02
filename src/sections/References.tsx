@@ -63,7 +63,7 @@ export function References() {
             return (
               <Reveal key={item.name} delay={index * 70} className="h-full">
                 <article
-                  className="group h-full rounded-2xl border border-paper-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-electric-300 hover:shadow-lg sm:p-7"
+                  className="security-card group h-full rounded-2xl border border-paper-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-electric-300 hover:shadow-lg sm:p-7"
                 >
                   {item.href ? (
                     <a
